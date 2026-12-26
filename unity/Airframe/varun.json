@@ -1,0 +1,4157 @@
+{
+ "nodes": [
+  {
+   "name": "Nose",
+   "position": [
+    0.0,
+    -0.2,
+    6.4
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Fuselage_F",
+   "position": [
+    0.0,
+    0.02,
+    3.63
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Canopy",
+   "position": [
+    0.0,
+    0.67,
+    3.65
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Cheek_R",
+   "position": [
+    1.08,
+    -0.1,
+    2.26
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Canard_R",
+   "position": [
+    1.65,
+    0.42,
+    2.12
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Intake_R",
+   "position": [
+    1.24,
+    -0.15,
+    -0.84
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "WingInner_R",
+   "position": [
+    2.05,
+    0.15,
+    -1.39
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "WingOuter_R",
+   "position": [
+    3.35,
+    0.1,
+    -2.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "ElevonInner_R",
+   "position": [
+    2.16,
+    0.14,
+    -3.9
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "ElevonOuter_R",
+   "position": [
+    3.28,
+    0.11,
+    -3.55
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "FinBase",
+   "position": [
+    0.0,
+    1.38,
+    -3.9
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "FinTop",
+   "position": [
+    0.0,
+    2.26,
+    -4.56
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Rudder",
+   "position": [
+    0.0,
+    1.7,
+    -5.35
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Engine_R",
+   "position": [
+    0.55,
+    0.0,
+    -4.6
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Tail",
+   "position": [
+    0.0,
+    0.0,
+    -5.2
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Cheek_L",
+   "position": [
+    -1.08,
+    -0.1,
+    2.26
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Canard_L",
+   "position": [
+    -1.65,
+    0.42,
+    2.12
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Intake_L",
+   "position": [
+    -1.24,
+    -0.15,
+    -0.84
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "WingInner_L",
+   "position": [
+    -2.05,
+    0.15,
+    -1.39
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "WingOuter_L",
+   "position": [
+    -3.35,
+    0.1,
+    -2.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "ElevonInner_L",
+   "position": [
+    -2.16,
+    0.14,
+    -3.9
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "ElevonOuter_L",
+   "position": [
+    -3.28,
+    0.11,
+    -3.55
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Engine_L",
+   "position": [
+    -0.55,
+    0.0,
+    -4.6
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Fuselage",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Canard_L_hinge",
+   "position": [
+    -1.36,
+    0.403564869732885,
+    2.0458999999999996
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Canard_R_hinge",
+   "position": [
+    1.36,
+    0.403564869732885,
+    2.0458999999999996
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "ElevonInner_L_hinge",
+   "position": [
+    -1.4990862405286436,
+    0.16765075494624854,
+    -3.6648051691580417
+   ],
+   "up": [
+    -0.034899496702500955,
+    0.9993908270190958,
+    0.0
+   ],
+   "forward": [
+    0.19100401113465984,
+    0.00667000704483267,
+    0.9815665941424926
+   ]
+  },
+  {
+   "name": "ElevonInner_R_hinge",
+   "position": [
+    1.4990862405286436,
+    0.16765075494624854,
+    -3.6648051691580417
+   ],
+   "up": [
+    0.034899496702500955,
+    0.9993908270190958,
+    0.0
+   ],
+   "forward": [
+    -0.19100401113465984,
+    0.00667000704483267,
+    0.9815665941424926
+   ]
+  },
+  {
+   "name": "ElevonOuter_L_hinge",
+   "position": [
+    -2.798294315653468,
+    0.1222814092329973,
+    -3.411682692307693
+   ],
+   "up": [
+    -0.034899496702500976,
+    0.9993908270190957,
+    0.0
+   ],
+   "forward": [
+    0.19545294627970036,
+    0.006825367283516369,
+    0.9806893290701341
+   ]
+  },
+  {
+   "name": "ElevonOuter_R_hinge",
+   "position": [
+    2.798294315653468,
+    0.1222814092329973,
+    -3.411682692307693
+   ],
+   "up": [
+    0.034899496702500976,
+    0.9993908270190957,
+    0.0
+   ],
+   "forward": [
+    -0.19545294627970036,
+    0.006825367283516369,
+    0.9806893290701341
+   ]
+  },
+  {
+   "name": "Rudder_hinge",
+   "position": [
+    3.1840816777831187e-17,
+    1.02,
+    -4.882219613564697
+   ],
+   "up": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.34354444723482513,
+    0.9391364186177206
+   ]
+  },
+  {
+   "name": "Canopy_hinge",
+   "position": [
+    0.0,
+    0.97,
+    2.08
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Door_N",
+   "position": [
+    0.21925,
+    -0.7177,
+    2.4349999999999996
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "Cover_N",
+   "position": [
+    0.21925,
+    -0.7177,
+    2.4349999999999996
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  },
+  {
+   "name": "Door_L",
+   "position": [
+    -1.10125,
+    -0.651,
+    -0.5099999999999998
+   ],
+   "up": [
+    0.0,
+    0.9952323142866291,
+    0.09753276680008965
+   ],
+   "forward": [
+    -0.0,
+    -0.09753276680008965,
+    0.9952323142866291
+   ]
+  },
+  {
+   "name": "Cover_L",
+   "position": [
+    -1.10125,
+    -0.651,
+    -0.5099999999999998
+   ],
+   "up": [
+    0.0,
+    0.9989890351440378,
+    0.0449545065814817
+   ],
+   "forward": [
+    -0.0,
+    -0.0449545065814817,
+    0.9989890351440378
+   ]
+  },
+  {
+   "name": "Door_R",
+   "position": [
+    1.10125,
+    -0.651,
+    -0.5099999999999998
+   ],
+   "up": [
+    0.0,
+    0.9952323142866291,
+    0.09753276680008965
+   ],
+   "forward": [
+    0.0,
+    0.09753276680008965,
+    -0.9952323142866291
+   ]
+  },
+  {
+   "name": "Cover_R",
+   "position": [
+    1.10125,
+    -0.651,
+    -0.5099999999999998
+   ],
+   "up": [
+    0.0,
+    0.9989890351440378,
+    0.0449545065814817
+   ],
+   "forward": [
+    0.0,
+    0.0449545065814817,
+    -0.9989890351440378
+   ]
+  },
+  {
+   "name": "Hook",
+   "position": [
+    0.0,
+    -0.687,
+    -4.35
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Nozzle_R",
+   "position": [
+    0.51,
+    0.0,
+    -6.1
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Pylon_R1",
+   "position": [
+    2.05,
+    0.05440812499999999,
+    -1.8228156250000023
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Pylon_R2",
+   "position": [
+    2.85,
+    0.049174663461538454,
+    -1.7806637019230767
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Pylon_R3",
+   "position": [
+    4.348,
+    0.0682,
+    -2.610000000000001
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Nozzle_L",
+   "position": [
+    -0.51,
+    0.0,
+    -6.1
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Pylon_L1",
+   "position": [
+    -2.05,
+    0.05440812499999999,
+    -1.8228156250000023
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Pylon_L2",
+   "position": [
+    -2.85,
+    0.049174663461538454,
+    -1.7806637019230767
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Pylon_L3",
+   "position": [
+    -4.348,
+    0.0682,
+    -2.610000000000001
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Centreline",
+   "position": [
+    0.0,
+    -0.695,
+    -0.5999999999999996
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Station_Centreline",
+   "position": [
+    0.0,
+    -0.7549999999999999,
+    -0.5999999999999996
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Station_L1",
+   "position": [
+    -2.05,
+    -0.06559187500000001,
+    -1.8228156250000023
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Station_L2",
+   "position": [
+    -2.85,
+    -0.07082533653846154,
+    -1.7806637019230767
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Station_L3",
+   "position": [
+    -4.348,
+    0.0682,
+    -2.610000000000001
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Station_R1",
+   "position": [
+    2.05,
+    -0.06559187500000001,
+    -1.8228156250000023
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Station_R2",
+   "position": [
+    2.85,
+    -0.07082533653846154,
+    -1.7806637019230767
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Station_R3",
+   "position": [
+    4.348,
+    0.0682,
+    -2.610000000000001
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Laser_L",
+   "position": [
+    -0.638,
+    -0.849,
+    3.048
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Laser_R",
+   "position": [
+    0.638,
+    -0.849,
+    3.048
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Muzzle_R",
+   "position": [
+    0.662,
+    -0.686,
+    2.098
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Station_Intake_R",
+   "position": [
+    0.638,
+    -0.593,
+    1.7059999999999995
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Airbrake_R",
+   "position": [
+    0.67,
+    0.533,
+    -3.040000000000001
+   ],
+   "up": [
+    0.41036467732879783,
+    0.9119215051751063,
+    -0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Airbrake_L",
+   "position": [
+    -0.67,
+    0.533,
+    -3.040000000000001
+   ],
+   "up": [
+    -0.41036467732879783,
+    0.9119215051751063,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Airbrake_Cylinder_L",
+   "position": [
+    -0.6626590318833404,
+    0.46063902856435535,
+    -3.1180000000000003
+   ],
+   "up": [
+    -0.012336216909389632,
+    0.027413815354198998,
+    -0.9995480481097896
+   ],
+   "forward": [
+    -0.9119215051751064,
+    -0.4103646773287979,
+    7.455939697018244e-17
+   ]
+  },
+  {
+   "name": "Airbrake_Rod_L",
+   "position": [
+    -0.667583408011286,
+    0.4715820866264566,
+    -3.5170000000000012
+   ],
+   "up": [
+    0.012336216909389632,
+    -0.027413815354198998,
+    0.9995480481097896
+   ],
+   "forward": [
+    -0.9119215051751064,
+    -0.4103646773287979,
+    7.455939697018244e-17
+   ]
+  },
+  {
+   "name": "Airbrake_Cylinder_R",
+   "position": [
+    0.6626590318833404,
+    0.46063902856435535,
+    -3.1180000000000003
+   ],
+   "up": [
+    0.012336216909389632,
+    0.027413815354198998,
+    -0.9995480481097896
+   ],
+   "forward": [
+    -0.9119215051751064,
+    0.4103646773287979,
+    -7.455939697018244e-17
+   ]
+  },
+  {
+   "name": "Airbrake_Rod_R",
+   "position": [
+    0.667583408011286,
+    0.4715820866264566,
+    -3.5170000000000012
+   ],
+   "up": [
+    -0.012336216909389632,
+    -0.027413815354198998,
+    0.9995480481097896
+   ],
+   "forward": [
+    -0.9119215051751064,
+    0.4103646773287979,
+    -7.455939697018244e-17
+   ]
+  },
+  {
+   "name": "Gear_N",
+   "position": [
+    0.0,
+    -0.555,
+    3.17
+   ],
+   "up": [
+    -0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Strut_N",
+   "position": [
+    0.0,
+    -0.555,
+    3.17
+   ],
+   "up": [
+    -0.0,
+    0.9945218953682734,
+    -0.10452846326765347
+   ],
+   "forward": [
+    0.0,
+    0.10452846326765347,
+    0.9945218953682733
+   ]
+  },
+  {
+   "name": "Slider_N",
+   "position": [
+    0.0,
+    -1.8,
+    3.300854772905767
+   ],
+   "up": [
+    -0.0,
+    0.9945218953682734,
+    -0.10452846326765347
+   ],
+   "forward": [
+    0.0,
+    0.10452846326765347,
+    0.9945218953682733
+   ]
+  },
+  {
+   "name": "Wheel_N",
+   "position": [
+    0.0,
+    -1.8,
+    3.300854772905767
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Cast_N",
+   "position": [
+    0.0,
+    -1.48,
+    3.300854772905767
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Bump_N",
+   "position": [
+    0.0,
+    -1.4817529934821525,
+    3.267405664660118
+   ],
+   "up": [
+    -0.0,
+    0.9945218953682734,
+    -0.10452846326765347
+   ],
+   "forward": [
+    0.0,
+    0.10452846326765347,
+    0.9945218953682733
+   ]
+  },
+  {
+   "name": "Gear_L",
+   "position": [
+    -0.67,
+    -0.16,
+    -1.450000000000001
+   ],
+   "up": [
+    0.39889375923790543,
+    0.9169971476733458,
+    -0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Strut_L",
+   "position": [
+    -0.67,
+    -0.16,
+    -1.450000000000001
+   ],
+   "up": [
+    0.2556630241800186,
+    0.9667659582686635,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Slider_L",
+   "position": [
+    -1.245,
+    -1.665,
+    -1.450000000000001
+   ],
+   "up": [
+    0.2556630241800186,
+    0.9667659582686635,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Wheel_L",
+   "position": [
+    -1.245,
+    -1.665,
+    -1.450000000000001
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Cast_L",
+   "position": [
+    -1.245,
+    -0.72,
+    -1.450000000000001
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Bump_L",
+   "position": [
+    -1.0033984421498825,
+    -0.7514061694361129,
+    -1.450000000000001
+   ],
+   "up": [
+    0.2556630241800186,
+    0.9667659582686635,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Gear_R",
+   "position": [
+    0.67,
+    -0.16,
+    -1.450000000000001
+   ],
+   "up": [
+    -0.39889375923790543,
+    0.9169971476733458,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Strut_R",
+   "position": [
+    0.67,
+    -0.16,
+    -1.450000000000001
+   ],
+   "up": [
+    -0.2556630241800186,
+    0.9667659582686635,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Slider_R",
+   "position": [
+    1.245,
+    -1.665,
+    -1.450000000000001
+   ],
+   "up": [
+    -0.2556630241800186,
+    0.9667659582686635,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Wheel_R",
+   "position": [
+    1.245,
+    -1.665,
+    -1.450000000000001
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Cast_R",
+   "position": [
+    1.245,
+    -0.72,
+    -1.450000000000001
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "Bump_R",
+   "position": [
+    1.0033984421498825,
+    -0.7514061694361129,
+    -1.450000000000001
+   ],
+   "up": [
+    -0.2556630241800186,
+    0.9667659582686635,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  }
+ ],
+ "meshes": [
+  {
+   "name": "varun_Cheek_R",
+   "node": "Cheek_R",
+   "vertexCount": 10935,
+   "vertexOffset": 0,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 40362,
+     "indexOffset": 349920
+    },
+    {
+     "material": "Rubber",
+     "indexCount": 3717,
+     "indexOffset": 511368
+    },
+    {
+     "material": "Alloy",
+     "indexCount": 192,
+     "indexOffset": 526236
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 552,
+     "indexOffset": 527004
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 2937,
+     "indexOffset": 529212
+    }
+   ]
+  },
+  {
+   "name": "varun_Cheek_L",
+   "node": "Cheek_L",
+   "vertexCount": 24622,
+   "vertexOffset": 540960,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 57699,
+     "indexOffset": 1328864
+    },
+    {
+     "material": "Rubber",
+     "indexCount": 15468,
+     "indexOffset": 1559660
+    },
+    {
+     "material": "Alloy",
+     "indexCount": 192,
+     "indexOffset": 1621532
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 5652,
+     "indexOffset": 1622300
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 2937,
+     "indexOffset": 1644908
+    },
+    {
+     "material": "Frame",
+     "indexCount": 5508,
+     "indexOffset": 1656656
+    },
+    {
+     "material": "Seal",
+     "indexCount": 4656,
+     "indexOffset": 1678688
+    },
+    {
+     "material": "Chrome",
+     "indexCount": 2880,
+     "indexOffset": 1697312
+    }
+   ]
+  },
+  {
+   "name": "varun_Fuselage_F",
+   "node": "Fuselage_F",
+   "vertexCount": 18755,
+   "vertexOffset": 1708832,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 50391,
+     "indexOffset": 2308992
+    },
+    {
+     "material": "Well",
+     "indexCount": 3024,
+     "indexOffset": 2510556
+    },
+    {
+     "material": "Rubber",
+     "indexCount": 4746,
+     "indexOffset": 2522652
+    },
+    {
+     "material": "Frame",
+     "indexCount": 2532,
+     "indexOffset": 2541636
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 2730,
+     "indexOffset": 2551764
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 6258,
+     "indexOffset": 2562684
+    },
+    {
+     "material": "Strut",
+     "indexCount": 1152,
+     "indexOffset": 2587716
+    }
+   ]
+  },
+  {
+   "name": "varun_Door_N",
+   "node": "Door_N",
+   "vertexCount": 850,
+   "vertexOffset": 2592324,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 2436,
+     "indexOffset": 2619524
+    },
+    {
+     "material": "Strut",
+     "indexCount": 552,
+     "indexOffset": 2629268
+    }
+   ]
+  },
+  {
+   "name": "varun_Cover_N",
+   "node": "Cover_N",
+   "vertexCount": 1120,
+   "vertexOffset": 2631476,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 3720,
+     "indexOffset": 2667316
+    },
+    {
+     "material": "Strut",
+     "indexCount": 552,
+     "indexOffset": 2682196
+    }
+   ]
+  },
+  {
+   "name": "varun_Fuselage",
+   "node": "Fuselage",
+   "vertexCount": 37066,
+   "vertexOffset": 2684404,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 75471,
+     "indexOffset": 3870516
+    },
+    {
+     "material": "Well",
+     "indexCount": 12300,
+     "indexOffset": 4172400
+    },
+    {
+     "material": "Seal",
+     "indexCount": 7203,
+     "indexOffset": 4221600
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 10725,
+     "indexOffset": 4250412
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 11034,
+     "indexOffset": 4293312
+    },
+    {
+     "material": "Frame",
+     "indexCount": 2256,
+     "indexOffset": 4337448
+    },
+    {
+     "material": "Alloy",
+     "indexCount": 7488,
+     "indexOffset": 4346472
+    },
+    {
+     "material": "Chrome",
+     "indexCount": 1488,
+     "indexOffset": 4376424
+    },
+    {
+     "material": "Strut",
+     "indexCount": 2304,
+     "indexOffset": 4382376
+    }
+   ]
+  },
+  {
+   "name": "varun_Door_R",
+   "node": "Door_R",
+   "vertexCount": 1120,
+   "vertexOffset": 4391592,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 3492,
+     "indexOffset": 4427432
+    },
+    {
+     "material": "Strut",
+     "indexCount": 576,
+     "indexOffset": 4441400
+    }
+   ]
+  },
+  {
+   "name": "varun_Cover_R",
+   "node": "Cover_R",
+   "vertexCount": 1924,
+   "vertexOffset": 4443704,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 7608,
+     "indexOffset": 4505272
+    },
+    {
+     "material": "Strut",
+     "indexCount": 552,
+     "indexOffset": 4535704
+    }
+   ]
+  },
+  {
+   "name": "varun_Door_L",
+   "node": "Door_L",
+   "vertexCount": 1351,
+   "vertexOffset": 4537912,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 4500,
+     "indexOffset": 4581144
+    },
+    {
+     "material": "Strut",
+     "indexCount": 576,
+     "indexOffset": 4599144
+    }
+   ]
+  },
+  {
+   "name": "varun_Cover_L",
+   "node": "Cover_L",
+   "vertexCount": 2186,
+   "vertexOffset": 4601448,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 8736,
+     "indexOffset": 4671400
+    },
+    {
+     "material": "Strut",
+     "indexCount": 552,
+     "indexOffset": 4706344
+    }
+   ]
+  },
+  {
+   "name": "varun_Nose",
+   "node": "Nose",
+   "vertexCount": 5193,
+   "vertexOffset": 4708552,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 22995,
+     "indexOffset": 4874728
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 873,
+     "indexOffset": 4966708
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 1320,
+     "indexOffset": 4970200
+    }
+   ]
+  },
+  {
+   "name": "varun_Intake_R",
+   "node": "Intake_R",
+   "vertexCount": 5754,
+   "vertexOffset": 4975480,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 17679,
+     "indexOffset": 5159608
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 699,
+     "indexOffset": 5230324
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 2538,
+     "indexOffset": 5233120
+    }
+   ]
+  },
+  {
+   "name": "varun_Intake_L",
+   "node": "Intake_L",
+   "vertexCount": 5772,
+   "vertexOffset": 5243272,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 17607,
+     "indexOffset": 5427976
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 699,
+     "indexOffset": 5498404
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 2538,
+     "indexOffset": 5501200
+    }
+   ]
+  },
+  {
+   "name": "varun_Airbrake_R",
+   "node": "Airbrake_R",
+   "vertexCount": 4921,
+   "vertexOffset": 5511352,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 2523,
+     "indexOffset": 5668824
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 3597,
+     "indexOffset": 5678916
+    },
+    {
+     "material": "Frame",
+     "indexCount": 2184,
+     "indexOffset": 5693304
+    },
+    {
+     "material": "Seal",
+     "indexCount": 3888,
+     "indexOffset": 5702040
+    },
+    {
+     "material": "Alloy",
+     "indexCount": 840,
+     "indexOffset": 5717592
+    }
+   ]
+  },
+  {
+   "name": "varun_Airbrake_L",
+   "node": "Airbrake_L",
+   "vertexCount": 4746,
+   "vertexOffset": 5720952,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 2526,
+     "indexOffset": 5872824
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 3606,
+     "indexOffset": 5882928
+    },
+    {
+     "material": "Frame",
+     "indexCount": 2184,
+     "indexOffset": 5897352
+    },
+    {
+     "material": "Seal",
+     "indexCount": 3888,
+     "indexOffset": 5906088
+    },
+    {
+     "material": "Alloy",
+     "indexCount": 840,
+     "indexOffset": 5921640
+    }
+   ]
+  },
+  {
+   "name": "varun_Engine_R",
+   "node": "Engine_R",
+   "vertexCount": 11982,
+   "vertexOffset": 5925000,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 21912,
+     "indexOffset": 6308424
+    },
+    {
+     "material": "Seal",
+     "indexCount": 6912,
+     "indexOffset": 6396072
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 11970,
+     "indexOffset": 6423720
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 2490,
+     "indexOffset": 6471600
+    },
+    {
+     "material": "Rubber",
+     "indexCount": 528,
+     "indexOffset": 6481560
+    }
+   ]
+  },
+  {
+   "name": "varun_Engine_L",
+   "node": "Engine_L",
+   "vertexCount": 11601,
+   "vertexOffset": 6483672,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 21867,
+     "indexOffset": 6854904
+    },
+    {
+     "material": "Seal",
+     "indexCount": 6912,
+     "indexOffset": 6942372
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 11970,
+     "indexOffset": 6970020
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 2490,
+     "indexOffset": 7017900
+    },
+    {
+     "material": "Rubber",
+     "indexCount": 528,
+     "indexOffset": 7027860
+    }
+   ]
+  },
+  {
+   "name": "varun_Tail",
+   "node": "Tail",
+   "vertexCount": 8600,
+   "vertexOffset": 7029972,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 22467,
+     "indexOffset": 7305172
+    },
+    {
+     "material": "Seal",
+     "indexCount": 384,
+     "indexOffset": 7395040
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 1440,
+     "indexOffset": 7396576
+    },
+    {
+     "material": "Strut",
+     "indexCount": 1128,
+     "indexOffset": 7402336
+    },
+    {
+     "material": "Alloy",
+     "indexCount": 2964,
+     "indexOffset": 7406848
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 1314,
+     "indexOffset": 7418704
+    }
+   ]
+  },
+  {
+   "name": "varun_Canopy",
+   "node": "Canopy",
+   "vertexCount": 1304,
+   "vertexOffset": 7423960,
+   "submeshes": [
+    {
+     "material": "Frame",
+     "indexCount": 4296,
+     "indexOffset": 7465688
+    }
+   ]
+  },
+  {
+   "name": "varun_WingInner_R",
+   "node": "WingInner_R",
+   "vertexCount": 4080,
+   "vertexOffset": 7482872,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 8172,
+     "indexOffset": 7613432
+    },
+    {
+     "material": "Seal",
+     "indexCount": 6030,
+     "indexOffset": 7646120
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 2808,
+     "indexOffset": 7670240
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 816,
+     "indexOffset": 7681472
+    }
+   ]
+  },
+  {
+   "name": "varun_WingOuter_R",
+   "node": "WingOuter_R",
+   "vertexCount": 2534,
+   "vertexOffset": 7684736,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 4440,
+     "indexOffset": 7765824
+    },
+    {
+     "material": "Seal",
+     "indexCount": 4758,
+     "indexOffset": 7783584
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 924,
+     "indexOffset": 7802616
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 300,
+     "indexOffset": 7806312
+    }
+   ]
+  },
+  {
+   "name": "varun_ElevonInner_R",
+   "node": "ElevonInner_R_hinge",
+   "vertexCount": 702,
+   "vertexOffset": 7807512,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 2508,
+     "indexOffset": 7829976
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 420,
+     "indexOffset": 7840008
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 36,
+     "indexOffset": 7841688
+    }
+   ]
+  },
+  {
+   "name": "varun_ElevonOuter_R",
+   "node": "ElevonOuter_R_hinge",
+   "vertexCount": 660,
+   "vertexOffset": 7841832,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 2256,
+     "indexOffset": 7862952
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 420,
+     "indexOffset": 7871976
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 36,
+     "indexOffset": 7873656
+    }
+   ]
+  },
+  {
+   "name": "varun_Canard_R",
+   "node": "Canard_R_hinge",
+   "vertexCount": 723,
+   "vertexOffset": 7873800,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 2514,
+     "indexOffset": 7896936
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 420,
+     "indexOffset": 7906992
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 30,
+     "indexOffset": 7908672
+    }
+   ]
+  },
+  {
+   "name": "varun_WingInner_L",
+   "node": "WingInner_L",
+   "vertexCount": 4080,
+   "vertexOffset": 7908792,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 8172,
+     "indexOffset": 8039352
+    },
+    {
+     "material": "Seal",
+     "indexCount": 6030,
+     "indexOffset": 8072040
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 2808,
+     "indexOffset": 8096160
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 816,
+     "indexOffset": 8107392
+    }
+   ]
+  },
+  {
+   "name": "varun_WingOuter_L",
+   "node": "WingOuter_L",
+   "vertexCount": 2531,
+   "vertexOffset": 8110656,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 4440,
+     "indexOffset": 8191648
+    },
+    {
+     "material": "Seal",
+     "indexCount": 4758,
+     "indexOffset": 8209408
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 924,
+     "indexOffset": 8228440
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 297,
+     "indexOffset": 8232136
+    }
+   ]
+  },
+  {
+   "name": "varun_ElevonInner_L",
+   "node": "ElevonInner_L_hinge",
+   "vertexCount": 702,
+   "vertexOffset": 8233324,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 2508,
+     "indexOffset": 8255788
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 420,
+     "indexOffset": 8265820
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 36,
+     "indexOffset": 8267500
+    }
+   ]
+  },
+  {
+   "name": "varun_ElevonOuter_L",
+   "node": "ElevonOuter_L_hinge",
+   "vertexCount": 660,
+   "vertexOffset": 8267644,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 2256,
+     "indexOffset": 8288764
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 420,
+     "indexOffset": 8297788
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 36,
+     "indexOffset": 8299468
+    }
+   ]
+  },
+  {
+   "name": "varun_Canard_L",
+   "node": "Canard_L_hinge",
+   "vertexCount": 723,
+   "vertexOffset": 8299612,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 2514,
+     "indexOffset": 8322748
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 420,
+     "indexOffset": 8332804
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 30,
+     "indexOffset": 8334484
+    }
+   ]
+  },
+  {
+   "name": "varun_FinBase",
+   "node": "FinBase",
+   "vertexCount": 2602,
+   "vertexOffset": 8334604,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 4446,
+     "indexOffset": 8417868
+    },
+    {
+     "material": "Rubber",
+     "indexCount": 4014,
+     "indexOffset": 8435652
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 1632,
+     "indexOffset": 8451708
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 393,
+     "indexOffset": 8458236
+    }
+   ]
+  },
+  {
+   "name": "varun_FinTop",
+   "node": "FinTop",
+   "vertexCount": 2197,
+   "vertexOffset": 8459808,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 4194,
+     "indexOffset": 8530112
+    },
+    {
+     "material": "Rubber",
+     "indexCount": 3762,
+     "indexOffset": 8546888
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 924,
+     "indexOffset": 8561936
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 198,
+     "indexOffset": 8565632
+    }
+   ]
+  },
+  {
+   "name": "varun_Rudder",
+   "node": "Rudder_hinge",
+   "vertexCount": 902,
+   "vertexOffset": 8566424,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 3516,
+     "indexOffset": 8595288
+    },
+    {
+     "material": "Scorch",
+     "indexCount": 420,
+     "indexOffset": 8609352
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 48,
+     "indexOffset": 8611032
+    }
+   ]
+  },
+  {
+   "name": "varun_Gear_N",
+   "node": "Strut_N",
+   "vertexCount": 772,
+   "vertexOffset": 8611224,
+   "submeshes": [
+    {
+     "material": "Strut",
+     "indexCount": 2016,
+     "indexOffset": 8635928
+    }
+   ]
+  },
+  {
+   "name": "varun_Slider_N",
+   "node": "Slider_N",
+   "vertexCount": 254,
+   "vertexOffset": 8643992,
+   "submeshes": [
+    {
+     "material": "Chrome",
+     "indexCount": 288,
+     "indexOffset": 8652120
+    },
+    {
+     "material": "Strut",
+     "indexCount": 384,
+     "indexOffset": 8653272
+    }
+   ]
+  },
+  {
+   "name": "varun_Wheel_N",
+   "node": "Wheel_N",
+   "vertexCount": 6224,
+   "vertexOffset": 8654808,
+   "submeshes": [
+    {
+     "material": "Rubber",
+     "indexCount": 8640,
+     "indexOffset": 8853976
+    },
+    {
+     "material": "Alloy",
+     "indexCount": 8448,
+     "indexOffset": 8888536
+    }
+   ]
+  },
+  {
+   "name": "varun_Gear_R",
+   "node": "Strut_R",
+   "vertexCount": 772,
+   "vertexOffset": 8922328,
+   "submeshes": [
+    {
+     "material": "Strut",
+     "indexCount": 2016,
+     "indexOffset": 8947032
+    }
+   ]
+  },
+  {
+   "name": "varun_Slider_R",
+   "node": "Slider_R",
+   "vertexCount": 328,
+   "vertexOffset": 8955096,
+   "submeshes": [
+    {
+     "material": "Chrome",
+     "indexCount": 288,
+     "indexOffset": 8965592
+    },
+    {
+     "material": "Strut",
+     "indexCount": 576,
+     "indexOffset": 8966744
+    }
+   ]
+  },
+  {
+   "name": "varun_Wheel_R",
+   "node": "Wheel_R",
+   "vertexCount": 3118,
+   "vertexOffset": 8969048,
+   "submeshes": [
+    {
+     "material": "Rubber",
+     "indexCount": 4320,
+     "indexOffset": 9068824
+    },
+    {
+     "material": "Alloy",
+     "indexCount": 4224,
+     "indexOffset": 9086104
+    }
+   ]
+  },
+  {
+   "name": "varun_Gear_L",
+   "node": "Strut_L",
+   "vertexCount": 772,
+   "vertexOffset": 9103000,
+   "submeshes": [
+    {
+     "material": "Strut",
+     "indexCount": 2016,
+     "indexOffset": 9127704
+    }
+   ]
+  },
+  {
+   "name": "varun_Slider_L",
+   "node": "Slider_L",
+   "vertexCount": 328,
+   "vertexOffset": 9135768,
+   "submeshes": [
+    {
+     "material": "Chrome",
+     "indexCount": 288,
+     "indexOffset": 9146264
+    },
+    {
+     "material": "Strut",
+     "indexCount": 576,
+     "indexOffset": 9147416
+    }
+   ]
+  },
+  {
+   "name": "varun_Wheel_L",
+   "node": "Wheel_L",
+   "vertexCount": 3118,
+   "vertexOffset": 9149720,
+   "submeshes": [
+    {
+     "material": "Rubber",
+     "indexCount": 4320,
+     "indexOffset": 9249496
+    },
+    {
+     "material": "Alloy",
+     "indexCount": 4224,
+     "indexOffset": 9266776
+    }
+   ]
+  },
+  {
+   "name": "varun_Hook",
+   "node": "Hook",
+   "vertexCount": 3870,
+   "vertexOffset": 9283672,
+   "submeshes": [
+    {
+     "material": "Alloy",
+     "indexCount": 16116,
+     "indexOffset": 9407512
+    }
+   ]
+  },
+  {
+   "name": "varun_Petals_L",
+   "node": "Nozzle_L",
+   "vertexCount": 1760,
+   "vertexOffset": 9471976,
+   "submeshes": [
+    {
+     "material": "Exhaust",
+     "indexCount": 2208,
+     "indexOffset": 9570536
+    },
+    {
+     "material": "Seal",
+     "indexCount": 2208,
+     "indexOffset": 9579368
+    }
+   ],
+   "openOffset": 9528296
+  },
+  {
+   "name": "varun_Petals_R",
+   "node": "Nozzle_R",
+   "vertexCount": 1760,
+   "vertexOffset": 9588200,
+   "submeshes": [
+    {
+     "material": "Exhaust",
+     "indexCount": 2208,
+     "indexOffset": 9686760
+    },
+    {
+     "material": "Seal",
+     "indexCount": 2208,
+     "indexOffset": 9695592
+    }
+   ],
+   "openOffset": 9644520
+  },
+  {
+   "name": "varun_Centreline",
+   "node": "Centreline",
+   "vertexCount": 227,
+   "vertexOffset": 9704424,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 672,
+     "indexOffset": 9711688
+    }
+   ]
+  },
+  {
+   "name": "varun_Pylon_L1",
+   "node": "Pylon_L1",
+   "vertexCount": 237,
+   "vertexOffset": 9714376,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 672,
+     "indexOffset": 9721960
+    }
+   ]
+  },
+  {
+   "name": "varun_Pylon_L2",
+   "node": "Pylon_L2",
+   "vertexCount": 237,
+   "vertexOffset": 9724648,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 672,
+     "indexOffset": 9732232
+    }
+   ]
+  },
+  {
+   "name": "varun_Pylon_L3",
+   "node": "Pylon_L3",
+   "vertexCount": 354,
+   "vertexOffset": 9734920,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 1080,
+     "indexOffset": 9746248
+    }
+   ]
+  },
+  {
+   "name": "varun_Pylon_R1",
+   "node": "Pylon_R1",
+   "vertexCount": 237,
+   "vertexOffset": 9750568,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 672,
+     "indexOffset": 9758152
+    }
+   ]
+  },
+  {
+   "name": "varun_Pylon_R2",
+   "node": "Pylon_R2",
+   "vertexCount": 237,
+   "vertexOffset": 9760840,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 672,
+     "indexOffset": 9768424
+    }
+   ]
+  },
+  {
+   "name": "varun_Pylon_R3",
+   "node": "Pylon_R3",
+   "vertexCount": 354,
+   "vertexOffset": 9771112,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 1080,
+     "indexOffset": 9782440
+    }
+   ]
+  },
+  {
+   "name": "varun_Strip_Cheek_R",
+   "node": "Cheek_R",
+   "vertexCount": 116,
+   "vertexOffset": 9786760,
+   "submeshes": [
+    {
+     "material": "Strip",
+     "indexCount": 420,
+     "indexOffset": 9790472
+    }
+   ]
+  },
+  {
+   "name": "varun_Strip_FinBase",
+   "node": "FinBase",
+   "vertexCount": 62,
+   "vertexOffset": 9792152,
+   "submeshes": [
+    {
+     "material": "Strip",
+     "indexCount": 174,
+     "indexOffset": 9794136
+    }
+   ]
+  },
+  {
+   "name": "varun_Strip_WingOuter_R",
+   "node": "WingOuter_R",
+   "vertexCount": 44,
+   "vertexOffset": 9794832,
+   "submeshes": [
+    {
+     "material": "Strip",
+     "indexCount": 126,
+     "indexOffset": 9796240
+    }
+   ]
+  },
+  {
+   "name": "varun_Strip_Cheek_L",
+   "node": "Cheek_L",
+   "vertexCount": 120,
+   "vertexOffset": 9796744,
+   "submeshes": [
+    {
+     "material": "Strip",
+     "indexCount": 432,
+     "indexOffset": 9800584
+    }
+   ]
+  },
+  {
+   "name": "varun_Strip_WingOuter_L",
+   "node": "WingOuter_L",
+   "vertexCount": 38,
+   "vertexOffset": 9802312,
+   "submeshes": [
+    {
+     "material": "Strip",
+     "indexCount": 108,
+     "indexOffset": 9803528
+    }
+   ]
+  },
+  {
+   "name": "varun_Gun_R",
+   "node": "Station_Intake_R",
+   "vertexCount": 2959,
+   "vertexOffset": 9803960,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 2100,
+     "indexOffset": 9898648
+    },
+    {
+     "material": "Frame",
+     "indexCount": 4044,
+     "indexOffset": 9907048
+    },
+    {
+     "material": "Seal",
+     "indexCount": 1524,
+     "indexOffset": 9923224
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 2436,
+     "indexOffset": 9929320
+    },
+    {
+     "material": "Rubber",
+     "indexCount": 1056,
+     "indexOffset": 9939064
+    }
+   ]
+  },
+  {
+   "name": "varun_Pod_R",
+   "node": "Station_Intake_R",
+   "vertexCount": 14122,
+   "vertexOffset": 9943288,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 17328,
+     "indexOffset": 10395192
+    },
+    {
+     "material": "Rubber",
+     "indexCount": 11736,
+     "indexOffset": 10464504
+    },
+    {
+     "material": "Frame",
+     "indexCount": 5508,
+     "indexOffset": 10511448
+    },
+    {
+     "material": "Seal",
+     "indexCount": 4656,
+     "indexOffset": 10533480
+    },
+    {
+     "material": "Chrome",
+     "indexCount": 2880,
+     "indexOffset": 10552104
+    },
+    {
+     "material": "Exhaust",
+     "indexCount": 5100,
+     "indexOffset": 10563624
+    }
+   ]
+  },
+  {
+   "name": "varun_Airbrake_Cylinder_R",
+   "node": "Airbrake_Cylinder_R",
+   "vertexCount": 468,
+   "vertexOffset": 10584024,
+   "submeshes": [
+    {
+     "material": "Alloy",
+     "indexCount": 1296,
+     "indexOffset": 10599000
+    }
+   ]
+  },
+  {
+   "name": "varun_Airbrake_Rod_R",
+   "node": "Airbrake_Rod_R",
+   "vertexCount": 182,
+   "vertexOffset": 10604184,
+   "submeshes": [
+    {
+     "material": "Chrome",
+     "indexCount": 528,
+     "indexOffset": 10610008
+    }
+   ]
+  },
+  {
+   "name": "varun_Airbrake_Cylinder_L",
+   "node": "Airbrake_Cylinder_L",
+   "vertexCount": 468,
+   "vertexOffset": 10612120,
+   "submeshes": [
+    {
+     "material": "Alloy",
+     "indexCount": 1296,
+     "indexOffset": 10627096
+    }
+   ]
+  },
+  {
+   "name": "varun_Airbrake_Rod_L",
+   "node": "Airbrake_Rod_L",
+   "vertexCount": 182,
+   "vertexOffset": 10632280,
+   "submeshes": [
+    {
+     "material": "Chrome",
+     "indexCount": 528,
+     "indexOffset": 10638104
+    }
+   ]
+  },
+  {
+   "name": "varun_FuelTank",
+   "node": "Fuselage",
+   "vertexCount": 21770,
+   "vertexOffset": 10640216,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 122028,
+     "indexOffset": 11336856
+    }
+   ]
+  },
+  {
+   "name": "varun_Screen_glass",
+   "node": "Fuselage_F",
+   "vertexCount": 1025,
+   "vertexOffset": 11824968,
+   "submeshes": [
+    {
+     "material": "Glass",
+     "indexCount": 5184,
+     "indexOffset": 11857768
+    }
+   ]
+  },
+  {
+   "name": "varun_Screen_glass_inside",
+   "node": "Fuselage_F",
+   "vertexCount": 1025,
+   "vertexOffset": 11878504,
+   "submeshes": [
+    {
+     "material": "Glass",
+     "indexCount": 5184,
+     "indexOffset": 11911304
+    }
+   ]
+  },
+  {
+   "name": "varun_Canopy_glass",
+   "node": "Canopy",
+   "vertexCount": 2673,
+   "vertexOffset": 11932040,
+   "submeshes": [
+    {
+     "material": "Glass",
+     "indexCount": 14544,
+     "indexOffset": 12017576
+    }
+   ]
+  },
+  {
+   "name": "varun_Canopy_glass_inside",
+   "node": "Canopy",
+   "vertexCount": 2673,
+   "vertexOffset": 12075752,
+   "submeshes": [
+    {
+     "material": "Glass",
+     "indexCount": 14544,
+     "indexOffset": 12161288
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_Canard_L",
+   "node": "Canard_L",
+   "vertexCount": 44,
+   "vertexOffset": 12219464,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 252,
+     "indexOffset": 12220872
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_Canard_R",
+   "node": "Canard_R",
+   "vertexCount": 44,
+   "vertexOffset": 12221880,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 252,
+     "indexOffset": 12223288
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_Canopy",
+   "node": "Canopy",
+   "vertexCount": 68,
+   "vertexOffset": 12224296,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 396,
+     "indexOffset": 12226472
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_Cheek_L",
+   "node": "Cheek_L",
+   "vertexCount": 82,
+   "vertexOffset": 12228056,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 480,
+     "indexOffset": 12230680
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_Cheek_R",
+   "node": "Cheek_R",
+   "vertexCount": 82,
+   "vertexOffset": 12232600,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 480,
+     "indexOffset": 12235224
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_ElevonInner_L",
+   "node": "ElevonInner_L",
+   "vertexCount": 31,
+   "vertexOffset": 12237144,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 174,
+     "indexOffset": 12238136
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_ElevonInner_R",
+   "node": "ElevonInner_R",
+   "vertexCount": 29,
+   "vertexOffset": 12238832,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 162,
+     "indexOffset": 12239760
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_ElevonOuter_L",
+   "node": "ElevonOuter_L",
+   "vertexCount": 21,
+   "vertexOffset": 12240408,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 114,
+     "indexOffset": 12241080
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_ElevonOuter_R",
+   "node": "ElevonOuter_R",
+   "vertexCount": 21,
+   "vertexOffset": 12241536,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 114,
+     "indexOffset": 12242208
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_Engine_L",
+   "node": "Engine_L",
+   "vertexCount": 67,
+   "vertexOffset": 12242664,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 390,
+     "indexOffset": 12244808
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_Engine_R",
+   "node": "Engine_R",
+   "vertexCount": 66,
+   "vertexOffset": 12246368,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 384,
+     "indexOffset": 12248480
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_FinBase",
+   "node": "FinBase",
+   "vertexCount": 107,
+   "vertexOffset": 12250016,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 630,
+     "indexOffset": 12253440
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_FinTop",
+   "node": "FinTop",
+   "vertexCount": 71,
+   "vertexOffset": 12255960,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 414,
+     "indexOffset": 12258232
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_FuelTank_L",
+   "node": "Fuselage",
+   "vertexCount": 54,
+   "vertexOffset": 12259888,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 312,
+     "indexOffset": 12261616
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_FuelTank_R",
+   "node": "Fuselage",
+   "vertexCount": 54,
+   "vertexOffset": 12262864,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 312,
+     "indexOffset": 12264592
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_Fuselage",
+   "node": "Fuselage",
+   "vertexCount": 103,
+   "vertexOffset": 12265840,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 606,
+     "indexOffset": 12269136
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_Fuselage_F",
+   "node": "Fuselage_F",
+   "vertexCount": 124,
+   "vertexOffset": 12271560,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 732,
+     "indexOffset": 12275528
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_Intake_L",
+   "node": "Intake_L",
+   "vertexCount": 80,
+   "vertexOffset": 12278456,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 468,
+     "indexOffset": 12281016
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_Intake_R",
+   "node": "Intake_R",
+   "vertexCount": 79,
+   "vertexOffset": 12282888,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 462,
+     "indexOffset": 12285416
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_Nose",
+   "node": "Nose",
+   "vertexCount": 92,
+   "vertexOffset": 12287264,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 540,
+     "indexOffset": 12290208
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_Rudder",
+   "node": "Rudder",
+   "vertexCount": 13,
+   "vertexOffset": 12292368,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 66,
+     "indexOffset": 12292784
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_Tail",
+   "node": "Tail",
+   "vertexCount": 57,
+   "vertexOffset": 12293048,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 330,
+     "indexOffset": 12294872
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_WingInner_L",
+   "node": "WingInner_L",
+   "vertexCount": 76,
+   "vertexOffset": 12296192,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 444,
+     "indexOffset": 12298624
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_WingInner_R",
+   "node": "WingInner_R",
+   "vertexCount": 78,
+   "vertexOffset": 12300400,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 456,
+     "indexOffset": 12302896
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_WingOuter_L",
+   "node": "WingOuter_L",
+   "vertexCount": 68,
+   "vertexOffset": 12304720,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 396,
+     "indexOffset": 12306896
+    }
+   ]
+  },
+  {
+   "name": "varun_Hull_WingOuter_R",
+   "node": "WingOuter_R",
+   "vertexCount": 69,
+   "vertexOffset": 12308480,
+   "submeshes": [
+    {
+     "material": "Hull",
+     "indexCount": 402,
+     "indexOffset": 12310688
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_Canard_L",
+   "node": "Canard_L_hinge",
+   "vertexCount": 433,
+   "vertexOffset": 12312296,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 498,
+     "indexOffset": 12326152
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_Canard_R",
+   "node": "Canard_R_hinge",
+   "vertexCount": 421,
+   "vertexOffset": 12328144,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 498,
+     "indexOffset": 12341616
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_Canopy",
+   "node": "Canopy",
+   "vertexCount": 2537,
+   "vertexOffset": 12343608,
+   "submeshes": [
+    {
+     "material": "Seal",
+     "indexCount": 2535,
+     "indexOffset": 12424792
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_Cheek_L",
+   "node": "Cheek_L",
+   "vertexCount": 3128,
+   "vertexOffset": 12434932,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 3168,
+     "indexOffset": 12535028
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_Cheek_R",
+   "node": "Cheek_R",
+   "vertexCount": 3122,
+   "vertexOffset": 12547700,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 3162,
+     "indexOffset": 12647604
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_ElevonInner_L",
+   "node": "ElevonInner_L_hinge",
+   "vertexCount": 446,
+   "vertexOffset": 12660252,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 498,
+     "indexOffset": 12674524
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_ElevonInner_R",
+   "node": "ElevonInner_R_hinge",
+   "vertexCount": 444,
+   "vertexOffset": 12676516,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 498,
+     "indexOffset": 12690724
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_ElevonOuter_L",
+   "node": "ElevonOuter_L_hinge",
+   "vertexCount": 398,
+   "vertexOffset": 12692716,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 450,
+     "indexOffset": 12705452
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_ElevonOuter_R",
+   "node": "ElevonOuter_R_hinge",
+   "vertexCount": 384,
+   "vertexOffset": 12707252,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 450,
+     "indexOffset": 12719540
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_Engine_L",
+   "node": "Engine_L",
+   "vertexCount": 3740,
+   "vertexOffset": 12721340,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 3744,
+     "indexOffset": 12841020
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_Engine_R",
+   "node": "Engine_R",
+   "vertexCount": 3768,
+   "vertexOffset": 12855996,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 3768,
+     "indexOffset": 12976572
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_FinBase",
+   "node": "FinBase",
+   "vertexCount": 4820,
+   "vertexOffset": 12991644,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 2412,
+     "indexOffset": 13145884
+    },
+    {
+     "material": "Distant",
+     "indexCount": 2640,
+     "indexOffset": 13155532
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_FinTop",
+   "node": "FinTop",
+   "vertexCount": 3755,
+   "vertexOffset": 13166092,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 834,
+     "indexOffset": 13286252
+    },
+    {
+     "material": "Distant",
+     "indexCount": 3219,
+     "indexOffset": 13289588
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_Fuselage",
+   "node": "Fuselage",
+   "vertexCount": 7232,
+   "vertexOffset": 13302464,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 7659,
+     "indexOffset": 13533888
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_Fuselage_F",
+   "node": "Fuselage_F",
+   "vertexCount": 3438,
+   "vertexOffset": 13564524,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 2871,
+     "indexOffset": 13674540
+    },
+    {
+     "material": "Seal",
+     "indexCount": 567,
+     "indexOffset": 13686024
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_Intake_L",
+   "node": "Intake_L",
+   "vertexCount": 3030,
+   "vertexOffset": 13688292,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 3027,
+     "indexOffset": 13785252
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_Intake_R",
+   "node": "Intake_R",
+   "vertexCount": 3030,
+   "vertexOffset": 13797360,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 3021,
+     "indexOffset": 13894320
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_Nose",
+   "node": "Nose",
+   "vertexCount": 2550,
+   "vertexOffset": 13906404,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 2550,
+     "indexOffset": 13988004
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_Rudder",
+   "node": "Rudder_hinge",
+   "vertexCount": 744,
+   "vertexOffset": 13998204,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 882,
+     "indexOffset": 14022012
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_Tail",
+   "node": "Tail",
+   "vertexCount": 4091,
+   "vertexOffset": 14025540,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 4437,
+     "indexOffset": 14156452
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_WingInner_L",
+   "node": "WingInner_L",
+   "vertexCount": 1611,
+   "vertexOffset": 14174200,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 1629,
+     "indexOffset": 14225752
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_WingInner_R",
+   "node": "WingInner_R",
+   "vertexCount": 1613,
+   "vertexOffset": 14232268,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 1629,
+     "indexOffset": 14283884
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_WingOuter_L",
+   "node": "WingOuter_L",
+   "vertexCount": 882,
+   "vertexOffset": 14290400,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 882,
+     "indexOffset": 14318624
+    },
+    {
+     "material": "Distant",
+     "indexCount": 6,
+     "indexOffset": 14322152
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_WingOuter_R",
+   "node": "WingOuter_R",
+   "vertexCount": 888,
+   "vertexOffset": 14322176,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 882,
+     "indexOffset": 14350592
+    },
+    {
+     "material": "Distant",
+     "indexCount": 6,
+     "indexOffset": 14354120
+    }
+   ]
+  }
+ ],
+ "legs": [
+  {
+   "name": "N",
+   "fold": 103.3,
+   "travel": 0.54,
+   "radius": 0.21999999999999997,
+   "boxCentre": [
+    0.0,
+    -0.6878522202974495,
+    4.1084567969917885e-09
+   ],
+   "boxSize": [
+    0.3380400091409683,
+    1.4106675795979196,
+    0.3954571455324186
+   ]
+  },
+  {
+   "name": "L",
+   "fold": -90.0,
+   "travel": 1.3,
+   "radius": 0.355,
+   "boxCentre": [
+    -0.11088711000515467,
+    -0.9065161403086627,
+    2.8610229563241774e-07
+   ],
+   "boxSize": [
+    0.45125775425430015,
+    1.8917866875458689,
+    0.6390000343322754
+   ]
+  },
+  {
+   "name": "R",
+   "fold": -90.0,
+   "travel": 1.3,
+   "radius": 0.355,
+   "boxCentre": [
+    0.11088711000515467,
+    -0.9065161403086627,
+    2.8610229563241774e-07
+   ],
+   "boxSize": [
+    0.45125775425430015,
+    1.8917866875458689,
+    0.6390000343322754
+   ]
+  }
+ ],
+ "massAt": [
+  {
+   "name": "Nose",
+   "position": [
+    0.0,
+    -0.2,
+    6.4
+   ]
+  },
+  {
+   "name": "Fuselage_F",
+   "position": [
+    0.0,
+    -0.2,
+    3.6
+   ]
+  },
+  {
+   "name": "Canopy",
+   "position": [
+    0.0,
+    0.67,
+    3.65
+   ]
+  },
+  {
+   "name": "Cheek_R",
+   "position": [
+    1.08,
+    -0.1,
+    2.26
+   ]
+  },
+  {
+   "name": "Canard_R",
+   "position": [
+    1.65,
+    0.42,
+    2.12
+   ]
+  },
+  {
+   "name": "Intake_R",
+   "position": [
+    1.24,
+    -0.15,
+    -0.84
+   ]
+  },
+  {
+   "name": "WingInner_R",
+   "position": [
+    2.05,
+    0.15,
+    -1.39
+   ]
+  },
+  {
+   "name": "WingOuter_R",
+   "position": [
+    3.35,
+    0.1,
+    -2.0
+   ]
+  },
+  {
+   "name": "ElevonInner_R",
+   "position": [
+    2.16,
+    0.14,
+    -3.9
+   ]
+  },
+  {
+   "name": "ElevonOuter_R",
+   "position": [
+    3.28,
+    0.11,
+    -3.55
+   ]
+  },
+  {
+   "name": "FinBase",
+   "position": [
+    0.0,
+    1.38,
+    -3.9
+   ]
+  },
+  {
+   "name": "FinTop",
+   "position": [
+    0.0,
+    2.26,
+    -4.56
+   ]
+  },
+  {
+   "name": "Rudder",
+   "position": [
+    0.0,
+    1.7,
+    -5.35
+   ]
+  },
+  {
+   "name": "Engine_R",
+   "position": [
+    0.55,
+    0.0,
+    -4.6
+   ]
+  },
+  {
+   "name": "Tail",
+   "position": [
+    0.0,
+    0.0,
+    -5.2
+   ]
+  },
+  {
+   "name": "Cheek_L",
+   "position": [
+    -1.08,
+    -0.1,
+    2.26
+   ]
+  },
+  {
+   "name": "Canard_L",
+   "position": [
+    -1.65,
+    0.42,
+    2.12
+   ]
+  },
+  {
+   "name": "Intake_L",
+   "position": [
+    -1.24,
+    -0.15,
+    -0.84
+   ]
+  },
+  {
+   "name": "WingInner_L",
+   "position": [
+    -2.05,
+    0.15,
+    -1.39
+   ]
+  },
+  {
+   "name": "WingOuter_L",
+   "position": [
+    -3.35,
+    0.1,
+    -2.0
+   ]
+  },
+  {
+   "name": "ElevonInner_L",
+   "position": [
+    -2.16,
+    0.14,
+    -3.9
+   ]
+  },
+  {
+   "name": "ElevonOuter_L",
+   "position": [
+    -3.28,
+    0.11,
+    -3.55
+   ]
+  },
+  {
+   "name": "Engine_L",
+   "position": [
+    -0.55,
+    0.0,
+    -4.6
+   ]
+  }
+ ],
+ "travel": [
+  {
+   "name": "Door_N",
+   "angle": 112
+  },
+  {
+   "name": "Cover_N",
+   "angle": 112
+  },
+  {
+   "name": "Door_R",
+   "angle": 121
+  },
+  {
+   "name": "Cover_R",
+   "angle": 121
+  },
+  {
+   "name": "Door_L",
+   "angle": 121
+  },
+  {
+   "name": "Cover_L",
+   "angle": 121
+  },
+  {
+   "name": "Airbrake_R",
+   "angle": 54
+  },
+  {
+   "name": "Airbrake_L",
+   "angle": 54
+  },
+  {
+   "name": "Canopy",
+   "angle": 36
+  },
+  {
+   "name": "ElevonInner_R",
+   "angle": 22
+  },
+  {
+   "name": "ElevonOuter_R",
+   "angle": 22
+  },
+  {
+   "name": "Canard_R",
+   "angle": 35
+  },
+  {
+   "name": "ElevonInner_L",
+   "angle": 22
+  },
+  {
+   "name": "ElevonOuter_L",
+   "angle": 22
+  },
+  {
+   "name": "Canard_L",
+   "angle": 35
+  },
+  {
+   "name": "Rudder",
+   "angle": 25
+  },
+  {
+   "name": "Gear_N",
+   "angle": 103.3
+  },
+  {
+   "name": "Gear_R",
+   "angle": 90
+  },
+  {
+   "name": "Gear_L",
+   "angle": 90
+  },
+  {
+   "name": "Hook",
+   "angle": 52
+  },
+  {
+   "name": "Petal_L00",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L01",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L02",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L03",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L04",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L05",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L06",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L07",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L08",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L09",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L10",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L11",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L12",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L13",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L14",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L15",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L16",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L17",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L18",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L19",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L20",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L21",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L22",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L23",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L24",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L25",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L26",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L27",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L28",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L29",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L30",
+   "angle": 12
+  },
+  {
+   "name": "Petal_L31",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R00",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R01",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R02",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R03",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R04",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R05",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R06",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R07",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R08",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R09",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R10",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R11",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R12",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R13",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R14",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R15",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R16",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R17",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R18",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R19",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R20",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R21",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R22",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R23",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R24",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R25",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R26",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R27",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R28",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R29",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R30",
+   "angle": 12
+  },
+  {
+   "name": "Petal_R31",
+   "angle": 12
+  }
+ ]
+}

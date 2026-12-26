@@ -1,0 +1,15 @@
+{
+    "name": "Sea Mist",
+    "pattern": "mist",
+    "brightness": 0.6,
+    "top": "939da3",
+    "belly": "afb9bb",
+    "spine": "879298",
+    "spine_start": 6.48,
+    "nose": "67747a",
+    "fin": "889398",
+    "tip": "7b898f",
+    "crest": "667479",
+    "roundel": ["717d81", "a6afb2", "707b80"],
+    "heat": "606870"
+}

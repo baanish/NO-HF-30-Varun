@@ -1,0 +1,596 @@
+{
+  "JsonVersion": 6,
+  "MapKey": {
+    "Type": "GameWorldPrefab",
+    "Path": "Terrain_naval"
+  },
+  "missionSettings": {
+    "description": "Fly the HF-30 Varun. Join PALA, then pick Broken Atoll Airbase for a runway or the Hyperion for the ramp.\n\nTargets: two unarmed Crickets circling between the two bases, five trucks at the west coast landing 27 km north of the Hyperion, and a BDF corvette 25 km east of it. The corvette shoots back.",
+    "allowEventContent": false,
+    "Tags": [],
+    "playerMode": "SingleAndMultiplayer",
+    "allowRespawn": true,
+    "playerStartingRank": 6,
+    "rankMultiplier": 1,
+    "successfulSortieBonus": 0.25,
+    "nuclearEscalationThreshold": 0,
+    "strategicEscalationThreshold": 0,
+    "minRankTacticalWarhead": 0,
+    "minRankStrategicWarhead": 0,
+    "cameraStartPosition": {
+      "IsOverride": false,
+      "Value": {
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 0
+        }
+      }
+    },
+    "missionRoads": {
+      "roads": []
+    },
+    "missionSeaLanes": {
+      "roads": []
+    },
+    "wrecksMaxNumber": 0,
+    "wrecksDecayTime": 0
+  },
+  "environment": {
+    "timeOfDay": 12,
+    "timeFactor": 0,
+    "weatherIntensity": 0,
+    "cloudAltitude": 1800,
+    "windSpeed": 0,
+    "windTurbulence": 0,
+    "windHeading": 0,
+    "windRandomHeading": 0,
+    "moonPhase": 14
+  },
+  "aircraft": [
+    {
+      "type": "COIN",
+      "faction": "Boscali",
+      "UniqueName": "Cricket 1",
+      "globalPosition": {
+        "x": -58000,
+        "y": 1500,
+        "z": -31000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "playerControlled": false,
+      "playerControlledPriority": 0,
+      "savedLoadout": {
+        "Selected": [
+          {
+            "Key": ""
+          },
+          {
+            "Key": ""
+          },
+          {
+            "Key": ""
+          },
+          {
+            "Key": ""
+          },
+          {
+            "Key": ""
+          },
+          {
+            "Key": ""
+          }
+        ]
+      },
+      "livery": 0,
+      "liveryType": "Builtin",
+      "liveryName": "",
+      "fuel": 1,
+      "skill": 0.3,
+      "bravery": 0.1,
+      "startingSpeed": 120
+    },
+    {
+      "type": "COIN",
+      "faction": "Boscali",
+      "UniqueName": "Cricket 2",
+      "globalPosition": {
+        "x": -57700,
+        "y": 1500,
+        "z": -31000
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "playerControlled": false,
+      "playerControlledPriority": 0,
+      "savedLoadout": {
+        "Selected": [
+          {
+            "Key": ""
+          },
+          {
+            "Key": ""
+          },
+          {
+            "Key": ""
+          },
+          {
+            "Key": ""
+          },
+          {
+            "Key": ""
+          },
+          {
+            "Key": ""
+          }
+        ]
+      },
+      "livery": 0,
+      "liveryType": "Builtin",
+      "liveryName": "",
+      "fuel": 1,
+      "skill": 0.3,
+      "bravery": 0.1,
+      "startingSpeed": 120
+    }
+  ],
+  "vehicles": [
+    {
+      "type": "Truck2-M",
+      "faction": "Boscali",
+      "UniqueName": "BDF truck 1",
+      "globalPosition": {
+        "x": -39670.758,
+        "y": 12.733,
+        "z": -9590.271
+      },
+      "rotation": {
+        "x": 0,
+        "y": -0.258819,
+        "z": 0,
+        "w": 0.965926
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    },
+    {
+      "type": "Truck2-M",
+      "faction": "Boscali",
+      "UniqueName": "BDF truck 2",
+      "globalPosition": {
+        "x": -39682.633,
+        "y": 13.624,
+        "z": -9617.95
+      },
+      "rotation": {
+        "x": 0,
+        "y": -0.258819,
+        "z": 0,
+        "w": 0.965926
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    },
+    {
+      "type": "Truck2-M",
+      "faction": "Boscali",
+      "UniqueName": "BDF truck 3",
+      "globalPosition": {
+        "x": -39696.813,
+        "y": 14.463,
+        "z": -9646.222
+      },
+      "rotation": {
+        "x": 0,
+        "y": -0.258819,
+        "z": 0,
+        "w": 0.965926
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    },
+    {
+      "type": "Truck2-M",
+      "faction": "Boscali",
+      "UniqueName": "BDF truck 4",
+      "globalPosition": {
+        "x": -39854.46,
+        "y": 17.184,
+        "z": -9771.423
+      },
+      "rotation": {
+        "x": -0.016458,
+        "y": 0.530031,
+        "z": -0.006754,
+        "w": -0.847792
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    },
+    {
+      "type": "Truck2-FT",
+      "faction": "Boscali",
+      "UniqueName": "BDF truck 5",
+      "globalPosition": {
+        "x": -39873.688,
+        "y": 17.05,
+        "z": -9762.696
+      },
+      "rotation": {
+        "x": -0.002781,
+        "y": 0.540879,
+        "z": 0.005803,
+        "w": -0.841076
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    }
+  ],
+  "ships": [
+    {
+      "type": "FleetCarrier1",
+      "faction": "Primeva",
+      "globalPosition": {
+        "x": -44692.49,
+        "y": 5.63970947,
+        "z": -36468.8672
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0.719034255,
+        "z": 0,
+        "w": 0.6949746
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 100
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "UniqueName": "Hyperion",
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    },
+    {
+      "type": "Corvette1",
+      "faction": "Boscali",
+      "UniqueName": "BDF corvette",
+      "globalPosition": {
+        "x": -19692.489999999998,
+        "y": 7.604,
+        "z": -36468.8672
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    }
+  ],
+  "buildings": [],
+  "scenery": [],
+  "containers": [],
+  "missiles": [],
+  "pilots": [],
+  "factions": [
+    {
+      "factionName": "Boscali",
+      "preventJoin": true,
+      "preventDonation": true,
+      "supplies": [
+        {
+          "UnitType": "COIN",
+          "Count": 99
+        },
+        {
+          "UnitType": "trainer",
+          "Count": 99
+        },
+        {
+          "UnitType": "AttackHelo1",
+          "Count": 99
+        },
+        {
+          "UnitType": "Fighter1",
+          "Count": 99
+        },
+        {
+          "UnitType": "SmallFighter1",
+          "Count": 99
+        },
+        {
+          "UnitType": "QuadVTOL1",
+          "Count": 99
+        },
+        {
+          "UnitType": "Multirole1",
+          "Count": 99
+        },
+        {
+          "UnitType": "EW1",
+          "Count": 99
+        },
+        {
+          "UnitType": "Darkreach",
+          "Count": 99
+        },
+        {
+          "UnitType": "UtilityHelo1",
+          "Count": 99
+        },
+        {
+          "UnitType": "CAS1",
+          "Count": 99
+        },
+        {
+          "UnitType": "FastBomber1",
+          "Count": 99
+        },
+        {
+          "UnitType": "VTOLTrainer1",
+          "Count": 99
+        }
+      ],
+      "startingBalance": 999999,
+      "playerJoinAllowance": 9999,
+      "playerTaxRate": 0.2,
+      "regularIncome": 0,
+      "excessFundsDistributePercent": 0.25,
+      "killReward": 1,
+      "airSkillMultiplier": 1,
+      "surfaceSkillMultiplier": 1,
+      "startingWarheads": 999,
+      "reserveWarheads": 0,
+      "reserveAirframes": 0,
+      "extraReservesPerPlayer": 0,
+      "AIAircraftLimit": 0,
+      "reduceAIPerFriendlyPlayer": 0,
+      "addAIPerEnemyPlayer": 0,
+      "restrictions": {
+        "aircraft": [],
+        "weapons": []
+      },
+      "cameraStartPosition": {
+        "IsOverride": false,
+        "Value": {
+          "Position": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "Rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 0
+          }
+        }
+      }
+    },
+    {
+      "factionName": "Primeva",
+      "preventJoin": false,
+      "preventDonation": true,
+      "supplies": [
+        {
+          "UnitType": "COIN",
+          "Count": 99
+        },
+        {
+          "UnitType": "trainer",
+          "Count": 99
+        },
+        {
+          "UnitType": "AttackHelo1",
+          "Count": 99
+        },
+        {
+          "UnitType": "Fighter1",
+          "Count": 99
+        },
+        {
+          "UnitType": "SmallFighter1",
+          "Count": 99
+        },
+        {
+          "UnitType": "QuadVTOL1",
+          "Count": 99
+        },
+        {
+          "UnitType": "Multirole1",
+          "Count": 99
+        },
+        {
+          "UnitType": "EW1",
+          "Count": 99
+        },
+        {
+          "UnitType": "Darkreach",
+          "Count": 99
+        },
+        {
+          "UnitType": "UtilityHelo1",
+          "Count": 99
+        },
+        {
+          "UnitType": "CAS1",
+          "Count": 99
+        },
+        {
+          "UnitType": "FastBomber1",
+          "Count": 99
+        },
+        {
+          "UnitType": "VTOLTrainer1",
+          "Count": 99
+        }
+      ],
+      "startingBalance": 999999,
+      "playerJoinAllowance": 9999,
+      "playerTaxRate": 0.2,
+      "regularIncome": 0,
+      "excessFundsDistributePercent": 0.25,
+      "killReward": 1,
+      "airSkillMultiplier": 1,
+      "surfaceSkillMultiplier": 1,
+      "startingWarheads": 999,
+      "reserveWarheads": 0,
+      "reserveAirframes": 0,
+      "extraReservesPerPlayer": 0,
+      "AIAircraftLimit": 0,
+      "reduceAIPerFriendlyPlayer": 0,
+      "addAIPerEnemyPlayer": 0,
+      "restrictions": {
+        "aircraft": [],
+        "weapons": []
+      },
+      "cameraStartPosition": {
+        "IsOverride": false,
+        "Value": {
+          "Position": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "Rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 0
+          }
+        }
+      }
+    }
+  ],
+  "airbases": [
+    {
+      "IsOverride": true,
+      "faction": "Primeva",
+      "UniqueName": "SW Airbase",
+      "DisplayName": "Broken Atoll Airbase",
+      "Disabled": false,
+      "Capturable": false,
+      "CaptureDefense": 10,
+      "CaptureRange": 1394,
+      "Center": {
+        "x": -74591.8,
+        "y": 12.5,
+        "z": -28639.36
+      },
+      "SelectionPosition": {
+        "x": -74591.8,
+        "y": 12.5,
+        "z": -28639.36
+      },
+      "Tower": "",
+      "VerticalLandingPoints": [],
+      "ServicePoints": [],
+      "roads": {
+        "roads": []
+      },
+      "runways": []
+    }
+  ],
+  "objectives": [
+    {
+      "Type": "None",
+      "UniqueName": "Mission Start",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": []
+    }
+  ],
+  "outcomes": []
+}

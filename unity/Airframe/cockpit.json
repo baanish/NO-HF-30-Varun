@@ -1,0 +1,105 @@
+{
+  "meshes": [
+    {
+      "name": "varun_cockpit_interior",
+      "node": "cockpit_interior",
+      "vertexCount": 31872,
+      "vertexOffset": 0,
+      "submeshes": [
+        {
+          "material": "cockpit",
+          "indexOffset": 1019904,
+          "indexCount": 54768
+        }
+      ]
+    },
+    {
+      "name": "varun_targetScreen",
+      "node": "targetScreen",
+      "vertexCount": 12,
+      "vertexOffset": 1238976,
+      "submeshes": [
+        {
+          "material": "cockpit",
+          "indexOffset": 1239360,
+          "indexCount": 18
+        }
+      ]
+    },
+    {
+      "name": "varun_warningLights",
+      "node": "warningLights",
+      "vertexCount": 96,
+      "vertexOffset": 1239432,
+      "submeshes": [
+        {
+          "material": "cockpit",
+          "indexOffset": 1242504,
+          "indexCount": 168
+        }
+      ]
+    },
+    {
+      "name": "varun_warningLightsTerrain",
+      "node": "warningLightsTerrain",
+      "vertexCount": 96,
+      "vertexOffset": 1243176,
+      "submeshes": [
+        {
+          "material": "cockpit",
+          "indexOffset": 1246248,
+          "indexCount": 168
+        }
+      ]
+    },
+    {
+      "name": "varun_joystick",
+      "node": "joystick",
+      "vertexCount": 4240,
+      "vertexOffset": 1246920,
+      "submeshes": [
+        {
+          "material": "cockpit",
+          "indexOffset": 1382600,
+          "indexCount": 7080
+        }
+      ]
+    },
+    {
+      "name": "varun_throttle",
+      "node": "throttle",
+      "vertexCount": 2816,
+      "vertexOffset": 1410920,
+      "submeshes": [
+        {
+          "material": "cockpit",
+          "indexOffset": 1501032,
+          "indexCount": 4704
+        }
+      ]
+    },
+    {
+      "name": "varun_cockpit_interior_simple",
+      "node": "cockpit_interior_simple",
+      "vertexCount": 2112,
+      "vertexOffset": 1519848,
+      "submeshes": [
+        {
+          "material": "cockpit",
+          "indexOffset": 1587432,
+          "indexCount": 3696
+        }
+      ]
+    }
+  ],
+  "joystick": {
+    "x": 0.396,
+    "y": 0.218,
+    "z": 3.67
+  },
+  "throttle": {
+    "x": -0.39,
+    "y": 0.114,
+    "z": 3.6109999999999998
+  }
+}

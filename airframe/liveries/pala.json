@@ -1,0 +1,11 @@
+{
+    "name": "PALA Matte Black",
+    "faction": "PALA",
+    "top": "313031",
+    "belly": "313031",
+    "nose": "313131",
+    "heat": "4c403c",
+    "edge": "101319",
+    "wing_badge": [9.88, 3.63, 0.75],
+    "fin_badge": [12.30, 2.26, 0.73]
+}

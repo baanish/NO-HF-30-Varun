@@ -1,0 +1,10 @@
+{
+ "liveries": [
+  { "name": "BDF Matte Gray", "side": "BDF", "texture": "varun_livery_bdf", "colour": [123, 123, 123], "gloss": 0 },
+  { "name": "PALA Matte Black", "side": "PALA", "texture": "varun_livery_pala", "colour": [49, 48, 49], "gloss": 0 },
+  { "name": "Sea Mist", "side": "", "texture": "varun_livery_sea_mist", "colour": [116, 124, 129], "gloss": 0 },
+  { "name": "Blue Reef", "side": "", "texture": "varun_livery_blue_reef", "colour": [53, 85, 105], "gloss": 0 },
+  { "name": "Flight Test", "side": "", "texture": "varun_livery_flight_test", "colour": [125, 131, 135], "gloss": 0 },
+  { "name": "PALA Navy", "side": "PALA", "texture": "varun_livery_navy", "colour": [92, 112, 130], "gloss": 0 }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+    "name": "Blue Reef",
+    "pattern": "splinter",
+    "brightness": 0.4,
+    "top": "355569",
+    "belly": "77929d",
+    "nose": "243645",
+    "teal": "5c8994",
+    "shadow": "1b354d",
+    "aft": "203c55",
+    "highlight": "87a8ad",
+    "outer_dark": "233e5a",
+    "outer_light": "548291",
+    "canard": "24435e",
+    "fin_leading": "839da7",
+    "fin": "1d344d",
+    "rudder": "47848e",
+    "tip": "f29935",
+    "crest": "e3e5d8",
+    "roundel": ["1e6059", "ede8dc", "d77d32"],
+    "heat": "606870"
+}

@@ -1,0 +1,21 @@
+__pycache__/
+.venv/
+.cache/
+build/
+src/**/bin/
+src/**/obj/
+tools/local-paths.json
+*.blend[0-9]
+airframe/*.npz
+airframe/rig.json
+airframe/fuel_tank.json
+airframe/Varun-panels.png
+airframe/Varun-proposal.png
+airframe/grey*/
+airframe/lines*/
+# The aircraft's Unity folder is generated from the stock Revoker by every build (unity/Assets/Editor/VarunBuild.cs).
+unity/Assets/Blueprinter/Mods/
+unity/Assets/Blueprinter/Mods.meta
+unity/Assets/TextMesh Pro/
+unity/Assets/TextMesh Pro.meta
+airframe/paint/

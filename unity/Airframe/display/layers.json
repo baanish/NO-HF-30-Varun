@@ -1,0 +1,166 @@
+{
+ "size": 512,
+ "layers": [
+  {
+   "name": "Fuselage",
+   "x": 216,
+   "y": 234,
+   "width": 80,
+   "height": 192
+  },
+  {
+   "name": "Fuselage_F",
+   "x": 223,
+   "y": 54,
+   "width": 66,
+   "height": 181
+  },
+  {
+   "name": "Nose",
+   "x": 237,
+   "y": 5,
+   "width": 38,
+   "height": 50
+  },
+  {
+   "name": "Tail",
+   "x": 246,
+   "y": 484,
+   "width": 20,
+   "height": 23
+  },
+  {
+   "name": "Cheek_L",
+   "x": 207,
+   "y": 150,
+   "width": 21,
+   "height": 85
+  },
+  {
+   "name": "Cheek_R",
+   "x": 284,
+   "y": 151,
+   "width": 22,
+   "height": 84
+  },
+  {
+   "name": "Canard_L",
+   "x": 174,
+   "y": 173,
+   "width": 34,
+   "height": 50
+  },
+  {
+   "name": "Canard_R",
+   "x": 304,
+   "y": 173,
+   "width": 34,
+   "height": 50
+  },
+  {
+   "name": "Intake_L",
+   "x": 208,
+   "y": 234,
+   "width": 9,
+   "height": 192
+  },
+  {
+   "name": "Intake_R",
+   "x": 295,
+   "y": 234,
+   "width": 9,
+   "height": 192
+  },
+  {
+   "name": "WingInner_L",
+   "x": 155,
+   "y": 222,
+   "width": 63,
+   "height": 232
+  },
+  {
+   "name": "WingInner_R",
+   "x": 294,
+   "y": 222,
+   "width": 63,
+   "height": 232
+  },
+  {
+   "name": "WingOuter_L",
+   "x": 101,
+   "y": 281,
+   "width": 56,
+   "height": 121
+  },
+  {
+   "name": "WingOuter_R",
+   "x": 355,
+   "y": 282,
+   "width": 56,
+   "height": 120
+  },
+  {
+   "name": "ElevonInner_L",
+   "x": 156,
+   "y": 396,
+   "width": 47,
+   "height": 51
+  },
+  {
+   "name": "ElevonInner_R",
+   "x": 309,
+   "y": 396,
+   "width": 47,
+   "height": 51
+  },
+  {
+   "name": "ElevonOuter_L",
+   "x": 114,
+   "y": 388,
+   "width": 43,
+   "height": 36
+  },
+  {
+   "name": "ElevonOuter_R",
+   "x": 355,
+   "y": 388,
+   "width": 43,
+   "height": 36
+  },
+  {
+   "name": "Engine_L",
+   "x": 212,
+   "y": 425,
+   "width": 39,
+   "height": 82
+  },
+  {
+   "name": "Engine_R",
+   "x": 261,
+   "y": 425,
+   "width": 39,
+   "height": 82
+  },
+  {
+   "name": "FinBase",
+   "x": 249,
+   "y": 331,
+   "width": 14,
+   "height": 62
+  },
+  {
+   "name": "FinTop",
+   "x": 249,
+   "y": 392,
+   "width": 14,
+   "height": 56
+  },
+  {
+   "name": "Rudder",
+   "x": 249,
+   "y": 448,
+   "width": 14,
+   "height": 37
+  }
+ ]
+}

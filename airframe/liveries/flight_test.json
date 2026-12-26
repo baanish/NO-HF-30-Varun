@@ -1,0 +1,23 @@
+{
+    "name": "Flight Test",
+    "pattern": "test",
+    "brightness": 0.4,
+    "top": "bec6cc",
+    "belly": "a6b3bb",
+    "nose": "273e58",
+    "spine_start": 4.20,
+    "spine_end": 10.66,
+    "tail_band": "eb481b",
+    "outer": "ed4e20",
+    "wing_band": "243446",
+    "wing_tip": "182e45",
+    "canard": "ef5021",
+    "canard_band": "22384c",
+    "fin": "ec4616",
+    "tip": "21364c",
+    "fin_band": "26394b",
+    "crest": "fff9e9",
+    "rim": "233647",
+    "roundel": ["256349", "faf6e0", "ef711b"],
+    "heat": "606870"
+}

@@ -1,0 +1,11 @@
+{
+    "name": "BDF Matte Gray",
+    "faction": "BDF",
+    "top": "7b7b7b",
+    "belly": "7b7b7b",
+    "nose": "7b797b",
+    "heat": "655d59",
+    "edge": "13181d",
+    "wing_badge": [9.88, 3.63, 0.84],
+    "fin_badge": [12.23, 1.58, 0.65]
+}

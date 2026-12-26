@@ -1,0 +1,16 @@
+{
+    "name": "PALA Navy",
+    "faction": "PALA",
+    "top": "5c7082",
+    "belly": "adb5ba",
+    "demarcation": [-0.20, -0.08],
+    "heat": "606870",
+    "number": "1d354b",
+    "stencil": "17212a",
+    "wing_badge": [9.88, 3.63, 0.68],
+    "fin_badge": [12.30, 2.26, 0.74],
+    "nose_number": [1.80, -0.14, 0.66],
+    "fin_number": [11.92, 1.61, 0.72],
+    "fin_word": [11.31, 1.31, 0.53],
+    "rescue": [3.70, 0.11, 0.53]
+}

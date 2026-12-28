@@ -20,13 +20,15 @@ namespace VarunEditor
 {
     public static class VarunEngines
     {
-        // Per engine: 36 kN dry and 54 kN in full afterburner. A turbojet at full throttle gives 0.99816 of its maxThrust
+        // Per engine: 50 kN dry and 75 kN in full afterburner. A turbojet at full throttle gives 0.99816 of its maxThrust
         // (94,825 N measured from the Revoker's 95,000). Fuel flow follows the Revoker's flow for the same thrust.
-        const float MaxThrust = 36066f;
-        const float AfterburnerThrust = 18000f;
-        const float FuelIdle = 0.095f;
-        const float FuelDry = 0.57f;
-        const float FuelAfterburner = 1.8f;
+        const float DryThrust = 50000f;
+        const float AfterburnerThrust = DryThrust * 0.5f;
+        internal const float RatedThrust = DryThrust + AfterburnerThrust;
+        const float MaxThrust = DryThrust / 0.99816f;
+        const float FuelIdle = 0.095f * DryThrust / 36000f;
+        const float FuelDry = 0.57f * DryThrust / 36000f;
+        const float FuelAfterburner = AfterburnerThrust / 10000f;
         const float EngineMass = 750f;
         const float LiftArea = 0.4f;
         const float DragArea = 0.15f;
@@ -195,7 +197,7 @@ namespace VarunEditor
                     var source = sources.GetArrayElementAtIndex(i);
                     source.FindPropertyRelative("thrustSourceObject").objectReferenceValue = engine.Part;
                     source.FindPropertyRelative("castTransform").objectReferenceValue = engine.Nozzle.transform;
-                    source.FindPropertyRelative("maxThrust").floatValue = MaxThrust + AfterburnerThrust;
+                    source.FindPropertyRelative("maxThrust").floatValue = RatedThrust;
                 }
             });
         }

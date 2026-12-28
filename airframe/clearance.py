@@ -79,7 +79,7 @@ def hook_reach():
             )
             assert reach > (1.40 if compression else 0.54)
             if pitch == 0:
-                assert abs(reach - 0.55) < 0.001
+                assert abs(reach - 0.85438) < 0.001
 
 
 def centreline(tag):

@@ -1,6 +1,6 @@
 # HF-30 Varun sounds
 
-The clips are edits of the recordings below, not audio from Nuclear Option or another mod. Each WAV is mono, 32 kHz, 16-bit PCM. To cut them again, put the source files in one directory and run `uv run tools/cut_audio.py INPUT_DIR unity/Audio` from the repo root.
+The clips are edits of the recordings below, not audio from Nuclear Option or another mod. Each WAV is 32 kHz, 16-bit PCM. The game's 3D engine sources sum the channels of stock stereo recordings. The engine and afterburner WAVs carry the same samples in both channels to match that gain. Airframe and gun clips are mono. To cut them again, put the source files in one directory and run `uv run tools/cut_audio.py INPUT_DIR unity/Audio` from the repo root.
 
 ## Engine
 

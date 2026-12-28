@@ -4,29 +4,35 @@ The HF-30 Varun is a small twin-engine strike fighter for PALA in Nuclear Option
 
 ## Install
 
-Version 0.1.0 is a pre-release for Nuclear Option 0.35.4 and requires BepInEx 5 plus [Blueprinter 2.2.2 or later](https://github.com/nikkorap/NOBlueprinter-Releases/releases).
+Version 0.1.1 is a pre-release for Nuclear Option 0.35.4 and requires BepInEx 5 plus [Blueprinter 2.2.2 or later](https://github.com/nikkorap/NOBlueprinter-Releases/releases).
 
 1. Close the game, install BepInEx 5 next to `NuclearOption.exe`, and place Blueprinter in `BepInEx/plugins/`.
-2. Extract `HF-30-Varun-v0.1.0-plugin-only.zip` next to `NuclearOption.exe`. This creates `BepInEx/plugins/baanish.varun/` (keep the DLL and `.nobp` file together in that folder).
-3. Launch the game and check `BepInEx/LogOutput.log` for `HF-30 Varun 0.1.0 (baanish.varun)`.
+2. Extract `HF-30-Varun-v0.1.1-plugin-only.zip` next to `NuclearOption.exe`. This creates `BepInEx/plugins/baanish.varun/` (keep the DLL and `.nobp` file together in that folder).
+3. Launch the game and check `BepInEx/LogOutput.log` for `HF-30 Varun 0.1.1 (baanish.varun)`.
 
-To update later, delete `BepInEx/plugins/baanish.varun/` before extracting the new version. Deleting that folder also uninstalls the mod.
+To update from 0.1.0, let the new files replace the old ones. The bundle keeps the name `varun_0.1.0.nobp` so Blueprinter finds only one copy.
+
+Custom liveries made for 0.1.0 still fit, but wing panel lines painted on them sit about 40 cm off the new grooves. Plain paint and markings aren't affected.
+
+To uninstall, delete `BepInEx/plugins/baanish.varun/`.
 
 ## At a glance
 
 | | |
 |---|---|
-| Price and rank | $40M, rank 2 |
+| Price and rank | $45M, rank 2 |
 | Length and span | 14.3 m and 9.0 m |
 | Weight | 7,000 kg empty, 12,000 kg maximum |
 | Fuel | 1,900 kg (2,900 kg with the conformal tank) |
-| Engines | Two, 72 kN combined dry and 108 kN with afterburner |
+| Engines | Two, 100 kN combined dry and 150 kN with afterburner |
 | Radar range setting | 26 km (compared to 40 km on the Revoker) |
 | Liveries | BDF Matte Gray, PALA Matte Black, PALA Navy, Sea Mist, Blue Reef, Flight Test |
 
-## First flight
+## Missions
 
-The practice mission is a separate download. Extract `HF-30-Varun-v0.1.0-practice-mission.zip` into `%USERPROFILE%\AppData\LocalLow\Shockfront\NuclearOption\Missions\`, then pick **HF-30 Varun - First Flight** among your own missions. Join PALA and choose Broken Atoll Airbase for the runway or the Hyperion for the ramp.
+**HF-30 Varun - Hyperion Strike** comes with the mod. Pick it under **Missions** in the game's mission list, in single player or when you host a multiplayer game. Fly for PALA from the Hyperion and strike the island base at Hogshead, or defend the base for BDF and sink the Hyperion. To hide it, turn off **Missions > HF-30 Varun - Hyperion Strike** in the F1 menu or `BepInEx/config/baanish.varun.cfg`.
+
+The practice mission is a separate download. Extract `HF-30-Varun-v0.1.1-practice-mission.zip` into `%USERPROFILE%\AppData\LocalLow\Shockfront\NuclearOption\Missions\`, then pick **HF-30 Varun - First Flight** among your own missions. Join PALA and choose Broken Atoll Airbase for the runway or the Hyperion for the ramp.
 
 By default, PALA gets one Varun for every two Compasses across its starting reserve and factory deliveries. The host can turn this off (taking effect from the next mission load) via **Missions > StockMissionSupply** in `BepInEx/config/baanish.varun.cfg`. Missions that set their own Varuns are unaffected.
 
@@ -54,5 +60,9 @@ The custom models and art are AI-made, since I don't have the skills to make the
 Sounds are edited from public domain and CC0 recordings; see [the sound credits](unity/Audio/CREDITS.md) for the full list. [Blueprinter](https://github.com/nikkorap/NOBlueprinter-Releases) is by nikkorap, and Nuclear Option belongs to Shockfront.
 
 Released under the MIT licence (see `LICENSE`).
+
+## Notice
+
+This project is an unofficial community modification and is not affiliated with, sponsored by, or endorsed by Shockfront Studios Pty Ltd. Original Nuclear Option assets, vehicle designs, audio, and code are Copyright Shockfront Studios Pty Ltd 2026. All rights reserved. Nuclear Option, the Nuclear Option logo, Shockfront Studios, the Shockfront Studios logo, and all associated logos, illustrations, images, names, vehicles, aircraft, locations, weapons, characters, and the distinctive likeness thereof, are either ® or ™, and/or © Shockfront Studios Pty Ltd, variably registered around the world. Developed and published by Shockfront Studios Pty Ltd. All other trademarks, logos, and copyrights are property of their respective owners.
 
 [Changelog](CHANGELOG.md) | [Build the mod](BUILD.md) | [Blender model](docs/blender.md)

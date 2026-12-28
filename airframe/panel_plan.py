@@ -50,7 +50,7 @@ class Hatch:
 HATCHES = {
     "A": Hatch("Avionics bay", ("Cockpit_shell",), "side", 2.52, -0.14, 0.62, 0.32),
     "B": Hatch(
-        "Boarding step (left)", ("Cheek_",), "side", 3.76, -0.05, 0.29, 0.14, 0.03, port_only=True
+        "Upper foothold (left)", ("Cheek_",), "side", 3.76, -0.05, 0.29, 0.14, 0.03, port_only=True
     ),
     "C": Hatch("Canopy hinge access", ("Cockpit_shell",), "top", 5.85, 0, 0.38, 0.32),
     "D": Hatch("Foreplane bearing", ("CanardStub",), "top", 5.5541, 1.135, 0.24, 0.24, 0.12),
@@ -60,7 +60,7 @@ HATCHES = {
     "F": Hatch("Wing inspection", WING, "top", 8.66, 1.93, 0.20, 0.20, 0.10),
     "G": Hatch("Gear hydraulics", ("Intake_",), "side", 8.87, -0.21, 0.40, 0.22),
     "H": Hatch("Engine bay cover", ("Centre_shell",), "bottom", 10.64, 0.605, 2.14, 0.72, 0.105),
-    "J": Hatch("Hook actuator", ("Centre_shell",), "bottom", 11.42, 0, 0.45, 0.28),
+    "J": Hatch("Hook actuator", ("Centre_shell",), "bottom", 10.26, 0, 0.45, 0.28),
     "K": Hatch("Rudder drive (left)", FIN, "side", 11.90, 1.32, 0.41, 0.21, port_only=True),
     "L": Hatch("Aft engine cowl", ("Afterbody_",), "bottom", 12.56, 0.565, 1.14, 0.64, 0.09),
     "M": Hatch("Inner elevon drive", WING, "bottom", 10.75, 2.40, 0.43, 0.20),
@@ -68,8 +68,26 @@ HATCHES = {
     "P": Hatch("Aft vent", ("Afterbody_",), "side", 12.39, -0.12, 0.30, 0.15, 0.025, slots=4),
     "R": Hatch("Engine inspection", ("Afterbody_",), "top", 12.39, 0.57, 0.36, 0.26),
     "T": Hatch("Outboard inspection", WING, "top", 9.57, 3.11, 0.16, 0.16, 0.08),
-    "V": Hatch("Spine cooling grille", ("Centre_shell",), "top", 6.97, 0, 0.38, 0.48, slots=5),
+    "V": Hatch("Spine service access panel", ("Centre_shell",), "top", 6.97, 0, 0.38, 0.48),
 }
+
+
+def hook_seam(s):
+    return np.maximum(np.exp(-((s - 12.11) / 0.024) ** 2), np.exp(-((s - 13.26) / 0.011) ** 2))
+
+
+def spars(s, span):
+    return s - 7.96 - 0.61 * (span - 1.5), s - 9.43 - 0.40 * np.maximum(span - 1.5, 0)
+
+
+def wing_joints(s, span, leading):
+    forward, aft = spars(s, span)
+    web = np.where((span >= 1.5) & (span <= 3.97), abs(forward) * 0.85, np.inf)
+    edge = np.minimum(abs(span - 1.5), abs(span - 3.97))
+    rib = np.minimum(abs(span - 2.8), np.where(leading >= 0, edge, np.inf))
+    rear = np.where(span <= 3.97, abs(aft) * 0.93, np.inf)
+    frame = np.where(span < 1.5, abs(s - 11.86), np.inf)
+    return np.minimum.reduce((abs(leading) * 0.69, web * 1.52, rib * 1.14, rear, frame))
 
 
 def layout(name, points):
@@ -108,11 +126,10 @@ def layout(name, points):
         strip_edge = leading + np.minimum((trailing - leading) * 0.12, 0.40 if is_wing else 0.23)
         strip = s < strip_edge
         tone[strip] = SHADES["edge"][0]
-        joint = np.minimum(abs(s - strip_edge), abs(y - 2.80) if is_wing else abs(z - 1.80))
         if is_wing:
-            inner = y <= 2.80
-            frames = np.minimum(abs(s - 9.43), abs(s - 11.86))
-            joint[inner] = np.minimum(joint[inner], frames[inner])
+            joint = wing_joints(s, y, s - strip_edge)
+        else:
+            joint = np.minimum(abs(s - strip_edge), abs(z - 1.80))
     access = np.full_like(s, np.inf)
     for h in HATCHES.values():
         if not name.startswith(h.parts):

@@ -5,6 +5,7 @@ import numpy as np
 import trimesh as tm
 import xatlas
 from scipy.interpolate import PchipInterpolator
+from scipy.ndimage import gaussian_filter1d
 
 HERE = Path(__file__).parent
 MOUNT = [5.894, 0.638, -0.593]
@@ -276,41 +277,98 @@ def painted_uv(m, box):
     return (([x, 4096 - y] + uv[tri] * [w, -h]) / 4096).astype("f")
 
 
-def nozzle(geometry, tag, centre):
-    def metal(name, mesh):
-        geometry[name + "|v"] = mesh.vertices.astype("f")
-        geometry[name + "|f"] = mesh.faces.astype("i")
-        geometry[name + "|uv"] = np.zeros((len(mesh.faces), 3, 2), "f")
-
+def nozzle_interior(geometry, spec, tag, centre):
     wall = [(12.68, 0.294), (13.075, 0.294), (13.30, 0.305), (13.38, 0.348),
             (13.55, 0.401), (13.762, 0.414), (13.762, 0.405), (13.70, 0.405),
-            (13.55, 0.388), (13.38, 0.331), (13.30, 0.295), (13.10, 0.284),
-            (13.075, 0.274), (12.73, 0.27)]
-    metal("Throat_" + tag, rings(wall, centre, 0, 64))
+            (13.55, 0.388), (13.38, 0.331), (13.30, 0.295), (13.075, 0.274), (12.73, 0.27)]
+    duct = [rings(wall, centre, 0, 64), rings([(12.728, 0.09), (12.89, 0.005)], centre, 0, 24)]
+    vee = [(12.808, -0.014), (12.788, 0), (12.808, 0.014),
+           (12.804, 0.016), (12.782, 0), (12.804, -0.016)]
+    for radius, count in [(0.12, 24), (0.24, 32)]:
+        duct.append(rings([(x, radius + d) for x, d in vee], centre, 0, count, hollow=True))
+    for i in range(8):
+        angle = (i + 0.5) * np.pi / 4
+        radial = np.array([0, np.cos(angle), np.sin(angle)])
+        tangent = np.array([0, -np.sin(angle), np.cos(angle)])
+        duct.append(loft([[[x, centre, 0] + r * radial + d * tangent for x, d in vee]
+                          for r in (0.133, 0.228)], channel=True))
+        angle = (i + 0.25) * np.pi / 4
+        bar = tm.creation.box([0.006, 0.174, 0.006])
+        bar.apply_translation([12.765, 0.184, 0])
+        bar.apply_transform(tm.transformations.rotation_matrix(angle, [1, 0, 0]))
+        duct.append(bar.apply_translation([0, centre, 0]))
 
-    collar = "Petals_" + tag
-    hardware = [tm.Trimesh(geometry[collar + "|v"], geometry[collar + "|f"])]
-    for x, r in [(12.84, 0.232), (12.83, 0.127), (13.08, 0.274), (13.31, 0.298), (13.55, 0.386), (13.692, 0.403)]:
-        hardware.append(rings([(x - 0.026, r), (x, r - 0.021), (x + 0.009, r - 0.021),
-                               (x + 0.022, r + 0.011), (x - 0.024, r + 0.011)], centre, 0, 48, hollow=True))
+    name = "Throat_" + tag
+    mesh = tm.util.concatenate(duct)
+    spec["parts"][name]["material"] = "Scorch"
+    geometry[name + "|v"] = mesh.vertices.astype("f")
+    geometry[name + "|f"] = mesh.faces.astype("i")
+    projection = np.array([[1, 2], [0, 2], [0, 1]])[abs(mesh.face_normals).argmax(1)]
+    coords = np.take_along_axis(mesh.triangles, projection[:, None, :], axis=2)
+    geometry[name + "|uv"] = (coords / [1.5, 0.75]).astype("f")
+
+
+def trim_petals(geometry, tag, centre):
     for i in range(16):
         angle = i * np.pi / 8
         radial = np.array([0, np.cos(angle), np.sin(angle)])
         tangent = np.array([0, -np.sin(angle), np.cos(angle)])
-        vane = tm.creation.box([0.036, 0.159, 0.014])
-        vane.vertices = vane.vertices @ np.array([[1, 0, 0], radial, tangent]) + [12.82, centre, 0] + 0.195 * radial
-        hardware.append(vane)
         blade = geometry[f"Petal_{tag}{2 * i:02}_visible|v"]
         along = (blade - [0, centre, 0]) @ tangent
         edge = abs(along) > 0.05
         blade[edge] -= 0.10 * along[edge, None] * tangent
         blade[edge] -= 0.004 * radial
-    metal(collar, tm.util.concatenate(hardware))
+
+
+def tail_outlet(geometry, spec):
+    """Roll the mapped heat shield into the dump outlet, keeping its skin and damage charts."""
+    body = geometry["Beavertail|v"].reshape(-1, 64, 3)
+    stations = [13.74, 13.765, 13.804, 13.846, 13.886, 13.91, 13.912,
+                13.955, 14.002, 14.043, 14.07, 14.08]
+    heights = [0.383, 0.364, 0.331, 0.292, 0.252, 0.227, 0.225,
+               0.18, 0.132, 0.091, 0.066, 0.055]
+    angle = np.arange(64) * np.pi / 32 - np.pi / 4
+    circle = np.column_stack((np.cos(angle), np.sin(angle)))
+    u = np.linspace(-1, 1, 17)
+    for row, x, height in zip(body[1:], stations, heights):
+        z = 0.455 * np.sin(u * np.arcsin(height / 0.455))
+        y = 0.51 - np.sqrt(0.455**2 - z**2)
+        side = np.column_stack((y, z))
+        crown = np.column_stack((-u * y[-1], height - 0.026 * u**2 * (height / 0.406)))
+        half = np.vstack((side[:-1], crown[:-1]))
+        section = gaussian_filter1d(np.vstack((half, -half)), 1.35, axis=0, mode="wrap")
+        neck = np.clip((x - 13.965) / 0.115, 0, 1)
+        row[:, 0] = x
+        row[:, 1:] = section + neck**2 * (3 - 2 * neck) * (circle * [0.055, height] - section)
+    geometry["Outlet_seam|v"][:] = body[6:8].reshape(-1, 3)
+    spec["parts"]["Outlet_seam"]["material"] = "OutletJoint"
+    around = np.roll(body, -1, axis=1) - np.roll(body, 1, axis=1)
+    normals = np.cross(around, np.gradient(body, axis=0))
+    normals /= np.linalg.norm(normals, axis=2, keepdims=True)
+    geometry["Beavertail|n"] = normals.reshape(-1, 3)
+    geometry["Outlet_seam|n"] = normals[6:8].reshape(-1, 3)
+    panel = geometry["Outlet_panel|v"].reshape(2, 64, 3)
+    panel[0] = body[-1]
+    panel[1, :, 0] = 14.085
+    panel[1, :, 1:] = 0.041 * circle
+
+    ferrule = rings([(14.084, 0.043), (14.087, 0.039), (14.086, 0.036), (14.078, 0.033),
+                     (14.078, 0.029), (14.09, 0.026), (14.091, 0.023), (14.048, 0.022),
+                     (14.048, 0.027), (14.073, 0.04)], 0, 0, 32, hollow=True)
+    bore = rings([(14.043, 0.023), (14.049, 0.023)], 0, 0, 24)
+    spec["parts"]["Fuel_dump"]["material"] = "Ferrule"
+    spec["parts"]["Fuel_dump_bore"] = dict(owner="Tail", material="Scorch", hinge=None)
+    for key, mesh in (("Fuel_dump", ferrule), ("Fuel_dump_bore", bore)):
+        geometry[key + "|v"] = mesh.vertices.astype("f")
+        geometry[key + "|f"] = mesh.faces.astype("i")
+        geometry[key + "|uv"] = mesh.triangles[:, :, 1:].astype("f")
 
 
 def equip(geometry, spec):
+    tail_outlet(geometry, spec)
     for tag, centre in [("L", -0.51), ("R", 0.51)]:
-        nozzle(geometry, tag, centre)
+        nozzle_interior(geometry, spec, tag, centre)
+        trim_petals(geometry, tag, centre)
     def add(group, owner, parts, box):
         for material, m in parts.items():
             key = group + "_" + material

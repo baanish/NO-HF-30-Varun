@@ -160,9 +160,11 @@ for owner, hull in hulls.items():
     data["Hull_" + owner + "|f"] = hull.faces
 for (one, a), (two, b) in combinations(hulls.items(), 2):
     assert not overlaps(a, b), (one, two)
-cast = np.array(spec["rigs"]["Hook"]["pivot"]) + [[0, 0, 0], [2.34, 0, 0]]
+hook = spec["rigs"]["Hook"]
+tilt = np.radians(hook["stowed_up"])
+cast = np.array(hook["pivot"]) + [[0, 0, 0], [2.34 * np.cos(tilt), 0, 2.34 * np.sin(tilt)]]
 planes = ConvexHull(hulls["Tail"].vertices).equations
-for t in np.linspace(0, 1, 105):
+for t in np.linspace(0, 1, 137):
     offsets = turn(cast, "Hook", t) @ planes[:, :3].T + planes[:, 3]
     assert offsets.min(0).max() > 0.01, ("hook line inside tail proxy", t)
 for name in ("Canard_L", "Canard_R"):

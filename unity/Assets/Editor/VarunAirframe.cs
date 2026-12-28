@@ -17,8 +17,8 @@ namespace VarunEditor
     {
         const string MeshFolder = VarunBuild.Folder + "/Airframe";
         const string SkinShader = "Assets/Blueprinter/_donotship/Shader/Shader Graphs_AircraftSkin_PLACEHOLDER.shader";
-        // The Revoker's untextured clear pane. Its canopy materials carry painted window outlines laid out for its own glass.
-        const string Glass = "Assets/Blueprinter/_donotship/Material/glass_int_PLACEHOLDER.mat";
+        const string Glass = "Assets/Blueprinter/_donotship/Material/fighter1_canopy_PLACEHOLDER.mat";
+        const string Optic = "Assets/Blueprinter/_donotship/Material/Glass_Missile_PLACEHOLDER.mat";
         // The Revoker's inner pane, whose shader draws the cracks. Its painted outlines are swapped for a clear texture.
         const string CrackingGlass = "Assets/Blueprinter/_donotship/Material/fighter1_glass_int_PLACEHOLDER.mat";
         const string GlassOutlines = "Texture2D_15033af04b7f42909945f09cd1b851a9";
@@ -36,6 +36,7 @@ namespace VarunEditor
             { "Alloy", (new Color(0.22f, 0.23f, 0.24f), 0.77f, 0.47f) },
             { "Rubber", (new Color(0.021f, 0.024f, 0.029f), 0f, 0.2f) },
             { "Exhaust", (new Color(0.09f, 0.105f, 0.12f), 0.77f, 0.47f) },
+            { "Ferrule", (new Color(0.041f, 0.035f, 0.03f), 0.49f, 0.16f) },
             { "Strip", (new Color(0.30f, 0.36f, 0.28f), 0f, 0.3f) },
             { "Distant", (new Color(0.36f, 0.38f, 0.41f), 0.05f, 0.35f) },
         };
@@ -217,21 +218,22 @@ namespace VarunEditor
             return sprite;
         }
 
-        public static Texture2D ImportPaint(string source, bool linear = false, bool alpha = false, bool normal = false)
+        public static Texture2D ImportPaint(string source, bool linear = false, bool alpha = false, bool normal = false, int width = 4096)
         {
             var path = MeshFolder + "/" + Path.GetFileName(source);
             File.Copy(source, Path.GetFullPath(Path.Combine(Application.dataPath, "..", path)), true);
             AssetDatabase.ImportAsset(path, ImportAssetOptions.ForceSynchronousImport);
             var importer = (TextureImporter)AssetImporter.GetAtPath(path);
-            importer.maxTextureSize = 4096;
+            importer.maxTextureSize = width;
             importer.textureType = normal ? TextureImporterType.NormalMap : TextureImporterType.Default;
             importer.sRGBTexture = !linear && !normal;
             importer.alphaSource = alpha ? TextureImporterAlphaSource.FromInput : TextureImporterAlphaSource.None;
+            importer.mipmapEnabled = true;
             importer.wrapMode = TextureWrapMode.Clamp;
             importer.anisoLevel = 8;
             importer.SaveAndReimport();
             var texture = AssetDatabase.LoadAssetAtPath<Texture2D>(path);
-            Require(texture != null && texture.width == 4096, $"{source} did not import at 4096 pixels");
+            Require(texture != null && texture.width == width, $"{source} did not import at {width} pixels");
             return texture;
         }
 
@@ -277,15 +279,14 @@ namespace VarunEditor
             var straight = WriteTexture("varun_normal", new Color(1f, 0.5f, 1f, 0.5f), true);
             var burnt = WriteTexture("varun_damage", new Color(0.17f, 0.15f, 0.14f, 0.85f), false);
 
-            Material Write(string name, Texture2D colour, float metallic, float smoothness)
+            Material Write(string name, Texture2D colour, Texture2D normal, Texture2D metal)
             {
                 var material = new Material(shader) { name = "varun_" + name };
-                var normal = name == "Skin" ? ImportPaint(Source + "/varun_skin_n.png", normal: true) : straight;
                 // The shader reads metal from red and smoothness from alpha.
                 var maps = new Dictionary<string, Texture2D>
                 {
                     { "_Basecolor", colour }, { "_Livery", colour }, { "_AO", white }, { "_Normal", normal }, { "_NormalDmg", straight }, { "_BasecolorDmg", burnt },
-                    { "_Metallic", WriteTexture($"varun_{name}_metal", new Color(metallic, metallic, metallic, smoothness), true) },
+                    { "_Metallic", metal },
                 };
                 foreach (var map in maps)
                 {
@@ -298,12 +299,32 @@ namespace VarunEditor
                 return material;
             }
 
-            var written = Flat.ToDictionary(f => f.Key, f => Write(f.Key, WriteTexture($"varun_{f.Key}_colour", f.Value.Colour.gamma, false), f.Value.Metallic, f.Value.Smoothness));
-            written["Skin"] = Write("Skin", SkinTexture, 0.05f, 0.42f);
+            Texture2D Metal(string name, float metallic, float smoothness) =>
+                WriteTexture($"varun_{name}_metal", new Color(metallic, metallic, metallic, smoothness), true);
+
+            var written = Flat.ToDictionary(f => f.Key, f => Write(f.Key, WriteTexture($"varun_{f.Key}_colour", f.Value.Colour.gamma, false), straight, Metal(f.Key, f.Value.Metallic, f.Value.Smoothness)));
+            written["Skin"] = Write("Skin", SkinTexture, ImportPaint(Source + "/varun_skin_n.png", normal: true),
+                ImportPaint(Source + "/varun_skin_metal.png", linear: true, alpha: true, width: 1024));
             written["Skin"].SetTexture("_BasecolorDmg", ImportDamage("varun_damage.png", TextureImporterType.Default));
             written["Skin"].SetTexture("_NormalDmg", ImportDamage("varun_damage_n.png", TextureImporterType.NormalMap));
-            written["Scorch"] = Write("Scorch", ImportScorch(), 0.055f, 0.47f);
-            written["Glass"] = glass;
+            var scorch = ImportScorch();
+            written["Scorch"] = Write("Scorch", scorch, straight, Metal("Scorch", 0.055f, 0.47f));
+            written["OutletJoint"] = Write("OutletJoint", scorch, straight, Metal("OutletJoint", 0.58f, 0.08f));
+            written["Hardware"] = Write("Hardware",
+                ImportPaint(Source + "/varun_hardware.png", width: 1024),
+                ImportPaint(Source + "/varun_hardware_n.png", normal: true, width: 1024),
+                ImportPaint(Source + "/varun_hardware_metal.png", linear: true, alpha: true, width: 1024));
+            written["Pod"] = Write("Pod",
+                ImportPaint(Source + "/varun_pod.png", width: 1024),
+                ImportPaint(Source + "/varun_pod_n.png", normal: true, width: 1024),
+                ImportPaint(Source + "/varun_pod_metal.png", linear: true, alpha: true, width: 1024));
+            written["Optic"] = AssetDatabase.LoadAssetAtPath<Material>(Optic);
+            Require(written["Optic"] != null, $"no {Optic}");
+            Require(glass.HasProperty(GlassOutlines), $"{Glass} has no canopy texture");
+            var exterior = new Material(glass) { name = "varun_Glass" };
+            exterior.SetTexture(GlassOutlines, WriteTexture("varun_glass_tint", new Color(0.23f, 0.29f, 0.32f, 0f), false));
+            AssetDatabase.CreateAsset(exterior, $"{MeshFolder}/varun_Glass.mat");
+            written["Glass"] = exterior;
             written["Structure"] = AssetDatabase.LoadAssetAtPath<Material>(Structure);
             Require(written["Structure"] != null, $"no {Structure}");
             return written;

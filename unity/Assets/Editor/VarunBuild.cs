@@ -82,7 +82,7 @@ namespace VarunEditor
             Authoring.Property(definition, "height").floatValue = 5.1f;
             Authoring.Property(definition, "mass").floatValue = 7000f;
             // In millions: the Compass costs 21.8, the Revoker 65 and the Vortex 90.
-            Authoring.Property(definition, "value").floatValue = 40f;
+            Authoring.Property(definition, "value").floatValue = 45f;
             // The Vortex is as long and has the same.
             Authoring.Property(definition, "visibleRange").floatValue = 2500f;
             // The wheels hang 2.02 m below the origin and sink about 4 cm under the jet's weight.

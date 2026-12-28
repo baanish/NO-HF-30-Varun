@@ -21,27 +21,29 @@ namespace VarunEditor
 
         public static void Apply(GameObject root)
         {
-            var light = Import("light");
+            var light = ImportEngine("light");
             foreach (var side in new[] { "L", "R" })
             {
                 var engine = Find(root, "engine_" + side).gameObject;
                 Edit(OnlyOn(engine, "Turbojet"), jet =>
                 {
-                    var spool = Import("spool_" + side);
+                    Property(jet, "turbineAudioVolume").floatValue = 0.96f;
+                    var spool = ImportEngine("spool_" + side);
                     Property(jet, "exteriorSpoolSound").objectReferenceValue = spool;
-                    Property(jet, "interiorSpoolSound").objectReferenceValue = Import("spool_inside_" + side);
+                    Property(jet, "interiorSpoolSound").objectReferenceValue = ImportEngine("spool_inside_" + side);
                     Source(jet, "turbineSpoolAudio").clip = spool;
-                    Source(jet, "turbineIntakeAudio").clip = Import("intake_" + side);
+                    Source(jet, "turbineIntakeAudio").clip = ImportEngine("intake_" + side);
                 });
                 var nozzle = Find(engine, "nozzle_" + side).gameObject;
                 Edit(OnlyOn(nozzle, "JetNozzle"), jet =>
                 {
-                    var roar = Import("reheat_" + side);
+                    Property(jet, Burner + "afterburnerVolume").floatValue = 0.94f;
+                    var roar = ImportEngine("reheat_" + side);
                     Property(jet, Burner + "exteriorSound").objectReferenceValue = roar;
-                    Property(jet, Burner + "interiorSound").objectReferenceValue = Import("reheat_inside_" + side);
+                    Property(jet, Burner + "interiorSound").objectReferenceValue = ImportEngine("reheat_inside_" + side);
                     var near = Source(jet, Burner + "source");
                     near.clip = roar;
-                    Source(jet, Burner + "distantSource").clip = Import("reheat_far_" + side);
+                    Source(jet, Burner + "distantSource").clip = ImportEngine("reheat_far_" + side);
 
                     var holder = new GameObject("reheat_ignition") { layer = nozzle.layer };
                     holder.transform.SetParent(nozzle.transform, false);
@@ -56,15 +58,16 @@ namespace VarunEditor
 
             Edit(OnlyOn(root, "Aircraft"), aircraft =>
             {
-                var air = Import("air");
+                Property(aircraft, "flightSoundVolume").floatValue = 0.9f;
+                var air = ImportEngine("air");
                 Property(aircraft, "turbineAirExteriorSound").objectReferenceValue = air;
-                Property(aircraft, "turbineAirInteriorSound").objectReferenceValue = Import("air_inside");
+                Property(aircraft, "turbineAirInteriorSound").objectReferenceValue = ImportEngine("air_inside");
                 Source(aircraft, "turbineAirAudio").clip = air;
-                Source(aircraft, "intakeAirAudio").clip = Import("front");
-                Source(aircraft, "intakeAirDistantAudio").clip = Import("front_far");
-                Source(aircraft, "exhaustAirMinAudio").clip = Import("exhaust_low");
-                Source(aircraft, "exhaustAirMaxAudio").clip = Import("exhaust_high");
-                Source(aircraft, "exhaustAirDistantAudio").clip = Import("exhaust_far");
+                Source(aircraft, "intakeAirAudio").clip = ImportEngine("front");
+                Source(aircraft, "intakeAirDistantAudio").clip = ImportEngine("front_far");
+                Source(aircraft, "exhaustAirMinAudio").clip = ImportEngine("exhaust_low");
+                Source(aircraft, "exhaustAirMaxAudio").clip = ImportEngine("exhaust_high");
+                Source(aircraft, "exhaustAirDistantAudio").clip = ImportEngine("exhaust_far");
             });
 
             var fold = Import("gear_fold");
@@ -94,7 +97,9 @@ namespace VarunEditor
             return source;
         }
 
-        static AudioClip Import(string name)
+        static AudioClip ImportEngine(string name) => Import(name, 2);
+
+        static AudioClip Import(string name, int channels = 1)
         {
             if (!AssetDatabase.IsValidFolder(Folder))
                 AssetDatabase.CreateFolder(VarunBuild.Folder, "Audio");
@@ -103,6 +108,7 @@ namespace VarunEditor
             File.Copy(Path.Combine(Application.dataPath, "../Audio", file), Path.Combine(Application.dataPath, "..", path));
             AssetDatabase.ImportAsset(path, ImportAssetOptions.ForceSynchronousImport);
             var importer = (AudioImporter)AssetImporter.GetAtPath(path);
+            importer.forceToMono = false;
             var settings = importer.defaultSampleSettings;
             settings.loadType = AudioClipLoadType.DecompressOnLoad;
             settings.compressionFormat = AudioCompressionFormat.PCM;
@@ -110,7 +116,7 @@ namespace VarunEditor
             importer.defaultSampleSettings = settings;
             importer.SaveAndReimport();
             var clip = AssetDatabase.LoadAssetAtPath<AudioClip>(path);
-            Require(clip != null && clip.channels == 1, $"could not import mono clip {path}");
+            Require(clip != null && clip.channels == channels, $"could not preserve channels for {path}");
             return clip;
         }
     }

@@ -2,11 +2,11 @@
 # requires-python = ">=3.10"
 # dependencies = ["numpy", "pillow", "scipy"]
 # ///
-"""Turn the airframe generator's output into what the Unity build reads: unity/Airframe/varun.json, varun.bin and the grey skin.
+"""Turn the airframe generator's output into what the Unity build reads: unity/Airframe/varun.json, varun.bin, grey skin and hardware maps.
 
   uv run tools/export_airframe.py [folder holding mapped.npz, rig.json, proxies.npz and Varun-panels.png; default airframe/]
 
-Rerun it after airframe/generate.py and commit the three files. The generator measures s aft of the nose, y to starboard and
+Rerun it after airframe/generate.py and commit the outputs. The generator measures s aft of the nose, y to starboard and
 z up in metres, right-handed. Unity is x right, y up, z forward, left-handed, so (s, y, z) becomes (y, z, 7.6 - s), every
 triangle is reversed, and a turn of +a about an axis becomes a turn of -a about the same axis moved across.
 Every mesh is stored in the space of one node, and a node is a position and three axes in the aircraft's space.
@@ -18,6 +18,9 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 from scipy.spatial import cKDTree
+
+import hardware_maps
+import targeting_pod
 
 REPO = Path(__file__).resolve().parent.parent
 # Radians between two faces that keep a hard edge, as in airframe/studio.py. The inner wing's nose curves tighter than
@@ -40,10 +43,13 @@ MASS_AT |= {k[:-1] + "L": (-x, y, z) for k, (x, y, z) in MASS_AT.items() if k.en
 ORIGIN = MASS_AT | {"Fuselage": (0, 0, 0), "Fuselage_F": (0, 0.02, 3.63)}
 
 folder = Path(sys.argv[1]) if len(sys.argv) > 1 else REPO / "airframe"
-data = np.load(folder / "mapped.npz")
+data = dict(np.load(folder / "mapped.npz"))
 hulls = np.load(folder / "proxies.npz")
 spec = json.loads((folder / "rig.json").read_text())
 parts, rigs = spec["parts"], spec["rigs"]
+out = REPO / "unity" / "Airframe"
+hardware = hardware_maps.bake(data, rigs, out)
+targeting_pod.fit(data, parts, out)
 
 
 def across(p):
@@ -84,6 +90,9 @@ def node(name, at, x=None, y=None, z=None):
 FORWARD, UP = np.array([0.0, 0, 1]), np.array([0.0, 1, 0])
 for owner, at in ORIGIN.items():
     node(owner, at)
+for side, sign in [("L", -1), ("R", 1)]:
+    pivot = targeting_pod.ORIGIN + [targeting_pod.PIVOT/1000, 0, 0]
+    node("PodHead_"+side, across(pivot*[1, sign, 1]))
 for name in ("Canard_L", "Canard_R", "ElevonInner_L", "ElevonInner_R", "ElevonOuter_L", "ElevonOuter_R"):
     axis = turned(rigs[name]["axis"])
     node(name + "_hinge", across(rigs[name]["pivot"]), x=axis * np.sign(axis[0]), z=FORWARD)
@@ -94,7 +103,9 @@ for name in ("Door_N", "Cover_N", "Door_L", "Cover_L", "Door_R", "Cover_R"):
     axis = turned(rigs[name]["axis"])
     side = unit(np.cross(UP, axis))
     node(name, across(rigs[name]["pivot"]), x=side, y=np.cross(axis, side))
-node("Hook", across(rigs["Hook"]["pivot"]))
+hook = rigs["Hook"]
+tilt = np.radians(hook["stowed_up"])
+node("Hook", across(hook["pivot"]), x=turned(hook["axis"]), z=FORWARD * np.cos(tilt) - UP * np.sin(tilt))
 for name, (_, at) in spec["sockets"].items():
     if name.startswith(("Pylon", "Nozzle", "Centreline", "Station", "Muzzle", "Laser")):
         node(name, across(at))
@@ -190,6 +201,8 @@ def add_mesh(name, where, pieces):
 
 def piece(name, inside=False):
     f, normals = data[name + "|f"], corner_normals(name)
+    if name in hardware:
+        return "Hardware", data[name + "|v"][f], normals, hardware[name]
     uv = data[name + "|uv"] if name + "|uv" in data else np.zeros((len(f), 3, 2))
     if inside:
         return parts[name]["material"], inward(name)[:, ::-1], -normals[:, ::-1], uv[:, ::-1]
@@ -200,10 +213,15 @@ def opening(name):
     """A nozzle petal shut and turned about its root to fully open. Each engine's petals are one mesh with an open shape."""
     material, p, n, uv = piece(name)
     rig = rigs[parts[name]["hinge"]]
-    axis, angle, pivot = unit(np.asarray(rig["axis"], float)), np.radians(rig["angle"]), np.asarray(rig["pivot"], float)
-    def turn(v):
-        return v * np.cos(angle) + np.cross(axis, v) * np.sin(angle) + (v @ axis)[..., None] * axis * (1 - np.cos(angle))
-    return material, p, n, uv, pivot + turn(p - pivot), turn(n)
+    pivot = np.asarray(rig["pivot"], float)
+    hinge = unit(np.asarray(rig["axis"], float))
+    aft = np.array([1, 0, 0])
+    radial = np.cross(hinge, aft)
+    basis = np.array([hinge, aft, radial])
+    angle = np.radians(rig["angle"])
+    c, s = np.cos(angle), np.sin(angle)
+    turn = basis.T @ [[1, 0, 0], [0, c, s], [0, -s, c]] @ basis
+    return material, p, n, uv, pivot + (p - pivot) @ turn, n @ turn
 
 
 groups = {}
@@ -237,7 +255,7 @@ for (name, where), members in groups.items():
     # The skin goes first: the game puts the livery and the damage on a renderer's first material.
     members.sort(key=lambda m: parts[m]["material"] != "Skin")
     add_mesh("varun_" + name, where, [opening(m) if name.startswith("Petals_") else piece(m) for m in members])
-for glass, where in (("Screen_glass", "Fuselage_F"), ("Canopy_glass", "Canopy")):
+for glass, where in (("Screen_glass", "Fuselage_F"), ("Release_glass", "Fuselage_F"), ("Canopy_glass", "Canopy")):
     add_mesh(f"varun_{glass}", where, [piece(glass)])
     add_mesh(f"varun_{glass}_inside", where, [piece(glass, inside=True)])
 
@@ -273,7 +291,7 @@ def distant(owner, v, f, flat):
         best = near[np.arange(len(f)), facing.argmax(1)]
         painted = materials[best] == "Skin"
         uv = np.repeat(places[best][:, None], 3, 1)
-    trim = "Seal" if owner in ("Canopy", "Fuselage_F") else "Distant"
+    trim = "Seal" if owner in ("Canopy", "Release", "Fuselage_F") else "Distant"
     return [(material, v[f][faces], flat[faces], uv[faces]) for material, faces in (("Skin", painted), (trim, ~painted)) if faces.any()]
 
 
@@ -286,6 +304,8 @@ for key in sorted({k[:-2] for k in hulls.files}):
     if kind == "Hull":
         flat = blank(flat.shape)
     where = owner + "_hinge" if kind == "LOD1" and owner + "_hinge" in nodes and owner != "Canopy" else owner
+    if key == "LOD1_Release":
+        where = "Fuselage_F"
     if kind == "Hull" and owner.startswith("FuelTank_"):
         where = parts["FuelTank"]["node"]
     if kind == "LOD1" and (owner != "Canopy" or key + "|uv" in data):
@@ -299,12 +319,14 @@ for key in sorted({k[:-2] for k in hulls.files}):
 for k, leg in legs.items():
     at, axes = nodes["Strut_" + k]
     names = [n for n, p in parts.items() if p["hinge"] in ("Gear_" + k, "Slider_" + k) or (p["hinge"] or "").startswith("Wheel_" + k)]
-    points = (across(np.concatenate([data[n + "|v"] for n in names])) - at) @ axes.T
+    envelope = [data[n + "|v"] for n in names]
+    if k in ("L", "R"):
+        axle_clearance = np.array([[0, 0.183 if k == "R" else -0.183, z] for z in (-0.053, 0.053)])
+        envelope.append((rigs["Wheel_" + k]["pivot"] + axle_clearance).astype("f"))
+    points = (across(np.concatenate(envelope)) - at) @ axes.T
     low, high = points.min(0), points.max(0)
     leg["boxCentre"], leg["boxSize"] = ((low + high) / 2).tolist(), ((high - low) * 0.9).tolist()
 
-out = REPO / "unity" / "Airframe"
-out.mkdir(parents=True, exist_ok=True)
 (out / "varun.bin").write_bytes(blob)
 listing = {
     "nodes": [{"name": n, "position": p.tolist(), "up": a[1].tolist(), "forward": a[2].tolist()} for n, (p, a) in nodes.items()],

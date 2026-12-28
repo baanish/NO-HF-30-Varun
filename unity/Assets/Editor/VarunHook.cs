@@ -42,7 +42,7 @@ namespace VarunEditor
                     Property(so, "stowedAngle").floatValue = 0f;
                     Property(so, "deployedAngle").floatValue = -down;
                 });
-                root.transform.position = Vector3.zero;
+                root.transform.SetLocalPositionAndRotation(Vector3.zero, Quaternion.identity);
             });
             var mount = AssetDatabase.LoadMainAssetAtPath(mountPath);
             mount.name = Key;

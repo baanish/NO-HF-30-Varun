@@ -6,11 +6,11 @@ import numpy as np
 from designs import D
 from draw_panels import Drawing
 from panel_plan import wing as main_wing
-from panels import base, mesh, panel, size, spec, texels
+from panels import base, mesh, size, spec, texels
 from PIL import Image
 from scipy.ndimage import distance_transform_edt, map_coordinates
 from shape import Lobe, Surf
-from surface import darken, seam_maps
+from surface import Surface, byte, tail_weight
 
 recipes = base / "liveries"
 output = base.parent / "unity" / "Airframe" / "liveries"
@@ -129,6 +129,28 @@ def base_colour(scheme):
 
 def wing_mark(height, along, across):
     return np.where(height < 0, 8.18, along), np.where(height < 0, 2.24, across)
+
+
+def tail_metal(points):
+    s, y, z = points.T
+    field = np.random.default_rng(231).standard_normal((32, 32, 32))
+
+    def grain(scales):
+        return map_coordinates(field, (points / scales).T, order=1, mode="grid-wrap")
+
+    cloud = grain([0.065, 0.047, 0.046])
+    brush = grain([0.056, 0.006, 0.012])
+    fine = grain(0.004)
+    distance = np.hypot(0.51 - abs(y), z) - 0.447
+    aft = edge(s - 13.82 + 0.026 * cloud, 0.15)
+    hot = edge(0.083 - distance + 0.018 * cloud, 0.092)
+    heat = edge(s - 13.987 + 0.12 * hot + 0.036 * cloud + 0.009 * brush, 0.112)
+    soot = edge(0.047 - distance + 0.009 * cloud, 0.049)
+    streak = edge(-z - 0.04, 0.021) * edge(z + 0.14, 0.082) * edge(0.028 - abs(y), 0.023)
+    metal = linear("474344") + aft[:, None] * (linear("584234") - linear("474344"))
+    metal += heat[:, None] * (linear("393743") - metal)
+    tint = 1 + 0.15 * cloud + 0.13 * brush + 0.07 * fine
+    return metal * ((1 - 0.55 * soot) * (1 - 0.77 * streak) * tint)[:, None]
 
 
 def paint(name, points, scheme):
@@ -352,13 +374,6 @@ def paint(name, points, scheme):
         layer(np.minimum(buried, web), "676d72", 0.006)
         layer(np.minimum(buried, 0.009 - abs(span - 0.656)), "83888a", 0.004)
         layer(0.012 - abs(buried), "484447", 0.008)
-    if name.startswith(("Door_", "Cover_")):
-        nose = "_N_" in name
-        along = s if nose else s + 0.045 * (z + 0.663)
-        bias = 0.018 * np.maximum((0.090 if nose else 0.972) - y * (-1 if "_L_" in name else 1), 0)
-        ends = (4.20, 6.13) if nose else (6.92, 9.30)
-        depth = np.minimum(along - ends[0], ends[1] - along) - bias
-        layer(0.005 - depth, "31363a", 0.004)
     if name.startswith("CanardStub"):
         layer(span - 1.338, "464b51", 0.005)
         layer(0.004 - abs(span - 1.337), "899197", 0.004)
@@ -372,10 +387,8 @@ def paint(name, points, scheme):
     if not (wing or fore or fin) and name not in ("Radome", "Canopy_frame"):
         layer(s - 13.26, scheme["heat"])
         if name.startswith("Aft_skin"):
-            layer(np.minimum(0.20 - span, s - 13.26), "55575a")
-            layer(0.007 - abs(span - 0.20), "312f31", 0.005)
-            layer(np.minimum(span - 0.20, s - 13.59), "46494c")
-            layer(np.minimum(span - 0.20, 0.006 - abs(s - 13.59)), "363739", 0.004)
+            layer(np.minimum(0.20 - span, s - 13.26), "56585a", 0.02)
+            layer(np.minimum(span - 0.20, s - 13.59), "51585e", 0.042)
         lip = D["lip"]
         depth = s - lip["s"] - lip["ky"] * (span - lip["y"]) - lip["kz"] * (z - lip["z"])
         duct = (depth > 0.03) & (s < lip["s"] + lip["depth"] + 0.02) & (span > 0.68)
@@ -383,8 +396,10 @@ def paint(name, points, scheme):
             inside = -trunk.field(s[duct], span[duct], z[duct])
             shadow = edge(inside - 0.022, 0.012) * edge(depth[duct] - 0.22, 0.19)
             rgb[duct] += shadow[:, None] * (linear("11171b") - rgb[duct])
-    if name != "Canopy_frame":
-        rgb *= panel(name, points)[:, None] / 255
+    if name.startswith(("Beavertail", "Outlet_panel", "Aft_skin")):
+        weight = tail_weight(name, points)
+        hot = weight > 0
+        rgb[hot] += weight[hot, None] * (tail_metal(points[hot]) - rgb[hot])
     return srgb(rgb)
 
 
@@ -406,32 +421,56 @@ def island_edges(name):
     return ty, tx, p[i] + t[:, None] * (q - p)[i]
 
 
-def bake(key, folder, ink):
+def recipe_for(key):
     recipe = "sea_mist" if key == "sea_mist_dark" else key
     scheme = json.loads((recipes / f"{recipe}.json").read_text())
     if key == "sea_mist_dark":
         scheme["brightness"] = 0.4
-    main = srgb(base_colour(scheme))
-    atlas = np.full((size, size, 3), main, np.uint8)
+    return scheme
+
+
+def bake(plans, folder):
+    schemes = {key: recipe_for(key) for key in plans}
+    maps = {key: np.full((size, size, 3), srgb(base_colour(scheme)), np.uint8) for key, scheme in schemes.items()}
     covered = np.zeros((size, size), bool)
+    surface = Surface()
+
+    def sample(name, row, col, points):
+        covered[row, col] = True
+        detail = None
+        if not name.startswith(("Pod_", "Canopy_", "Pylon_", "Centreline_")):
+            detail = surface.sample(name, row, col, points)
+        for key, scheme in schemes.items():
+            rgb = paint(name, points, scheme)
+            if detail is not None:
+                colour = detail.colour(key, rgb)
+                if name.startswith(("Beavertail", "Outlet_panel", "Aft_skin")):
+                    colour += tail_weight(name, points)[:, None] * (rgb - colour)
+                rgb = byte(colour)
+            maps[key][row, col] = rgb
+
     for name, part in spec["parts"].items():
+        if name.startswith(("Screen_sill_", "Canopy_sill_", "Canopy_bow_")):
+            continue
         if part["material"] == "Skin" or name == "Canopy_frame":
-            for ty, tx, points in texels(name):
-                atlas[ty, tx] = paint(name, points, scheme)
-                covered[ty, tx] = True
-            ty, tx, points = island_edges(name)
-            fringe = ~covered[ty, tx]
+            for row, col, points in texels(name):
+                sample(name, row, col, points)
+            row, col, points = island_edges(name)
+            fringe = ~covered[row, col]
             if fringe.any():
-                atlas[ty[fringe], tx[fringe]] = paint(name, points[fringe], scheme)
-                covered[ty, tx] = True
+                sample(name, row[fringe], col[fringe], points[fringe])
     distance, index = distance_transform_edt(~covered, return_indices=True)
     bleed = (distance > 0) & (distance <= 10)
-    atlas[bleed] = atlas[index[0][bleed], index[1][bleed]]
-    if key != "sea_mist_dark":
-        darken(key, atlas, ink)
-    path = folder / f"varun_livery_{key}.png"
-    Image.fromarray(atlas).save(path)
-    print(scheme["name"], path, "sRGB", main.tolist(), flush=True)
+    nearest = index[0][bleed], index[1][bleed]
+    del distance, index
+    if any(key != "sea_mist_dark" for key in plans):
+        destination = output.parent if folder.resolve() == output.resolve() else folder
+        surface.save(destination, bleed, nearest)
+    for key, atlas in maps.items():
+        atlas[bleed] = atlas[nearest]
+        path = folder / f"varun_livery_{key}.png"
+        Image.fromarray(atlas).save(path)
+        print(schemes[key]["name"], path, flush=True)
 
 
 if __name__ == "__main__":
@@ -442,10 +481,4 @@ if __name__ == "__main__":
     plans = args.liveries or sorted(path.stem for path in recipes.glob("*.json"))
     Drawing().check_hatches()
     args.output.mkdir(parents=True, exist_ok=True)
-    ink = None
-    if any(plan != "sea_mist_dark" for plan in plans):
-        ink, normal = seam_maps(island_edges)
-        destination = output.parent if args.output.resolve() == output.resolve() else args.output
-        normal.save(destination / "varun_skin_n.png")
-    for plan in plans:
-        bake(plan, args.output, ink)
+    bake(plans, args.output)

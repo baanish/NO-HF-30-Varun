@@ -36,7 +36,7 @@ static class PrimevaSupply
             || mission.buildings.Any(b => b.factoryOptions?.productionType == AircraftKey)
             || mission.factions.Any(f => f.restrictions?.aircraft?.Contains(AircraftKey) == true || f.supplies.Any(s => s.UnitType == AircraftKey))
             || mission.outcomes.Any(o => o is RestrictionSavedOutcome r && r.restrictionNames?.Contains(AircraftKey) == true
-                                      || o is ModifyFactorySavedOutcome m && m.productionType.Value == AircraftKey))
+                                      || o is ModifyFactorySavedOutcome m && m.productionType.IsOverride && m.productionType.Value == AircraftKey))
             return;
 
         var hq = FactionRegistry.GetAllHQs().FirstOrDefault(h => h.faction?.factionName == FactionHelper.Primeva);

@@ -340,13 +340,18 @@ namespace VarunEditor
             }
             var outside = airframe.SetMesh(Pane("windscreen_exterior"), "varun_Screen_glass");
             var inside = airframe.SetMesh(Pane("windscreen_interior"), "varun_Screen_glass_inside");
-            AddToDetailLevel(root, 0, outside, inside);
+            var release = airframe.AddMesh(cockpit, "varun_Release_glass");
+            var releaseInside = airframe.AddMesh(release.transform, "varun_Release_glass_inside");
+            AddToDetailLevel(root, 0, outside, inside, release, releaseInside);
+            AddToDetailLevel(root, 1, airframe.AddMesh(release.transform, "varun_LOD1_Release"));
             var aircraft = OnlyOn(root, "Aircraft");
             Append(aircraft, "exteriorRenderers", outside);
+            Append(aircraft, "exteriorRenderers", release);
             Append(aircraft, "cockpitRenderers", inside);
+            Append(aircraft, "cockpitRenderers", releaseInside);
             if (airframe.GlassIsUnwrapped)
             {
-                var panes = new Renderer[] { frame.Find("canopyGlass_interior").GetComponent<MeshRenderer>(), inside };
+                var panes = new Renderer[] { frame.Find("canopyGlass_interior").GetComponent<MeshRenderer>(), releaseInside, inside };
                 var cracking = VarunAirframe.WriteCrackingGlass();
                 foreach (var pane in panes)
                     pane.sharedMaterials = new[] { cracking };

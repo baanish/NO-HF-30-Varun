@@ -4,6 +4,18 @@ using UnityEngine;
 
 namespace Varun;
 
+[HarmonyPatch(typeof(Canopy), nameof(Canopy.Eject))]
+static class CanopyRelease
+{
+    static void Prefix(Canopy __instance, Renderer[] ___glassRenderers)
+    {
+        if (__instance.ejectionTransform == null || ___glassRenderers == null) return;
+        foreach (var pane in ___glassRenderers)
+            if (pane != null && pane.name == "varun_Release_glass_inside")
+                pane.transform.parent.SetParent(__instance.ejectionTransform, true);
+    }
+}
+
 /// <summary>
 /// Gives the Varun's cracking glass the Revoker's crack and roughness textures. Blueprinter can point a bundle's material at a
 /// stock shader but not at stock textures inside a changed material, so they are copied once, as the player's first Varun starts.

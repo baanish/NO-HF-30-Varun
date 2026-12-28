@@ -146,7 +146,7 @@ if __name__ == "__main__":
         afterbody
         + shroud
         + ["Petals_L", "Petals_R", "Throat_L", "Throat_R", "Centre_shell", "Trunnion"],
-        np.linspace(0, 1, 521),
+        np.linspace(0, 1, 681),
         "Hook",
     )
     for tag in "RL":

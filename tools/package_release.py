@@ -40,7 +40,7 @@ def package(built, mission, out, game):
     version = re.search(r"<Version>([^<]+)</Version>", (REPO / "src/Varun/Varun.csproj").read_text(encoding="utf-8")).group(1)
     if f'"HF-30 Varun", "{version}"' not in (REPO / "src/Varun/VarunPlugin.cs").read_text(encoding="utf-8"):
         sys.exit(f"PACKAGE FAIL: VarunPlugin.cs does not say version {version}")
-    bundle = f"varun_{version}.nobp"
+    bundle = "varun_0.1.0.nobp"
     dll = (built / "Varun.dll").read_bytes()
     meta = {"id": ID, "artifact": {
         "fileName": "Varun.dll", "version": version, "category": "preRelease", "type": "plugin", "gameVersion": game, "downloadUrl": "",

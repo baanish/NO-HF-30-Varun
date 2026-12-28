@@ -4,6 +4,7 @@
 # ///
 """Cut the licensed recordings listed in unity/Audio/CREDITS.md. Run with uv run tools/cut_audio.py INPUT_DIR OUTPUT_DIR."""
 
+from functools import partial
 from pathlib import Path
 import subprocess
 import sys
@@ -66,11 +67,14 @@ def peak(x):
     return np.max(np.abs(signal.resample_poly(x, 4, 1)))
 
 
-def write(folder, name, x, rms_db, ceiling=-2):
+def write(folder, name, x, rms_db, ceiling=-2, *, stereo=False):
     x = x * min(10 ** (rms_db / 20) / np.std(x), 10 ** (ceiling / 20) / peak(x))
     path = folder / f"varun_{name}.wav"
-    sf.write(path, x, OUT, subtype="PCM_16")
+    sf.write(path, np.column_stack((x, x)) if stereo else x, OUT, subtype="PCM_16")
     print(f"{name:22s} {len(x) / OUT:5.2f}s  {20*np.log10(np.std(x)):6.2f} dB RMS  {20*np.log10(peak(x)):6.2f} dBTP")
+
+
+write_engine = partial(write, stereo=True)
 
 
 def afterburners(eagle, jet, out):
@@ -80,7 +84,7 @@ def afterburners(eagle, jet, out):
     light = burst(pressure / np.std(pressure), [(0, 0), (.014, .9), (.04, 1), (.14, .94), (.26, .48), (.56, .16), (.9, 0)])
     light[:len(strike)] += burst(strike / np.std(strike), [(0, 0), (.006, 1.34), (.03, 1.2), (.065, .76), (.145, 0)])
     light += burst(surge / np.std(surge), [(0, 0), (.075, .32), (.2, .56), (.36, .48), (.64, .28), (1.08, 0)])
-    write(out, "light", np.tanh(light * .44), -15, -3)
+    write_engine(out, "light", np.tanh(light * .44), -15, -3)
 
     body = [(15, -42), (38, 0), (72, 5), (130, 4), (210, 4), (400, 4), (900, 0), (2200, -14), (6500, -30)]
     edge = [(190, -60), (520, -16), (1150, 0), (1900, -2), (3800, -9), (8500, -25), (13000, -50)]
@@ -94,10 +98,10 @@ def afterburners(eagle, jet, out):
         tears = np.maximum(attack - 1, 0)
         shudder = uniform_filter1d(tears, OUT // 12)
         roar = crossfade(bass * (1 + .9 * shudder) + crackle * (.38 + 1.45 * tears))
-        write(out, "reheat_" + side, np.tanh(.32 * roar / np.std(roar)), -15, -3)
+        write_engine(out, "reheat_" + side, np.tanh(.32 * roar / np.std(roar)), -13.5, -3)
         inside = crossfade(shape(bass, cabin) * (1 + 2.4 * shudder))
-        write(out, "reheat_inside_" + side, np.tanh(.26 * inside / np.std(inside)), -17)
-        write(out, "reheat_far_" + side, shape(roar, far), -19, -4)
+        write_engine(out, "reheat_inside_" + side, np.tanh(.26 * inside / np.std(inside)), -15)
+        write_engine(out, "reheat_far_" + side, shape(roar, far), -17, -3)
 
 
 def engines(jet, out):
@@ -108,20 +112,20 @@ def engines(jet, out):
     far = [(40, -30), (90, 0), (450, 0), (1600, -8), (4200, -32)]
     for side, hold, speed in [("L", 71, 40), ("R", 89, 41)]:
         whine = loop(cut(jet, hold, 6.9, speed), fan, (1793 * speed / 100, .17))
-        write(out, "spool_" + side, whine, -23)
-        write(out, "spool_inside_" + side, shape(whine, cabin), -27)
-        write(out, "intake_" + side, loop(cut(jet, hold + 7, 7.4, 64), hiss), -28)
+        write_engine(out, "spool_" + side, whine, -23)
+        write_engine(out, "spool_inside_" + side, shape(whine, cabin), -27)
+        write_engine(out, "intake_" + side, loop(cut(jet, hold + 7, 7.4, 64), hiss), -28)
     low = loop(cut(jet, 219, 10, 55), dry)
     high = loop(cut(jet, 284.4, 7.4, 52), dry)
     air = loop(cut(jet, 145, 12, 70), [(25, -35), (72, 19), (115, 13), (300, 13), (1400, 7), (3700, -6), (10000, -14)], (1255, .12))
-    write(out, "exhaust_low", low, -16)
-    write(out, "exhaust_high", high, -17)
-    write(out, "exhaust_far", shape(high, far), -19)
-    write(out, "air", air, -17)
-    write(out, "air_inside", shape(air, cabin), -17.5)
+    write_engine(out, "exhaust_low", low, -16)
+    write_engine(out, "exhaust_high", high, -14.5)
+    write_engine(out, "exhaust_far", shape(high, far), -16)
+    write_engine(out, "air", air, -14.5, -1)
+    write_engine(out, "air_inside", shape(air, cabin), -14.5, -.8)
     front = loop(cut(jet, 175, 13.9, 108), [(70, -30), (320, 9), (900, 3), (2900, 0), (7000, -6), (13000, -20)])
-    write(out, "front", front, -23)
-    write(out, "front_far", shape(front, far), -22)
+    write_engine(out, "front", front, -20)
+    write_engine(out, "front_far", shape(front, far), -19)
 
 
 def gun(src, out, bolt):

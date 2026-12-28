@@ -252,7 +252,7 @@ def overview(aircraft, folder):
     for i, text in enumerate(
         [
             "Narrow leading strips, not working slats.",
-            "Joints at 2.80 m span and 1.80 m fin height (model Z).",
+            "Ribs at 1.50, 2.80 and 3.97 m. Fin joint at Z = 1.80 m.",
             "Spine rails at ±0.40 m. Hook channel at ±0.20 m.",
         ]
     ):
@@ -298,7 +298,7 @@ if __name__ == "__main__":
         (3.42, 13.52, -1.26, 4.60),
         "CDVFTR",
         "Upper skin",
-        "Copper: panel map. Keep the moving blades clear. Put the grille behind the canopy and small covers on the wing.",
+        "Copper: panel map. Keep the moving blades clear. Put the service panel behind the canopy and small covers on the wing.",
     )
     detail(
         aircraft,
@@ -316,5 +316,5 @@ if __name__ == "__main__":
         (1.12, 13.66, -1.52, 3.22),
         "ABEGKP",
         "Left side",
-        "Copper: panel map. The step, fuel connection and rudder hatch appear on the left only.",
+        "Copper: panel map. The upper foothold, fuel connection and rudder hatch appear on the left only.",
     )

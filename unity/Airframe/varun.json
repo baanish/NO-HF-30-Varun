@@ -433,6 +433,42 @@
    ]
   },
   {
+   "name": "PodHead_L",
+   "position": [
+    -0.638,
+    -0.849,
+    2.874999999999999
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PodHead_R",
+   "position": [
+    0.638,
+    -0.849,
+    2.874999999999999
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
    "name": "Canard_L_hinge",
    "position": [
     -1.36,
@@ -688,18 +724,18 @@
    "name": "Hook",
    "position": [
     0.0,
-    -0.687,
-    -4.35
+    -0.73,
+    -3.26
    ],
    "up": [
     0.0,
-    1.0,
-    0.0
+    0.9986295347545739,
+    0.05233595624294384
    ],
    "forward": [
     0.0,
-    0.0,
-    1.0
+    -0.05233595624294384,
+    0.9986295347545739
    ]
   },
   {
@@ -1532,91 +1568,81 @@
   {
    "name": "varun_Cheek_L",
    "node": "Cheek_L",
-   "vertexCount": 24622,
+   "vertexCount": 13844,
    "vertexOffset": 540960,
    "submeshes": [
     {
      "material": "Skin",
-     "indexCount": 57699,
-     "indexOffset": 1328864
+     "indexCount": 40527,
+     "indexOffset": 983968
     },
     {
      "material": "Rubber",
-     "indexCount": 15468,
-     "indexOffset": 1559660
+     "indexCount": 3732,
+     "indexOffset": 1146076
     },
     {
      "material": "Alloy",
      "indexCount": 192,
-     "indexOffset": 1621532
+     "indexOffset": 1161004
     },
     {
      "material": "Exhaust",
-     "indexCount": 5652,
-     "indexOffset": 1622300
+     "indexCount": 552,
+     "indexOffset": 1161772
     },
     {
      "material": "Scorch",
      "indexCount": 2937,
-     "indexOffset": 1644908
+     "indexOffset": 1163980
     },
     {
-     "material": "Frame",
-     "indexCount": 5508,
-     "indexOffset": 1656656
-    },
-    {
-     "material": "Seal",
-     "indexCount": 4656,
-     "indexOffset": 1678688
-    },
-    {
-     "material": "Chrome",
-     "indexCount": 2880,
-     "indexOffset": 1697312
+     "material": "Pod",
+     "indexCount": 10704,
+     "indexOffset": 1175728
     }
    ]
   },
   {
    "name": "varun_Fuselage_F",
    "node": "Fuselage_F",
-   "vertexCount": 18755,
-   "vertexOffset": 1708832,
+   "vertexCount": 21419,
+   "vertexOffset": 1218544,
    "submeshes": [
     {
      "material": "Skin",
-     "indexCount": 50391,
-     "indexOffset": 2308992
+     "indexCount": 52359,
+     "indexOffset": 1903952
     },
     {
      "material": "Well",
      "indexCount": 3024,
-     "indexOffset": 2510556
+     "indexOffset": 2113388
     },
     {
      "material": "Rubber",
-     "indexCount": 4746,
-     "indexOffset": 2522652
-    },
-    {
-     "material": "Frame",
-     "indexCount": 2532,
-     "indexOffset": 2541636
+     "indexCount": 8622,
+     "indexOffset": 2125484
     },
     {
      "material": "Exhaust",
      "indexCount": 2730,
-     "indexOffset": 2551764
+     "indexOffset": 2159972
     },
     {
      "material": "Scorch",
      "indexCount": 6258,
-     "indexOffset": 2562684
+     "indexOffset": 2170892
     },
     {
      "material": "Strut",
      "indexCount": 1152,
-     "indexOffset": 2587716
+     "indexOffset": 2195924
+    },
+    {
+     "material": "Seal",
+     "indexCount": 2910,
+     "indexOffset": 2200532
     }
    ]
   },
@@ -1624,17 +1650,17 @@
    "name": "varun_Door_N",
    "node": "Door_N",
    "vertexCount": 850,
-   "vertexOffset": 2592324,
+   "vertexOffset": 2212172,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 2436,
-     "indexOffset": 2619524
+     "indexOffset": 2239372
     },
     {
      "material": "Strut",
      "indexCount": 552,
-     "indexOffset": 2629268
+     "indexOffset": 2249116
     }
    ]
   },
@@ -1642,17 +1668,17 @@
    "name": "varun_Cover_N",
    "node": "Cover_N",
    "vertexCount": 1120,
-   "vertexOffset": 2631476,
+   "vertexOffset": 2251324,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 3720,
-     "indexOffset": 2667316
+     "indexOffset": 2287164
     },
     {
      "material": "Strut",
      "indexCount": 552,
-     "indexOffset": 2682196
+     "indexOffset": 2302044
     }
    ]
   },
@@ -1660,52 +1686,52 @@
    "name": "varun_Fuselage",
    "node": "Fuselage",
    "vertexCount": 37066,
-   "vertexOffset": 2684404,
+   "vertexOffset": 2304252,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 75471,
-     "indexOffset": 3870516
+     "indexOffset": 3490364
     },
     {
      "material": "Well",
      "indexCount": 12300,
-     "indexOffset": 4172400
+     "indexOffset": 3792248
     },
     {
      "material": "Seal",
      "indexCount": 7203,
-     "indexOffset": 4221600
+     "indexOffset": 3841448
     },
     {
      "material": "Exhaust",
      "indexCount": 10725,
-     "indexOffset": 4250412
+     "indexOffset": 3870260
     },
     {
      "material": "Scorch",
      "indexCount": 11034,
-     "indexOffset": 4293312
+     "indexOffset": 3913160
     },
     {
      "material": "Frame",
      "indexCount": 2256,
-     "indexOffset": 4337448
+     "indexOffset": 3957296
     },
     {
      "material": "Alloy",
      "indexCount": 7488,
-     "indexOffset": 4346472
+     "indexOffset": 3966320
     },
     {
      "material": "Chrome",
      "indexCount": 1488,
-     "indexOffset": 4376424
+     "indexOffset": 3996272
     },
     {
      "material": "Strut",
      "indexCount": 2304,
-     "indexOffset": 4382376
+     "indexOffset": 4002224
     }
    ]
   },
@@ -1713,17 +1739,17 @@
    "name": "varun_Door_R",
    "node": "Door_R",
    "vertexCount": 1120,
-   "vertexOffset": 4391592,
+   "vertexOffset": 4011440,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 3492,
-     "indexOffset": 4427432
+     "indexOffset": 4047280
     },
     {
      "material": "Strut",
      "indexCount": 576,
-     "indexOffset": 4441400
+     "indexOffset": 4061248
     }
    ]
   },
@@ -1731,17 +1757,17 @@
    "name": "varun_Cover_R",
    "node": "Cover_R",
    "vertexCount": 1924,
-   "vertexOffset": 4443704,
+   "vertexOffset": 4063552,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 7608,
-     "indexOffset": 4505272
+     "indexOffset": 4125120
     },
     {
      "material": "Strut",
      "indexCount": 552,
-     "indexOffset": 4535704
+     "indexOffset": 4155552
     }
    ]
   },
@@ -1749,17 +1775,17 @@
    "name": "varun_Door_L",
    "node": "Door_L",
    "vertexCount": 1351,
-   "vertexOffset": 4537912,
+   "vertexOffset": 4157760,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 4500,
-     "indexOffset": 4581144
+     "indexOffset": 4200992
     },
     {
      "material": "Strut",
      "indexCount": 576,
-     "indexOffset": 4599144
+     "indexOffset": 4218992
     }
    ]
   },
@@ -1767,17 +1793,17 @@
    "name": "varun_Cover_L",
    "node": "Cover_L",
    "vertexCount": 2186,
-   "vertexOffset": 4601448,
+   "vertexOffset": 4221296,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 8736,
-     "indexOffset": 4671400
+     "indexOffset": 4291248
     },
     {
      "material": "Strut",
      "indexCount": 552,
-     "indexOffset": 4706344
+     "indexOffset": 4326192
     }
    ]
   },
@@ -1785,22 +1811,22 @@
    "name": "varun_Nose",
    "node": "Nose",
    "vertexCount": 5193,
-   "vertexOffset": 4708552,
+   "vertexOffset": 4328400,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 22995,
-     "indexOffset": 4874728
+     "indexOffset": 4494576
     },
     {
      "material": "Exhaust",
      "indexCount": 873,
-     "indexOffset": 4966708
+     "indexOffset": 4586556
     },
     {
      "material": "Scorch",
      "indexCount": 1320,
-     "indexOffset": 4970200
+     "indexOffset": 4590048
     }
    ]
   },
@@ -1808,22 +1834,22 @@
    "name": "varun_Intake_R",
    "node": "Intake_R",
    "vertexCount": 5754,
-   "vertexOffset": 4975480,
+   "vertexOffset": 4595328,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 17679,
-     "indexOffset": 5159608
+     "indexOffset": 4779456
     },
     {
      "material": "Exhaust",
      "indexCount": 699,
-     "indexOffset": 5230324
+     "indexOffset": 4850172
     },
     {
      "material": "Scorch",
      "indexCount": 2538,
-     "indexOffset": 5233120
+     "indexOffset": 4852968
     }
    ]
   },
@@ -1831,22 +1857,22 @@
    "name": "varun_Intake_L",
    "node": "Intake_L",
    "vertexCount": 5772,
-   "vertexOffset": 5243272,
+   "vertexOffset": 4863120,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 17607,
-     "indexOffset": 5427976
+     "indexOffset": 5047824
     },
     {
      "material": "Exhaust",
      "indexCount": 699,
-     "indexOffset": 5498404
+     "indexOffset": 5118252
     },
     {
      "material": "Scorch",
      "indexCount": 2538,
-     "indexOffset": 5501200
+     "indexOffset": 5121048
     }
    ]
   },
@@ -1854,32 +1880,32 @@
    "name": "varun_Airbrake_R",
    "node": "Airbrake_R",
    "vertexCount": 4921,
-   "vertexOffset": 5511352,
+   "vertexOffset": 5131200,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 2523,
-     "indexOffset": 5668824
+     "indexOffset": 5288672
     },
     {
      "material": "Exhaust",
      "indexCount": 3597,
-     "indexOffset": 5678916
+     "indexOffset": 5298764
     },
     {
      "material": "Frame",
      "indexCount": 2184,
-     "indexOffset": 5693304
+     "indexOffset": 5313152
     },
     {
      "material": "Seal",
      "indexCount": 3888,
-     "indexOffset": 5702040
+     "indexOffset": 5321888
     },
     {
      "material": "Alloy",
      "indexCount": 840,
-     "indexOffset": 5717592
+     "indexOffset": 5337440
     }
    ]
   },
@@ -1887,149 +1913,164 @@
    "name": "varun_Airbrake_L",
    "node": "Airbrake_L",
    "vertexCount": 4746,
-   "vertexOffset": 5720952,
+   "vertexOffset": 5340800,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 2526,
-     "indexOffset": 5872824
+     "indexOffset": 5492672
     },
     {
      "material": "Exhaust",
      "indexCount": 3606,
-     "indexOffset": 5882928
+     "indexOffset": 5502776
     },
     {
      "material": "Frame",
      "indexCount": 2184,
-     "indexOffset": 5897352
+     "indexOffset": 5517200
     },
     {
      "material": "Seal",
      "indexCount": 3888,
-     "indexOffset": 5906088
+     "indexOffset": 5525936
     },
     {
      "material": "Alloy",
      "indexCount": 840,
-     "indexOffset": 5921640
+     "indexOffset": 5541488
     }
    ]
   },
   {
    "name": "varun_Engine_R",
    "node": "Engine_R",
-   "vertexCount": 11982,
-   "vertexOffset": 5925000,
+   "vertexCount": 10060,
+   "vertexOffset": 5544848,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 21912,
-     "indexOffset": 6308424
+     "indexOffset": 5866768
     },
     {
      "material": "Seal",
-     "indexCount": 6912,
-     "indexOffset": 6396072
+     "indexCount": 1536,
+     "indexOffset": 5954416
     },
     {
      "material": "Exhaust",
-     "indexCount": 11970,
-     "indexOffset": 6423720
+     "indexCount": 2754,
+     "indexOffset": 5960560
     },
     {
      "material": "Scorch",
-     "indexCount": 2490,
-     "indexOffset": 6471600
+     "indexCount": 10554,
+     "indexOffset": 5971576
     },
     {
      "material": "Rubber",
      "indexCount": 528,
-     "indexOffset": 6481560
+     "indexOffset": 6013792
     }
    ]
   },
   {
    "name": "varun_Engine_L",
    "node": "Engine_L",
-   "vertexCount": 11601,
-   "vertexOffset": 6483672,
+   "vertexCount": 9679,
+   "vertexOffset": 6015904,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 21867,
-     "indexOffset": 6854904
+     "indexOffset": 6325632
     },
     {
      "material": "Seal",
-     "indexCount": 6912,
-     "indexOffset": 6942372
+     "indexCount": 1536,
+     "indexOffset": 6413100
     },
     {
      "material": "Exhaust",
-     "indexCount": 11970,
-     "indexOffset": 6970020
+     "indexCount": 2754,
+     "indexOffset": 6419244
     },
     {
      "material": "Scorch",
-     "indexCount": 2490,
-     "indexOffset": 7017900
+     "indexCount": 10554,
+     "indexOffset": 6430260
     },
     {
      "material": "Rubber",
      "indexCount": 528,
-     "indexOffset": 7027860
+     "indexOffset": 6472476
     }
    ]
   },
   {
    "name": "varun_Tail",
    "node": "Tail",
-   "vertexCount": 8600,
-   "vertexOffset": 7029972,
+   "vertexCount": 8829,
+   "vertexOffset": 6474588,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 22467,
-     "indexOffset": 7305172
+     "indexOffset": 6757116
     },
     {
-     "material": "Seal",
+     "material": "OutletJoint",
      "indexCount": 384,
-     "indexOffset": 7395040
+     "indexOffset": 6846984
     },
     {
-     "material": "Exhaust",
-     "indexCount": 1440,
-     "indexOffset": 7396576
+     "material": "Ferrule",
+     "indexCount": 1920,
+     "indexOffset": 6848520
     },
     {
      "material": "Strut",
      "indexCount": 1128,
-     "indexOffset": 7402336
+     "indexOffset": 6856200
     },
     {
      "material": "Alloy",
      "indexCount": 2964,
-     "indexOffset": 7406848
+     "indexOffset": 6860712
     },
     {
      "material": "Scorch",
-     "indexCount": 1314,
-     "indexOffset": 7418704
+     "indexCount": 1602,
+     "indexOffset": 6872568
     }
    ]
   },
   {
    "name": "varun_Canopy",
    "node": "Canopy",
-   "vertexCount": 1304,
-   "vertexOffset": 7423960,
+   "vertexCount": 4970,
+   "vertexOffset": 6878976,
    "submeshes": [
     {
-     "material": "Frame",
-     "indexCount": 4296,
-     "indexOffset": 7465688
+     "material": "Skin",
+     "indexCount": 2844,
+     "indexOffset": 7038016
+    },
+    {
+     "material": "Rubber",
+     "indexCount": 4968,
+     "indexOffset": 7049392
+    },
+    {
+     "material": "Seal",
+     "indexCount": 3282,
+     "indexOffset": 7069264
+    },
+    {
+     "material": "Alloy",
+     "indexCount": 936,
+     "indexOffset": 7082392
     }
    ]
   },
@@ -2037,27 +2078,27 @@
    "name": "varun_WingInner_R",
    "node": "WingInner_R",
    "vertexCount": 4080,
-   "vertexOffset": 7482872,
+   "vertexOffset": 7086136,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 8172,
-     "indexOffset": 7613432
+     "indexOffset": 7216696
     },
     {
      "material": "Seal",
      "indexCount": 6030,
-     "indexOffset": 7646120
+     "indexOffset": 7249384
     },
     {
      "material": "Scorch",
      "indexCount": 2808,
-     "indexOffset": 7670240
+     "indexOffset": 7273504
     },
     {
      "material": "Exhaust",
      "indexCount": 816,
-     "indexOffset": 7681472
+     "indexOffset": 7284736
     }
    ]
   },
@@ -2065,27 +2106,27 @@
    "name": "varun_WingOuter_R",
    "node": "WingOuter_R",
    "vertexCount": 2534,
-   "vertexOffset": 7684736,
+   "vertexOffset": 7288000,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 4440,
-     "indexOffset": 7765824
+     "indexOffset": 7369088
     },
     {
      "material": "Seal",
      "indexCount": 4758,
-     "indexOffset": 7783584
+     "indexOffset": 7386848
     },
     {
      "material": "Scorch",
      "indexCount": 924,
-     "indexOffset": 7802616
+     "indexOffset": 7405880
     },
     {
      "material": "Exhaust",
      "indexCount": 300,
-     "indexOffset": 7806312
+     "indexOffset": 7409576
     }
    ]
   },
@@ -2093,22 +2134,22 @@
    "name": "varun_ElevonInner_R",
    "node": "ElevonInner_R_hinge",
    "vertexCount": 702,
-   "vertexOffset": 7807512,
+   "vertexOffset": 7410776,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 2508,
-     "indexOffset": 7829976
+     "indexOffset": 7433240
     },
     {
      "material": "Scorch",
      "indexCount": 420,
-     "indexOffset": 7840008
+     "indexOffset": 7443272
     },
     {
      "material": "Exhaust",
      "indexCount": 36,
-     "indexOffset": 7841688
+     "indexOffset": 7444952
     }
    ]
   },
@@ -2116,22 +2157,22 @@
    "name": "varun_ElevonOuter_R",
    "node": "ElevonOuter_R_hinge",
    "vertexCount": 660,
-   "vertexOffset": 7841832,
+   "vertexOffset": 7445096,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 2256,
-     "indexOffset": 7862952
+     "indexOffset": 7466216
     },
     {
      "material": "Scorch",
      "indexCount": 420,
-     "indexOffset": 7871976
+     "indexOffset": 7475240
     },
     {
      "material": "Exhaust",
      "indexCount": 36,
-     "indexOffset": 7873656
+     "indexOffset": 7476920
     }
    ]
   },
@@ -2139,22 +2180,22 @@
    "name": "varun_Canard_R",
    "node": "Canard_R_hinge",
    "vertexCount": 723,
-   "vertexOffset": 7873800,
+   "vertexOffset": 7477064,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 2514,
-     "indexOffset": 7896936
+     "indexOffset": 7500200
     },
     {
      "material": "Scorch",
      "indexCount": 420,
-     "indexOffset": 7906992
+     "indexOffset": 7510256
     },
     {
      "material": "Exhaust",
      "indexCount": 30,
-     "indexOffset": 7908672
+     "indexOffset": 7511936
     }
    ]
   },
@@ -2162,27 +2203,27 @@
    "name": "varun_WingInner_L",
    "node": "WingInner_L",
    "vertexCount": 4080,
-   "vertexOffset": 7908792,
+   "vertexOffset": 7512056,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 8172,
-     "indexOffset": 8039352
+     "indexOffset": 7642616
     },
     {
      "material": "Seal",
      "indexCount": 6030,
-     "indexOffset": 8072040
+     "indexOffset": 7675304
     },
     {
      "material": "Scorch",
      "indexCount": 2808,
-     "indexOffset": 8096160
+     "indexOffset": 7699424
     },
     {
      "material": "Exhaust",
      "indexCount": 816,
-     "indexOffset": 8107392
+     "indexOffset": 7710656
     }
    ]
   },
@@ -2190,27 +2231,27 @@
    "name": "varun_WingOuter_L",
    "node": "WingOuter_L",
    "vertexCount": 2531,
-   "vertexOffset": 8110656,
+   "vertexOffset": 7713920,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 4440,
-     "indexOffset": 8191648
+     "indexOffset": 7794912
     },
     {
      "material": "Seal",
      "indexCount": 4758,
-     "indexOffset": 8209408
+     "indexOffset": 7812672
     },
     {
      "material": "Scorch",
      "indexCount": 924,
-     "indexOffset": 8228440
+     "indexOffset": 7831704
     },
     {
      "material": "Exhaust",
      "indexCount": 297,
-     "indexOffset": 8232136
+     "indexOffset": 7835400
     }
    ]
   },
@@ -2218,22 +2259,22 @@
    "name": "varun_ElevonInner_L",
    "node": "ElevonInner_L_hinge",
    "vertexCount": 702,
-   "vertexOffset": 8233324,
+   "vertexOffset": 7836588,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 2508,
-     "indexOffset": 8255788
+     "indexOffset": 7859052
     },
     {
      "material": "Scorch",
      "indexCount": 420,
-     "indexOffset": 8265820
+     "indexOffset": 7869084
     },
     {
      "material": "Exhaust",
      "indexCount": 36,
-     "indexOffset": 8267500
+     "indexOffset": 7870764
     }
    ]
   },
@@ -2241,22 +2282,22 @@
    "name": "varun_ElevonOuter_L",
    "node": "ElevonOuter_L_hinge",
    "vertexCount": 660,
-   "vertexOffset": 8267644,
+   "vertexOffset": 7870908,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 2256,
-     "indexOffset": 8288764
+     "indexOffset": 7892028
     },
     {
      "material": "Scorch",
      "indexCount": 420,
-     "indexOffset": 8297788
+     "indexOffset": 7901052
     },
     {
      "material": "Exhaust",
      "indexCount": 36,
-     "indexOffset": 8299468
+     "indexOffset": 7902732
     }
    ]
   },
@@ -2264,22 +2305,22 @@
    "name": "varun_Canard_L",
    "node": "Canard_L_hinge",
    "vertexCount": 723,
-   "vertexOffset": 8299612,
+   "vertexOffset": 7902876,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 2514,
-     "indexOffset": 8322748
+     "indexOffset": 7926012
     },
     {
      "material": "Scorch",
      "indexCount": 420,
-     "indexOffset": 8332804
+     "indexOffset": 7936068
     },
     {
      "material": "Exhaust",
      "indexCount": 30,
-     "indexOffset": 8334484
+     "indexOffset": 7937748
     }
    ]
   },
@@ -2287,27 +2328,27 @@
    "name": "varun_FinBase",
    "node": "FinBase",
    "vertexCount": 2602,
-   "vertexOffset": 8334604,
+   "vertexOffset": 7937868,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 4446,
-     "indexOffset": 8417868
+     "indexOffset": 8021132
     },
     {
      "material": "Rubber",
      "indexCount": 4014,
-     "indexOffset": 8435652
+     "indexOffset": 8038916
     },
     {
      "material": "Scorch",
      "indexCount": 1632,
-     "indexOffset": 8451708
+     "indexOffset": 8054972
     },
     {
      "material": "Exhaust",
      "indexCount": 393,
-     "indexOffset": 8458236
+     "indexOffset": 8061500
     }
    ]
   },
@@ -2315,27 +2356,27 @@
    "name": "varun_FinTop",
    "node": "FinTop",
    "vertexCount": 2197,
-   "vertexOffset": 8459808,
+   "vertexOffset": 8063072,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 4194,
-     "indexOffset": 8530112
+     "indexOffset": 8133376
     },
     {
      "material": "Rubber",
      "indexCount": 3762,
-     "indexOffset": 8546888
+     "indexOffset": 8150152
     },
     {
      "material": "Scorch",
      "indexCount": 924,
-     "indexOffset": 8561936
+     "indexOffset": 8165200
     },
     {
      "material": "Exhaust",
      "indexCount": 198,
-     "indexOffset": 8565632
+     "indexOffset": 8168896
     }
    ]
   },
@@ -2343,22 +2384,22 @@
    "name": "varun_Rudder",
    "node": "Rudder_hinge",
    "vertexCount": 902,
-   "vertexOffset": 8566424,
+   "vertexOffset": 8169688,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 3516,
-     "indexOffset": 8595288
+     "indexOffset": 8198552
     },
     {
      "material": "Scorch",
      "indexCount": 420,
-     "indexOffset": 8609352
+     "indexOffset": 8212616
     },
     {
      "material": "Exhaust",
      "indexCount": 48,
-     "indexOffset": 8611032
+     "indexOffset": 8214296
     }
    ]
   },
@@ -2366,12 +2407,12 @@
    "name": "varun_Gear_N",
    "node": "Strut_N",
    "vertexCount": 772,
-   "vertexOffset": 8611224,
+   "vertexOffset": 8214488,
    "submeshes": [
     {
      "material": "Strut",
      "indexCount": 2016,
-     "indexOffset": 8635928
+     "indexOffset": 8239192
     }
    ]
   },
@@ -2379,35 +2420,30 @@
    "name": "varun_Slider_N",
    "node": "Slider_N",
    "vertexCount": 254,
-   "vertexOffset": 8643992,
+   "vertexOffset": 8247256,
    "submeshes": [
     {
      "material": "Chrome",
      "indexCount": 288,
-     "indexOffset": 8652120
+     "indexOffset": 8255384
     },
     {
      "material": "Strut",
      "indexCount": 384,
-     "indexOffset": 8653272
+     "indexOffset": 8256536
     }
    ]
   },
   {
    "name": "varun_Wheel_N",
    "node": "Wheel_N",
-   "vertexCount": 6224,
-   "vertexOffset": 8654808,
+   "vertexCount": 6444,
+   "vertexOffset": 8258072,
    "submeshes": [
     {
-     "material": "Rubber",
-     "indexCount": 8640,
-     "indexOffset": 8853976
-    },
-    {
-     "material": "Alloy",
-     "indexCount": 8448,
-     "indexOffset": 8888536
+     "material": "Hardware",
+     "indexCount": 16320,
+     "indexOffset": 8464280
     }
    ]
   },
@@ -2415,12 +2451,12 @@
    "name": "varun_Gear_R",
    "node": "Strut_R",
    "vertexCount": 772,
-   "vertexOffset": 8922328,
+   "vertexOffset": 8529560,
    "submeshes": [
     {
      "material": "Strut",
      "indexCount": 2016,
-     "indexOffset": 8947032
+     "indexOffset": 8554264
     }
    ]
   },
@@ -2428,35 +2464,30 @@
    "name": "varun_Slider_R",
    "node": "Slider_R",
    "vertexCount": 328,
-   "vertexOffset": 8955096,
+   "vertexOffset": 8562328,
    "submeshes": [
     {
      "material": "Chrome",
      "indexCount": 288,
-     "indexOffset": 8965592
+     "indexOffset": 8572824
     },
     {
      "material": "Strut",
      "indexCount": 576,
-     "indexOffset": 8966744
+     "indexOffset": 8573976
     }
    ]
   },
   {
    "name": "varun_Wheel_R",
    "node": "Wheel_R",
-   "vertexCount": 3118,
-   "vertexOffset": 8969048,
+   "vertexCount": 3222,
+   "vertexOffset": 8576280,
    "submeshes": [
     {
-     "material": "Rubber",
-     "indexCount": 4320,
-     "indexOffset": 9068824
-    },
-    {
-     "material": "Alloy",
-     "indexCount": 4224,
-     "indexOffset": 9086104
+     "material": "Hardware",
+     "indexCount": 8160,
+     "indexOffset": 8679384
     }
    ]
   },
@@ -2464,12 +2495,12 @@
    "name": "varun_Gear_L",
    "node": "Strut_L",
    "vertexCount": 772,
-   "vertexOffset": 9103000,
+   "vertexOffset": 8712024,
    "submeshes": [
     {
      "material": "Strut",
      "indexCount": 2016,
-     "indexOffset": 9127704
+     "indexOffset": 8736728
     }
    ]
   },
@@ -2477,99 +2508,84 @@
    "name": "varun_Slider_L",
    "node": "Slider_L",
    "vertexCount": 328,
-   "vertexOffset": 9135768,
+   "vertexOffset": 8744792,
    "submeshes": [
     {
      "material": "Chrome",
      "indexCount": 288,
-     "indexOffset": 9146264
+     "indexOffset": 8755288
     },
     {
      "material": "Strut",
      "indexCount": 576,
-     "indexOffset": 9147416
+     "indexOffset": 8756440
     }
    ]
   },
   {
    "name": "varun_Wheel_L",
    "node": "Wheel_L",
-   "vertexCount": 3118,
-   "vertexOffset": 9149720,
+   "vertexCount": 3222,
+   "vertexOffset": 8758744,
    "submeshes": [
     {
-     "material": "Rubber",
-     "indexCount": 4320,
-     "indexOffset": 9249496
-    },
-    {
-     "material": "Alloy",
-     "indexCount": 4224,
-     "indexOffset": 9266776
+     "material": "Hardware",
+     "indexCount": 8160,
+     "indexOffset": 8861848
     }
    ]
   },
   {
    "name": "varun_Hook",
    "node": "Hook",
-   "vertexCount": 3870,
-   "vertexOffset": 9283672,
+   "vertexCount": 3873,
+   "vertexOffset": 8894488,
    "submeshes": [
     {
      "material": "Alloy",
      "indexCount": 16116,
-     "indexOffset": 9407512
+     "indexOffset": 9018424
     }
    ]
   },
   {
    "name": "varun_Petals_L",
    "node": "Nozzle_L",
-   "vertexCount": 1760,
-   "vertexOffset": 9471976,
+   "vertexCount": 2041,
+   "vertexOffset": 9082888,
    "submeshes": [
     {
-     "material": "Exhaust",
-     "indexCount": 2208,
-     "indexOffset": 9570536
-    },
-    {
-     "material": "Seal",
-     "indexCount": 2208,
-     "indexOffset": 9579368
+     "material": "Hardware",
+     "indexCount": 4416,
+     "indexOffset": 9197184
     }
    ],
-   "openOffset": 9528296
+   "openOffset": 9148200
   },
   {
    "name": "varun_Petals_R",
    "node": "Nozzle_R",
-   "vertexCount": 1760,
-   "vertexOffset": 9588200,
+   "vertexCount": 2041,
+   "vertexOffset": 9214848,
    "submeshes": [
     {
-     "material": "Exhaust",
-     "indexCount": 2208,
-     "indexOffset": 9686760
-    },
-    {
-     "material": "Seal",
-     "indexCount": 2208,
-     "indexOffset": 9695592
+     "material": "Hardware",
+     "indexCount": 4416,
+     "indexOffset": 9329144
     }
    ],
-   "openOffset": 9644520
+   "openOffset": 9280160
   },
   {
    "name": "varun_Centreline",
    "node": "Centreline",
    "vertexCount": 227,
-   "vertexOffset": 9704424,
+   "vertexOffset": 9346808,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 672,
-     "indexOffset": 9711688
+     "indexOffset": 9354072
     }
    ]
   },
@@ -2577,12 +2593,12 @@
    "name": "varun_Pylon_L1",
    "node": "Pylon_L1",
    "vertexCount": 237,
-   "vertexOffset": 9714376,
+   "vertexOffset": 9356760,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 672,
-     "indexOffset": 9721960
+     "indexOffset": 9364344
     }
    ]
   },
@@ -2590,12 +2606,12 @@
    "name": "varun_Pylon_L2",
    "node": "Pylon_L2",
    "vertexCount": 237,
-   "vertexOffset": 9724648,
+   "vertexOffset": 9367032,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 672,
-     "indexOffset": 9732232
+     "indexOffset": 9374616
     }
    ]
   },
@@ -2603,12 +2619,12 @@
    "name": "varun_Pylon_L3",
    "node": "Pylon_L3",
    "vertexCount": 354,
-   "vertexOffset": 9734920,
+   "vertexOffset": 9377304,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 1080,
-     "indexOffset": 9746248
+     "indexOffset": 9388632
     }
    ]
   },
@@ -2616,12 +2632,12 @@
    "name": "varun_Pylon_R1",
    "node": "Pylon_R1",
    "vertexCount": 237,
-   "vertexOffset": 9750568,
+   "vertexOffset": 9392952,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 672,
-     "indexOffset": 9758152
+     "indexOffset": 9400536
     }
    ]
   },
@@ -2629,12 +2645,12 @@
    "name": "varun_Pylon_R2",
    "node": "Pylon_R2",
    "vertexCount": 237,
-   "vertexOffset": 9760840,
+   "vertexOffset": 9403224,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 672,
-     "indexOffset": 9768424
+     "indexOffset": 9410808
     }
    ]
   },
@@ -2642,12 +2658,12 @@
    "name": "varun_Pylon_R3",
    "node": "Pylon_R3",
    "vertexCount": 354,
-   "vertexOffset": 9771112,
+   "vertexOffset": 9413496,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 1080,
-     "indexOffset": 9782440
+     "indexOffset": 9424824
     }
    ]
   },
@@ -2655,12 +2671,12 @@
    "name": "varun_Strip_Cheek_R",
    "node": "Cheek_R",
    "vertexCount": 116,
-   "vertexOffset": 9786760,
+   "vertexOffset": 9429144,
    "submeshes": [
     {
      "material": "Strip",
      "indexCount": 420,
-     "indexOffset": 9790472
+     "indexOffset": 9432856
     }
    ]
   },
@@ -2668,12 +2684,12 @@
    "name": "varun_Strip_FinBase",
    "node": "FinBase",
    "vertexCount": 62,
-   "vertexOffset": 9792152,
+   "vertexOffset": 9434536,
    "submeshes": [
     {
      "material": "Strip",
      "indexCount": 174,
-     "indexOffset": 9794136
+     "indexOffset": 9436520
     }
    ]
   },
@@ -2681,12 +2697,12 @@
    "name": "varun_Strip_WingOuter_R",
    "node": "WingOuter_R",
    "vertexCount": 44,
-   "vertexOffset": 9794832,
+   "vertexOffset": 9437216,
    "submeshes": [
     {
      "material": "Strip",
      "indexCount": 126,
-     "indexOffset": 9796240
+     "indexOffset": 9438624
     }
    ]
   },
@@ -2694,12 +2710,12 @@
    "name": "varun_Strip_Cheek_L",
    "node": "Cheek_L",
    "vertexCount": 120,
-   "vertexOffset": 9796744,
+   "vertexOffset": 9439128,
    "submeshes": [
     {
      "material": "Strip",
      "indexCount": 432,
-     "indexOffset": 9800584
+     "indexOffset": 9442968
     }
    ]
   },
@@ -2707,12 +2723,12 @@
    "name": "varun_Strip_WingOuter_L",
    "node": "WingOuter_L",
    "vertexCount": 38,
-   "vertexOffset": 9802312,
+   "vertexOffset": 9444696,
    "submeshes": [
     {
      "material": "Strip",
      "indexCount": 108,
-     "indexOffset": 9803528
+     "indexOffset": 9445912
     }
    ]
   },
@@ -2720,70 +2736,32 @@
    "name": "varun_Gun_R",
    "node": "Station_Intake_R",
    "vertexCount": 2959,
-   "vertexOffset": 9803960,
+   "vertexOffset": 9446344,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 2100,
-     "indexOffset": 9898648
+     "indexOffset": 9541032
     },
     {
      "material": "Frame",
      "indexCount": 4044,
-     "indexOffset": 9907048
+     "indexOffset": 9549432
     },
     {
      "material": "Seal",
      "indexCount": 1524,
-     "indexOffset": 9923224
+     "indexOffset": 9565608
     },
     {
      "material": "Exhaust",
      "indexCount": 2436,
-     "indexOffset": 9929320
+     "indexOffset": 9571704
     },
     {
      "material": "Rubber",
      "indexCount": 1056,
-     "indexOffset": 9939064
-    }
-   ]
-  },
-  {
-   "name": "varun_Pod_R",
-   "node": "Station_Intake_R",
-   "vertexCount": 14122,
-   "vertexOffset": 9943288,
-   "submeshes": [
-    {
-     "material": "Skin",
-     "indexCount": 17328,
-     "indexOffset": 10395192
-    },
-    {
-     "material": "Rubber",
-     "indexCount": 11736,
-     "indexOffset": 10464504
-    },
-    {
-     "material": "Frame",
-     "indexCount": 5508,
-     "indexOffset": 10511448
-    },
-    {
-     "material": "Seal",
-     "indexCount": 4656,
-     "indexOffset": 10533480
-    },
-    {
-     "material": "Chrome",
-     "indexCount": 2880,
-     "indexOffset": 10552104
-    },
-    {
-     "material": "Exhaust",
-     "indexCount": 5100,
-     "indexOffset": 10563624
+     "indexOffset": 9581448
     }
    ]
   },
@@ -2791,12 +2769,12 @@
    "name": "varun_Airbrake_Cylinder_R",
    "node": "Airbrake_Cylinder_R",
    "vertexCount": 468,
-   "vertexOffset": 10584024,
+   "vertexOffset": 9585672,
    "submeshes": [
     {
      "material": "Alloy",
      "indexCount": 1296,
-     "indexOffset": 10599000
+     "indexOffset": 9600648
     }
    ]
   },
@@ -2804,12 +2782,12 @@
    "name": "varun_Airbrake_Rod_R",
    "node": "Airbrake_Rod_R",
    "vertexCount": 182,
-   "vertexOffset": 10604184,
+   "vertexOffset": 9605832,
    "submeshes": [
     {
      "material": "Chrome",
      "indexCount": 528,
-     "indexOffset": 10610008
+     "indexOffset": 9611656
     }
    ]
   },
@@ -2817,12 +2795,12 @@
    "name": "varun_Airbrake_Cylinder_L",
    "node": "Airbrake_Cylinder_L",
    "vertexCount": 468,
-   "vertexOffset": 10612120,
+   "vertexOffset": 9613768,
    "submeshes": [
     {
      "material": "Alloy",
      "indexCount": 1296,
-     "indexOffset": 10627096
+     "indexOffset": 9628744
     }
    ]
   },
@@ -2830,12 +2808,12 @@
    "name": "varun_Airbrake_Rod_L",
    "node": "Airbrake_Rod_L",
    "vertexCount": 182,
-   "vertexOffset": 10632280,
+   "vertexOffset": 9633928,
    "submeshes": [
     {
      "material": "Chrome",
      "indexCount": 528,
-     "indexOffset": 10638104
+     "indexOffset": 9639752
     }
    ]
   },
@@ -2843,12 +2821,66 @@
    "name": "varun_FuelTank",
    "node": "Fuselage",
    "vertexCount": 21770,
-   "vertexOffset": 10640216,
+   "vertexOffset": 9641864,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 122028,
-     "indexOffset": 11336856
+     "indexOffset": 10338504
+    }
+   ]
+  },
+  {
+   "name": "varun_PodHead_L",
+   "node": "PodHead_L",
+   "vertexCount": 3502,
+   "vertexOffset": 10826616,
+   "submeshes": [
+    {
+     "material": "Pod",
+     "indexCount": 12228,
+     "indexOffset": 10938680
+    },
+    {
+     "material": "Optic",
+     "indexCount": 882,
+     "indexOffset": 10987592
+    }
+   ]
+  },
+  {
+   "name": "varun_Pod_R",
+   "node": "Station_Intake_R",
+   "vertexCount": 3344,
+   "vertexOffset": 10991120,
+   "submeshes": [
+    {
+     "material": "Skin",
+     "indexCount": 156,
+     "indexOffset": 11098128
+    },
+    {
+     "material": "Pod",
+     "indexCount": 10704,
+     "indexOffset": 11098752
+    }
+   ]
+  },
+  {
+   "name": "varun_PodHead_R",
+   "node": "PodHead_R",
+   "vertexCount": 3502,
+   "vertexOffset": 11141568,
+   "submeshes": [
+    {
+     "material": "Pod",
+     "indexCount": 12228,
+     "indexOffset": 11253632
+    },
+    {
+     "material": "Optic",
+     "indexCount": 882,
+     "indexOffset": 11302544
     }
    ]
   },
@@ -2856,12 +2888,12 @@
    "name": "varun_Screen_glass",
    "node": "Fuselage_F",
    "vertexCount": 1025,
-   "vertexOffset": 11824968,
+   "vertexOffset": 11306072,
    "submeshes": [
     {
      "material": "Glass",
      "indexCount": 5184,
-     "indexOffset": 11857768
+     "indexOffset": 11338872
     }
    ]
   },
@@ -2869,38 +2901,64 @@
    "name": "varun_Screen_glass_inside",
    "node": "Fuselage_F",
    "vertexCount": 1025,
-   "vertexOffset": 11878504,
+   "vertexOffset": 11359608,
    "submeshes": [
     {
      "material": "Glass",
      "indexCount": 5184,
-     "indexOffset": 11911304
+     "indexOffset": 11392408
+    }
+   ]
+  },
+  {
+   "name": "varun_Release_glass",
+   "node": "Fuselage_F",
+   "vertexCount": 1405,
+   "vertexOffset": 11413144,
+   "submeshes": [
+    {
+     "material": "Glass",
+     "indexCount": 7236,
+     "indexOffset": 11458104
+    }
+   ]
+  },
+  {
+   "name": "varun_Release_glass_inside",
+   "node": "Fuselage_F",
+   "vertexCount": 1405,
+   "vertexOffset": 11487048,
+   "submeshes": [
+    {
+     "material": "Glass",
+     "indexCount": 7236,
+     "indexOffset": 11532008
     }
    ]
   },
   {
    "name": "varun_Canopy_glass",
    "node": "Canopy",
-   "vertexCount": 2673,
-   "vertexOffset": 11932040,
+   "vertexCount": 1546,
+   "vertexOffset": 11560952,
    "submeshes": [
     {
      "material": "Glass",
-     "indexCount": 14544,
-     "indexOffset": 12017576
+     "indexCount": 8136,
+     "indexOffset": 11610424
     }
    ]
   },
   {
    "name": "varun_Canopy_glass_inside",
    "node": "Canopy",
-   "vertexCount": 2673,
-   "vertexOffset": 12075752,
+   "vertexCount": 1546,
+   "vertexOffset": 11642968,
    "submeshes": [
     {
      "material": "Glass",
-     "indexCount": 14544,
-     "indexOffset": 12161288
+     "indexCount": 8136,
+     "indexOffset": 11692440
     }
    ]
   },
@@ -2908,12 +2966,12 @@
    "name": "varun_Hull_Canard_L",
    "node": "Canard_L",
    "vertexCount": 44,
-   "vertexOffset": 12219464,
+   "vertexOffset": 11724984,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 252,
-     "indexOffset": 12220872
+     "indexOffset": 11726392
     }
    ]
   },
@@ -2921,12 +2979,12 @@
    "name": "varun_Hull_Canard_R",
    "node": "Canard_R",
    "vertexCount": 44,
-   "vertexOffset": 12221880,
+   "vertexOffset": 11727400,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 252,
-     "indexOffset": 12223288
+     "indexOffset": 11728808
     }
    ]
   },
@@ -2934,12 +2992,12 @@
    "name": "varun_Hull_Canopy",
    "node": "Canopy",
    "vertexCount": 68,
-   "vertexOffset": 12224296,
+   "vertexOffset": 11729816,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 396,
-     "indexOffset": 12226472
+     "indexOffset": 11731992
     }
    ]
   },
@@ -2947,12 +3005,12 @@
    "name": "varun_Hull_Cheek_L",
    "node": "Cheek_L",
    "vertexCount": 82,
-   "vertexOffset": 12228056,
+   "vertexOffset": 11733576,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 480,
-     "indexOffset": 12230680
+     "indexOffset": 11736200
     }
    ]
   },
@@ -2960,12 +3018,12 @@
    "name": "varun_Hull_Cheek_R",
    "node": "Cheek_R",
    "vertexCount": 82,
-   "vertexOffset": 12232600,
+   "vertexOffset": 11738120,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 480,
-     "indexOffset": 12235224
+     "indexOffset": 11740744
     }
    ]
   },
@@ -2973,12 +3031,12 @@
    "name": "varun_Hull_ElevonInner_L",
    "node": "ElevonInner_L",
    "vertexCount": 31,
-   "vertexOffset": 12237144,
+   "vertexOffset": 11742664,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 174,
-     "indexOffset": 12238136
+     "indexOffset": 11743656
     }
    ]
   },
@@ -2986,12 +3044,12 @@
    "name": "varun_Hull_ElevonInner_R",
    "node": "ElevonInner_R",
    "vertexCount": 29,
-   "vertexOffset": 12238832,
+   "vertexOffset": 11744352,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 162,
-     "indexOffset": 12239760
+     "indexOffset": 11745280
     }
    ]
   },
@@ -2999,12 +3057,12 @@
    "name": "varun_Hull_ElevonOuter_L",
    "node": "ElevonOuter_L",
    "vertexCount": 21,
-   "vertexOffset": 12240408,
+   "vertexOffset": 11745928,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 114,
-     "indexOffset": 12241080
+     "indexOffset": 11746600
     }
    ]
   },
@@ -3012,12 +3070,12 @@
    "name": "varun_Hull_ElevonOuter_R",
    "node": "ElevonOuter_R",
    "vertexCount": 21,
-   "vertexOffset": 12241536,
+   "vertexOffset": 11747056,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 114,
-     "indexOffset": 12242208
+     "indexOffset": 11747728
     }
    ]
   },
@@ -3025,12 +3083,12 @@
    "name": "varun_Hull_Engine_L",
    "node": "Engine_L",
    "vertexCount": 67,
-   "vertexOffset": 12242664,
+   "vertexOffset": 11748184,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 390,
-     "indexOffset": 12244808
+     "indexOffset": 11750328
     }
    ]
   },
@@ -3038,12 +3096,12 @@
    "name": "varun_Hull_Engine_R",
    "node": "Engine_R",
    "vertexCount": 66,
-   "vertexOffset": 12246368,
+   "vertexOffset": 11751888,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 384,
-     "indexOffset": 12248480
+     "indexOffset": 11754000
     }
    ]
   },
@@ -3051,12 +3109,12 @@
    "name": "varun_Hull_FinBase",
    "node": "FinBase",
    "vertexCount": 107,
-   "vertexOffset": 12250016,
+   "vertexOffset": 11755536,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 630,
-     "indexOffset": 12253440
+     "indexOffset": 11758960
     }
    ]
   },
@@ -3064,12 +3122,12 @@
    "name": "varun_Hull_FinTop",
    "node": "FinTop",
    "vertexCount": 71,
-   "vertexOffset": 12255960,
+   "vertexOffset": 11761480,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 414,
-     "indexOffset": 12258232
+     "indexOffset": 11763752
     }
    ]
   },
@@ -3077,12 +3135,12 @@
    "name": "varun_Hull_FuelTank_L",
    "node": "Fuselage",
    "vertexCount": 54,
-   "vertexOffset": 12259888,
+   "vertexOffset": 11765408,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 312,
-     "indexOffset": 12261616
+     "indexOffset": 11767136
     }
    ]
   },
@@ -3090,12 +3148,12 @@
    "name": "varun_Hull_FuelTank_R",
    "node": "Fuselage",
    "vertexCount": 54,
-   "vertexOffset": 12262864,
+   "vertexOffset": 11768384,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 312,
-     "indexOffset": 12264592
+     "indexOffset": 11770112
     }
    ]
   },
@@ -3103,12 +3161,12 @@
    "name": "varun_Hull_Fuselage",
    "node": "Fuselage",
    "vertexCount": 103,
-   "vertexOffset": 12265840,
+   "vertexOffset": 11771360,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 606,
-     "indexOffset": 12269136
+     "indexOffset": 11774656
     }
    ]
   },
@@ -3116,12 +3174,12 @@
    "name": "varun_Hull_Fuselage_F",
    "node": "Fuselage_F",
    "vertexCount": 124,
-   "vertexOffset": 12271560,
+   "vertexOffset": 11777080,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 732,
-     "indexOffset": 12275528
+     "indexOffset": 11781048
     }
    ]
   },
@@ -3129,12 +3187,12 @@
    "name": "varun_Hull_Intake_L",
    "node": "Intake_L",
    "vertexCount": 80,
-   "vertexOffset": 12278456,
+   "vertexOffset": 11783976,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 468,
-     "indexOffset": 12281016
+     "indexOffset": 11786536
     }
    ]
   },
@@ -3142,12 +3200,12 @@
    "name": "varun_Hull_Intake_R",
    "node": "Intake_R",
    "vertexCount": 79,
-   "vertexOffset": 12282888,
+   "vertexOffset": 11788408,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 462,
-     "indexOffset": 12285416
+     "indexOffset": 11790936
     }
    ]
   },
@@ -3155,12 +3213,12 @@
    "name": "varun_Hull_Nose",
    "node": "Nose",
    "vertexCount": 92,
-   "vertexOffset": 12287264,
+   "vertexOffset": 11792784,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 540,
-     "indexOffset": 12290208
+     "indexOffset": 11795728
     }
    ]
   },
@@ -3168,12 +3226,12 @@
    "name": "varun_Hull_Rudder",
    "node": "Rudder",
    "vertexCount": 13,
-   "vertexOffset": 12292368,
+   "vertexOffset": 11797888,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 66,
-     "indexOffset": 12292784
+     "indexOffset": 11798304
     }
    ]
   },
@@ -3181,12 +3239,12 @@
    "name": "varun_Hull_Tail",
    "node": "Tail",
    "vertexCount": 57,
-   "vertexOffset": 12293048,
+   "vertexOffset": 11798568,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 330,
-     "indexOffset": 12294872
+     "indexOffset": 11800392
     }
    ]
   },
@@ -3194,12 +3252,12 @@
    "name": "varun_Hull_WingInner_L",
    "node": "WingInner_L",
    "vertexCount": 76,
-   "vertexOffset": 12296192,
+   "vertexOffset": 11801712,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 444,
-     "indexOffset": 12298624
+     "indexOffset": 11804144
     }
    ]
   },
@@ -3207,12 +3265,12 @@
    "name": "varun_Hull_WingInner_R",
    "node": "WingInner_R",
    "vertexCount": 78,
-   "vertexOffset": 12300400,
+   "vertexOffset": 11805920,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 456,
-     "indexOffset": 12302896
+     "indexOffset": 11808416
     }
    ]
   },
@@ -3220,12 +3278,12 @@
    "name": "varun_Hull_WingOuter_L",
    "node": "WingOuter_L",
    "vertexCount": 68,
-   "vertexOffset": 12304720,
+   "vertexOffset": 11810240,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 396,
-     "indexOffset": 12306896
+     "indexOffset": 11812416
     }
    ]
   },
@@ -3233,12 +3291,12 @@
    "name": "varun_Hull_WingOuter_R",
    "node": "WingOuter_R",
    "vertexCount": 69,
-   "vertexOffset": 12308480,
+   "vertexOffset": 11814000,
    "submeshes": [
     {
      "material": "Hull",
      "indexCount": 402,
-     "indexOffset": 12310688
+     "indexOffset": 11816208
     }
    ]
   },
@@ -3246,12 +3304,12 @@
    "name": "varun_LOD1_Canard_L",
    "node": "Canard_L_hinge",
    "vertexCount": 433,
-   "vertexOffset": 12312296,
+   "vertexOffset": 11817816,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 498,
-     "indexOffset": 12326152
+     "indexOffset": 11831672
     }
    ]
   },
@@ -3259,25 +3317,25 @@
    "name": "varun_LOD1_Canard_R",
    "node": "Canard_R_hinge",
    "vertexCount": 421,
-   "vertexOffset": 12328144,
+   "vertexOffset": 11833664,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 498,
-     "indexOffset": 12341616
+     "indexOffset": 11847136
     }
    ]
   },
   {
    "name": "varun_LOD1_Canopy",
    "node": "Canopy",
-   "vertexCount": 2537,
-   "vertexOffset": 12343608,
+   "vertexCount": 1435,
+   "vertexOffset": 11849128,
    "submeshes": [
     {
      "material": "Seal",
-     "indexCount": 2535,
-     "indexOffset": 12424792
+     "indexCount": 1449,
+     "indexOffset": 11895048
     }
    ]
   },
@@ -3285,12 +3343,12 @@
    "name": "varun_LOD1_Cheek_L",
    "node": "Cheek_L",
    "vertexCount": 3128,
-   "vertexOffset": 12434932,
+   "vertexOffset": 11900844,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 3168,
-     "indexOffset": 12535028
+     "indexOffset": 12000940
     }
    ]
   },
@@ -3298,12 +3356,12 @@
    "name": "varun_LOD1_Cheek_R",
    "node": "Cheek_R",
    "vertexCount": 3122,
-   "vertexOffset": 12547700,
+   "vertexOffset": 12013612,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 3162,
-     "indexOffset": 12647604
+     "indexOffset": 12113516
     }
    ]
   },
@@ -3311,12 +3369,12 @@
    "name": "varun_LOD1_ElevonInner_L",
    "node": "ElevonInner_L_hinge",
    "vertexCount": 446,
-   "vertexOffset": 12660252,
+   "vertexOffset": 12126164,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 498,
-     "indexOffset": 12674524
+     "indexOffset": 12140436
     }
    ]
   },
@@ -3324,12 +3382,12 @@
    "name": "varun_LOD1_ElevonInner_R",
    "node": "ElevonInner_R_hinge",
    "vertexCount": 444,
-   "vertexOffset": 12676516,
+   "vertexOffset": 12142428,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 498,
-     "indexOffset": 12690724
+     "indexOffset": 12156636
     }
    ]
   },
@@ -3337,12 +3395,12 @@
    "name": "varun_LOD1_ElevonOuter_L",
    "node": "ElevonOuter_L_hinge",
    "vertexCount": 398,
-   "vertexOffset": 12692716,
+   "vertexOffset": 12158628,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 450,
-     "indexOffset": 12705452
+     "indexOffset": 12171364
     }
    ]
   },
@@ -3350,12 +3408,12 @@
    "name": "varun_LOD1_ElevonOuter_R",
    "node": "ElevonOuter_R_hinge",
    "vertexCount": 384,
-   "vertexOffset": 12707252,
+   "vertexOffset": 12173164,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 450,
-     "indexOffset": 12719540
+     "indexOffset": 12185452
     }
    ]
   },
@@ -3363,12 +3421,12 @@
    "name": "varun_LOD1_Engine_L",
    "node": "Engine_L",
    "vertexCount": 3740,
-   "vertexOffset": 12721340,
+   "vertexOffset": 12187252,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 3744,
-     "indexOffset": 12841020
+     "indexOffset": 12306932
     }
    ]
   },
@@ -3376,12 +3434,12 @@
    "name": "varun_LOD1_Engine_R",
    "node": "Engine_R",
    "vertexCount": 3768,
-   "vertexOffset": 12855996,
+   "vertexOffset": 12321908,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 3768,
-     "indexOffset": 12976572
+     "indexOffset": 12442484
     }
    ]
   },
@@ -3389,17 +3447,17 @@
    "name": "varun_LOD1_FinBase",
    "node": "FinBase",
    "vertexCount": 4820,
-   "vertexOffset": 12991644,
+   "vertexOffset": 12457556,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 2412,
-     "indexOffset": 13145884
+     "indexOffset": 12611796
     },
     {
      "material": "Distant",
      "indexCount": 2640,
-     "indexOffset": 13155532
+     "indexOffset": 12621444
     }
    ]
   },
@@ -3407,17 +3465,17 @@
    "name": "varun_LOD1_FinTop",
    "node": "FinTop",
    "vertexCount": 3755,
-   "vertexOffset": 13166092,
+   "vertexOffset": 12632004,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 834,
-     "indexOffset": 13286252
+     "indexOffset": 12752164
     },
     {
      "material": "Distant",
      "indexCount": 3219,
-     "indexOffset": 13289588
+     "indexOffset": 12755500
     }
    ]
   },
@@ -3425,12 +3483,12 @@
    "name": "varun_LOD1_Fuselage",
    "node": "Fuselage",
    "vertexCount": 7232,
-   "vertexOffset": 13302464,
+   "vertexOffset": 12768376,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 7659,
-     "indexOffset": 13533888
+     "indexOffset": 12999800
     }
    ]
   },
@@ -3438,17 +3496,17 @@
    "name": "varun_LOD1_Fuselage_F",
    "node": "Fuselage_F",
    "vertexCount": 3438,
-   "vertexOffset": 13564524,
+   "vertexOffset": 13030436,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 2871,
-     "indexOffset": 13674540
+     "indexOffset": 13140452
     },
     {
      "material": "Seal",
      "indexCount": 567,
-     "indexOffset": 13686024
+     "indexOffset": 13151936
     }
    ]
   },
@@ -3456,12 +3514,12 @@
    "name": "varun_LOD1_Intake_L",
    "node": "Intake_L",
    "vertexCount": 3030,
-   "vertexOffset": 13688292,
+   "vertexOffset": 13154204,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 3027,
-     "indexOffset": 13785252
+     "indexOffset": 13251164
     }
    ]
   },
@@ -3469,12 +3527,12 @@
    "name": "varun_LOD1_Intake_R",
    "node": "Intake_R",
    "vertexCount": 3030,
-   "vertexOffset": 13797360,
+   "vertexOffset": 13263272,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 3021,
-     "indexOffset": 13894320
+     "indexOffset": 13360232
     }
    ]
   },
@@ -3482,12 +3540,25 @@
    "name": "varun_LOD1_Nose",
    "node": "Nose",
    "vertexCount": 2550,
-   "vertexOffset": 13906404,
+   "vertexOffset": 13372316,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 2550,
-     "indexOffset": 13988004
+     "indexOffset": 13453916
+    }
+   ]
+  },
+  {
+   "name": "varun_LOD1_Release",
+   "node": "Fuselage_F",
+   "vertexCount": 1396,
+   "vertexOffset": 13464116,
+   "submeshes": [
+    {
+     "material": "Seal",
+     "indexCount": 1410,
+     "indexOffset": 13508788
     }
    ]
   },
@@ -3495,25 +3566,25 @@
    "name": "varun_LOD1_Rudder",
    "node": "Rudder_hinge",
    "vertexCount": 744,
-   "vertexOffset": 13998204,
+   "vertexOffset": 13514428,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 882,
-     "indexOffset": 14022012
+     "indexOffset": 13538236
     }
    ]
   },
   {
    "name": "varun_LOD1_Tail",
    "node": "Tail",
-   "vertexCount": 4091,
-   "vertexOffset": 14025540,
+   "vertexCount": 4109,
+   "vertexOffset": 13541764,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 4437,
-     "indexOffset": 14156452
+     "indexOffset": 13673252
     }
    ]
   },
@@ -3521,12 +3592,12 @@
    "name": "varun_LOD1_WingInner_L",
    "node": "WingInner_L",
    "vertexCount": 1611,
-   "vertexOffset": 14174200,
+   "vertexOffset": 13691000,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 1629,
-     "indexOffset": 14225752
+     "indexOffset": 13742552
     }
    ]
   },
@@ -3534,12 +3605,12 @@
    "name": "varun_LOD1_WingInner_R",
    "node": "WingInner_R",
    "vertexCount": 1613,
-   "vertexOffset": 14232268,
+   "vertexOffset": 13749068,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 1629,
-     "indexOffset": 14283884
+     "indexOffset": 13800684
     }
    ]
   },
@@ -3547,17 +3618,17 @@
    "name": "varun_LOD1_WingOuter_L",
    "node": "WingOuter_L",
    "vertexCount": 882,
-   "vertexOffset": 14290400,
+   "vertexOffset": 13807200,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 882,
-     "indexOffset": 14318624
+     "indexOffset": 13835424
     },
     {
      "material": "Distant",
      "indexCount": 6,
-     "indexOffset": 14322152
+     "indexOffset": 13838952
     }
    ]
   },
@@ -3565,17 +3636,17 @@
    "name": "varun_LOD1_WingOuter_R",
    "node": "WingOuter_R",
    "vertexCount": 888,
-   "vertexOffset": 14322176,
+   "vertexOffset": 13838976,
    "submeshes": [
     {
      "material": "Skin",
      "indexCount": 882,
-     "indexOffset": 14350592
+     "indexOffset": 13867392
     },
     {
      "material": "Distant",
      "indexCount": 6,
-     "indexOffset": 14354120
+     "indexOffset": 13870920
     }
    ]
   }
@@ -3895,7 +3966,7 @@
   },
   {
    "name": "Hook",
-   "angle": 52
+   "angle": 68.0
   },
   {
    "name": "Petal_L00",

@@ -1,0 +1,3128 @@
+{
+  "JsonVersion": 6,
+  "MapKey": {
+    "Type": "GameWorldPrefab",
+    "Path": "Terrain_naval"
+  },
+  "missionSettings": {
+    "description": "The Hyperion is sailing east at full speed toward Hogshead Airbase, 50 km away, with a Shard corvette on each side. The fleet will stop about 21 km off the runway after half an hour. Players on both sides fly the HF-30 Varun. PALA's other jets are Varuns from the Hyperion, BDF's are VT-7 Vagrants from Hogshead, and both sides keep launching for as long as the battle lasts.\n\nPALA: Destroy both vehicle depots and the ammunition bunker at Hogshead. The bunker is hardened and takes a direct hit from a bomb as heavy as the GPO-500. Two Boltstrike radar SAMs, one on the north plain and one on the south ridge, reach 15 km. Short-range SAMs and guns surround the runway and depots. Vagrants carry AGM-68s against the Hyperion and its corvettes. The mission is lost if the Hyperion sinks.\n\nBDF: Sink the Hyperion. It carries its own air defences, and so do both corvettes. PALA's Varuns carry air-to-air missiles and strike weapons. The mission is lost if both depots and the bunker are destroyed.",
+    "allowEventContent": false,
+    "Tags": [],
+    "playerMode": "SingleAndMultiplayer",
+    "allowRespawn": true,
+    "playerStartingRank": 6,
+    "rankMultiplier": 1,
+    "successfulSortieBonus": 0.25,
+    "nuclearEscalationThreshold": 1000,
+    "strategicEscalationThreshold": 1000,
+    "minRankTacticalWarhead": 0,
+    "minRankStrategicWarhead": 0,
+    "cameraStartPosition": {
+      "IsOverride": true,
+      "Value": {
+        "Position": {
+          "x": -64335.78,
+          "y": 90,
+          "z": 35430.6133
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0.5446390350150271,
+          "z": 0,
+          "w": 0.838670567945424
+        }
+      }
+    },
+    "missionRoads": {
+      "roads": []
+    },
+    "missionSeaLanes": {
+      "roads": []
+    },
+    "wrecksMaxNumber": 0,
+    "wrecksDecayTime": 0
+  },
+  "environment": {
+    "timeOfDay": 15.5,
+    "timeFactor": 0,
+    "weatherIntensity": 0.08,
+    "cloudAltitude": 2700,
+    "windSpeed": 0,
+    "windTurbulence": 0,
+    "windHeading": 0,
+    "windRandomHeading": 0,
+    "moonPhase": 14
+  },
+  "aircraft": [],
+  "vehicles": [
+    {
+      "type": "Linebreaker_SAM",
+      "faction": "Boscali",
+      "UniqueName": "North SAM",
+      "globalPosition": {
+        "x": -14368.5078,
+        "y": 11.1325684,
+        "z": 32147.498
+      },
+      "rotation": {
+        "x": -0.000676012132,
+        "y": 0.4507784,
+        "z": -0.0291786287,
+        "w": -0.8921586
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 3.0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    },
+    {
+      "type": "Linebreaker_SAM",
+      "faction": "Boscali",
+      "UniqueName": "South SAM",
+      "globalPosition": {
+        "x": -13090.51,
+        "y": 11.139451,
+        "z": 29221.6953
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.784047961,
+        "z": 0.0,
+        "w": 0.62070024
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 3.0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    },
+    {
+      "type": "Truck2-FT",
+      "faction": "Boscali",
+      "UniqueName": "Fuel truck",
+      "globalPosition": {
+        "x": -13474.0781,
+        "y": 11.8718262,
+        "z": 30838.1035
+      },
+      "rotation": {
+        "x": 0.0001659984,
+        "y": 0.6348975,
+        "z": -0.00214962871,
+        "w": 0.772593439
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 2.0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    },
+    {
+      "type": "Truck2-M",
+      "faction": "Boscali",
+      "UniqueName": "Supply truck",
+      "globalPosition": {
+        "x": -13441.8379,
+        "y": 11.9506683,
+        "z": 30744.77
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.50000006,
+        "z": 0.0,
+        "w": -0.8660254
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    },
+    {
+      "type": "RadarSAM1",
+      "faction": "Boscali",
+      "UniqueName": "Hill SAM",
+      "globalPosition": {
+        "x": -10740,
+        "y": 209.7,
+        "z": 29050
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0.7071067811865476,
+        "z": 0,
+        "w": -0.7071067811865475
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 3.0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    },
+    {
+      "type": "AFV8_SAM",
+      "faction": "Boscali",
+      "UniqueName": "Depot SAM",
+      "globalPosition": {
+        "x": -12950,
+        "y": 12.04,
+        "z": 31480
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0.7071067811865476,
+        "z": 0,
+        "w": -0.7071067811865475
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 3.0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    },
+    {
+      "type": "SPAAG1",
+      "faction": "Boscali",
+      "UniqueName": "Depot gun",
+      "globalPosition": {
+        "x": -13000,
+        "y": 11.96,
+        "z": 30780
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0.7071067811865476,
+        "z": 0,
+        "w": -0.7071067811865475
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 3.0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    },
+    {
+      "type": "LightTruck1_AA",
+      "faction": "Boscali",
+      "UniqueName": "Runway north AA",
+      "globalPosition": {
+        "x": -13850,
+        "y": 11.96,
+        "z": 31350
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0.7071067811865476,
+        "z": 0,
+        "w": -0.7071067811865475
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 3.0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    },
+    {
+      "type": "LightTruck1_AA",
+      "faction": "Boscali",
+      "UniqueName": "Runway south AA",
+      "globalPosition": {
+        "x": -13150,
+        "y": 11.76,
+        "z": 29850
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0.8191520442889917,
+        "z": 0,
+        "w": -0.5735764363510462
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 3.0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    },
+    {
+      "type": "RadarSAM1",
+      "faction": "Boscali",
+      "UniqueName": "North Boltstrike",
+      "globalPosition": {
+        "x": -11800,
+        "y": 11.95,
+        "z": 33200
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0.7071067811865476,
+        "z": 0,
+        "w": -0.7071067811865475
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 3.0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": []
+    }
+  ],
+  "ships": [
+    {
+      "type": "FleetCarrier1",
+      "faction": "Primeva",
+      "UniqueName": "Hyperion",
+      "globalPosition": {
+        "x": -63685.78,
+        "y": 5.7538147,
+        "z": 35710.6133
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0.7431448254773942,
+        "z": 0,
+        "w": 0.6691306063588582
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 100.0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": [
+        {
+          "position": {
+            "x": -34500.0,
+            "y": 0,
+            "z": 34500.0
+          },
+          "objective": "Leg 1"
+        }
+      ]
+    },
+    {
+      "type": "Corvette1",
+      "faction": "Primeva",
+      "UniqueName": "North escort",
+      "globalPosition": {
+        "x": -63802.91,
+        "y": 8.056763,
+        "z": 36573.41
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0.7431448254773942,
+        "z": 0,
+        "w": 0.6691306063588582
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 25.0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": [
+        {
+          "position": {
+            "x": -61997.1,
+            "y": 0,
+            "z": 36641.4
+          },
+          "objective": "Leg 1"
+        },
+        {
+          "position": {
+            "x": -61748.4,
+            "y": 0,
+            "z": 36631.1
+          },
+          "objective": "Leg 2"
+        },
+        {
+          "position": {
+            "x": -61354.5,
+            "y": 0,
+            "z": 36614.8
+          },
+          "objective": "Leg 3"
+        },
+        {
+          "position": {
+            "x": -60907.2,
+            "y": 0,
+            "z": 36596.2
+          },
+          "objective": "Leg 4"
+        },
+        {
+          "position": {
+            "x": -60443.0,
+            "y": 0,
+            "z": 36577.0
+          },
+          "objective": "Leg 5"
+        },
+        {
+          "position": {
+            "x": -59974.1,
+            "y": 0,
+            "z": 36557.5
+          },
+          "objective": "Leg 6"
+        },
+        {
+          "position": {
+            "x": -59504.0,
+            "y": 0,
+            "z": 36538.0
+          },
+          "objective": "Leg 7"
+        },
+        {
+          "position": {
+            "x": -59033.3,
+            "y": 0,
+            "z": 36518.5
+          },
+          "objective": "Leg 8"
+        },
+        {
+          "position": {
+            "x": -58562.6,
+            "y": 0,
+            "z": 36499.0
+          },
+          "objective": "Leg 9"
+        },
+        {
+          "position": {
+            "x": -58091.7,
+            "y": 0,
+            "z": 36479.4
+          },
+          "objective": "Leg 10"
+        },
+        {
+          "position": {
+            "x": -57621.1,
+            "y": 0,
+            "z": 36459.9
+          },
+          "objective": "Leg 11"
+        },
+        {
+          "position": {
+            "x": -57150.3,
+            "y": 0,
+            "z": 36440.4
+          },
+          "objective": "Leg 12"
+        },
+        {
+          "position": {
+            "x": -56679.5,
+            "y": 0,
+            "z": 36420.9
+          },
+          "objective": "Leg 13"
+        },
+        {
+          "position": {
+            "x": -56208.6,
+            "y": 0,
+            "z": 36401.3
+          },
+          "objective": "Leg 14"
+        },
+        {
+          "position": {
+            "x": -55737.9,
+            "y": 0,
+            "z": 36381.8
+          },
+          "objective": "Leg 15"
+        },
+        {
+          "position": {
+            "x": -55267.1,
+            "y": 0,
+            "z": 36362.3
+          },
+          "objective": "Leg 16"
+        },
+        {
+          "position": {
+            "x": -54796.2,
+            "y": 0,
+            "z": 36342.7
+          },
+          "objective": "Leg 17"
+        },
+        {
+          "position": {
+            "x": -54325.4,
+            "y": 0,
+            "z": 36323.2
+          },
+          "objective": "Leg 18"
+        },
+        {
+          "position": {
+            "x": -53854.6,
+            "y": 0,
+            "z": 36303.7
+          },
+          "objective": "Leg 19"
+        },
+        {
+          "position": {
+            "x": -53383.9,
+            "y": 0,
+            "z": 36284.2
+          },
+          "objective": "Leg 20"
+        },
+        {
+          "position": {
+            "x": -52913.1,
+            "y": 0,
+            "z": 36264.6
+          },
+          "objective": "Leg 21"
+        },
+        {
+          "position": {
+            "x": -52442.3,
+            "y": 0,
+            "z": 36245.1
+          },
+          "objective": "Leg 22"
+        },
+        {
+          "position": {
+            "x": -51971.4,
+            "y": 0,
+            "z": 36225.6
+          },
+          "objective": "Leg 23"
+        },
+        {
+          "position": {
+            "x": -51500.7,
+            "y": 0,
+            "z": 36206.0
+          },
+          "objective": "Leg 24"
+        },
+        {
+          "position": {
+            "x": -51029.8,
+            "y": 0,
+            "z": 36186.5
+          },
+          "objective": "Leg 25"
+        },
+        {
+          "position": {
+            "x": -50559.2,
+            "y": 0,
+            "z": 36167.0
+          },
+          "objective": "Leg 26"
+        },
+        {
+          "position": {
+            "x": -50088.4,
+            "y": 0,
+            "z": 36147.5
+          },
+          "objective": "Leg 27"
+        },
+        {
+          "position": {
+            "x": -49617.7,
+            "y": 0,
+            "z": 36127.9
+          },
+          "objective": "Leg 28"
+        },
+        {
+          "position": {
+            "x": -49146.8,
+            "y": 0,
+            "z": 36108.4
+          },
+          "objective": "Leg 29"
+        },
+        {
+          "position": {
+            "x": -48675.9,
+            "y": 0,
+            "z": 36088.9
+          },
+          "objective": "Leg 30"
+        },
+        {
+          "position": {
+            "x": -48205.2,
+            "y": 0,
+            "z": 36069.3
+          },
+          "objective": "Leg 31"
+        },
+        {
+          "position": {
+            "x": -47734.3,
+            "y": 0,
+            "z": 36049.8
+          },
+          "objective": "Leg 32"
+        },
+        {
+          "position": {
+            "x": -47263.5,
+            "y": 0,
+            "z": 36030.3
+          },
+          "objective": "Leg 33"
+        },
+        {
+          "position": {
+            "x": -46792.7,
+            "y": 0,
+            "z": 36010.8
+          },
+          "objective": "Leg 34"
+        },
+        {
+          "position": {
+            "x": -46322.0,
+            "y": 0,
+            "z": 35991.2
+          },
+          "objective": "Leg 35"
+        },
+        {
+          "position": {
+            "x": -45851.1,
+            "y": 0,
+            "z": 35971.7
+          },
+          "objective": "Leg 36"
+        },
+        {
+          "position": {
+            "x": -45380.4,
+            "y": 0,
+            "z": 35952.2
+          },
+          "objective": "Leg 37"
+        },
+        {
+          "position": {
+            "x": -44909.6,
+            "y": 0,
+            "z": 35932.6
+          },
+          "objective": "Leg 38"
+        },
+        {
+          "position": {
+            "x": -44438.9,
+            "y": 0,
+            "z": 35913.1
+          },
+          "objective": "Leg 39"
+        },
+        {
+          "position": {
+            "x": -43968.0,
+            "y": 0,
+            "z": 35893.6
+          },
+          "objective": "Leg 40"
+        },
+        {
+          "position": {
+            "x": -43497.2,
+            "y": 0,
+            "z": 35874.1
+          },
+          "objective": "Leg 41"
+        },
+        {
+          "position": {
+            "x": -43026.3,
+            "y": 0,
+            "z": 35854.5
+          },
+          "objective": "Leg 42"
+        },
+        {
+          "position": {
+            "x": -42555.4,
+            "y": 0,
+            "z": 35835.0
+          },
+          "objective": "Leg 43"
+        },
+        {
+          "position": {
+            "x": -42084.6,
+            "y": 0,
+            "z": 35815.5
+          },
+          "objective": "Leg 44"
+        },
+        {
+          "position": {
+            "x": -41613.8,
+            "y": 0,
+            "z": 35795.9
+          },
+          "objective": "Leg 45"
+        },
+        {
+          "position": {
+            "x": -41143.0,
+            "y": 0,
+            "z": 35776.4
+          },
+          "objective": "Leg 46"
+        },
+        {
+          "position": {
+            "x": -40672.2,
+            "y": 0,
+            "z": 35756.9
+          },
+          "objective": "Leg 47"
+        },
+        {
+          "position": {
+            "x": -40201.5,
+            "y": 0,
+            "z": 35737.4
+          },
+          "objective": "Leg 48"
+        },
+        {
+          "position": {
+            "x": -39730.5,
+            "y": 0,
+            "z": 35717.8
+          },
+          "objective": "Leg 49"
+        },
+        {
+          "position": {
+            "x": -39259.7,
+            "y": 0,
+            "z": 35698.3
+          },
+          "objective": "Leg 50"
+        },
+        {
+          "position": {
+            "x": -38788.7,
+            "y": 0,
+            "z": 35678.8
+          },
+          "objective": "Leg 51"
+        },
+        {
+          "position": {
+            "x": -38318.0,
+            "y": 0,
+            "z": 35659.2
+          },
+          "objective": "Leg 52"
+        },
+        {
+          "position": {
+            "x": -37847.1,
+            "y": 0,
+            "z": 35639.7
+          },
+          "objective": "Leg 53"
+        },
+        {
+          "position": {
+            "x": -37376.2,
+            "y": 0,
+            "z": 35620.2
+          },
+          "objective": "Leg 54"
+        },
+        {
+          "position": {
+            "x": -36905.5,
+            "y": 0,
+            "z": 35600.6
+          },
+          "objective": "Leg 55"
+        },
+        {
+          "position": {
+            "x": -36434.6,
+            "y": 0,
+            "z": 35581.1
+          },
+          "objective": "Leg 56"
+        },
+        {
+          "position": {
+            "x": -35963.9,
+            "y": 0,
+            "z": 35561.6
+          },
+          "objective": "Leg 57"
+        },
+        {
+          "position": {
+            "x": -35493.0,
+            "y": 0,
+            "z": 35542.1
+          },
+          "objective": "Leg 58"
+        },
+        {
+          "position": {
+            "x": -35022.4,
+            "y": 0,
+            "z": 35522.5
+          },
+          "objective": "Leg 59"
+        },
+        {
+          "position": {
+            "x": -34551.8,
+            "y": 0,
+            "z": 35503.0
+          },
+          "objective": "Leg 60"
+        },
+        {
+          "position": {
+            "x": -34258.7,
+            "y": 0,
+            "z": 35490.9
+          },
+          "objective": "Leg 61"
+        }
+      ]
+    },
+    {
+      "type": "Corvette1",
+      "faction": "Primeva",
+      "UniqueName": "South escort",
+      "globalPosition": {
+        "x": -64306.32,
+        "y": 7.94903564,
+        "z": 35148.1172
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0.7431448254773942,
+        "z": 0,
+        "w": 0.6691306063588582
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 25.0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "holdPosition": true,
+      "skill": 0.7,
+      "waypoints": [
+        {
+          "position": {
+            "x": -62080.0,
+            "y": 0,
+            "z": 34643.1
+          },
+          "objective": "Leg 1"
+        },
+        {
+          "position": {
+            "x": -61831.3,
+            "y": 0,
+            "z": 34632.8
+          },
+          "objective": "Leg 2"
+        },
+        {
+          "position": {
+            "x": -61437.4,
+            "y": 0,
+            "z": 34616.5
+          },
+          "objective": "Leg 3"
+        },
+        {
+          "position": {
+            "x": -60990.0,
+            "y": 0,
+            "z": 34597.9
+          },
+          "objective": "Leg 4"
+        },
+        {
+          "position": {
+            "x": -60525.9,
+            "y": 0,
+            "z": 34578.7
+          },
+          "objective": "Leg 5"
+        },
+        {
+          "position": {
+            "x": -60057.0,
+            "y": 0,
+            "z": 34559.2
+          },
+          "objective": "Leg 6"
+        },
+        {
+          "position": {
+            "x": -59586.9,
+            "y": 0,
+            "z": 34539.7
+          },
+          "objective": "Leg 7"
+        },
+        {
+          "position": {
+            "x": -59116.2,
+            "y": 0,
+            "z": 34520.2
+          },
+          "objective": "Leg 8"
+        },
+        {
+          "position": {
+            "x": -58645.4,
+            "y": 0,
+            "z": 34500.7
+          },
+          "objective": "Leg 9"
+        },
+        {
+          "position": {
+            "x": -58174.6,
+            "y": 0,
+            "z": 34481.2
+          },
+          "objective": "Leg 10"
+        },
+        {
+          "position": {
+            "x": -57704.0,
+            "y": 0,
+            "z": 34461.6
+          },
+          "objective": "Leg 11"
+        },
+        {
+          "position": {
+            "x": -57233.2,
+            "y": 0,
+            "z": 34442.1
+          },
+          "objective": "Leg 12"
+        },
+        {
+          "position": {
+            "x": -56762.4,
+            "y": 0,
+            "z": 34422.6
+          },
+          "objective": "Leg 13"
+        },
+        {
+          "position": {
+            "x": -56291.5,
+            "y": 0,
+            "z": 34403.0
+          },
+          "objective": "Leg 14"
+        },
+        {
+          "position": {
+            "x": -55820.8,
+            "y": 0,
+            "z": 34383.5
+          },
+          "objective": "Leg 15"
+        },
+        {
+          "position": {
+            "x": -55350.0,
+            "y": 0,
+            "z": 34364.0
+          },
+          "objective": "Leg 16"
+        },
+        {
+          "position": {
+            "x": -54879.1,
+            "y": 0,
+            "z": 34344.5
+          },
+          "objective": "Leg 17"
+        },
+        {
+          "position": {
+            "x": -54408.3,
+            "y": 0,
+            "z": 34324.9
+          },
+          "objective": "Leg 18"
+        },
+        {
+          "position": {
+            "x": -53937.5,
+            "y": 0,
+            "z": 34305.4
+          },
+          "objective": "Leg 19"
+        },
+        {
+          "position": {
+            "x": -53466.8,
+            "y": 0,
+            "z": 34285.9
+          },
+          "objective": "Leg 20"
+        },
+        {
+          "position": {
+            "x": -52996.0,
+            "y": 0,
+            "z": 34266.3
+          },
+          "objective": "Leg 21"
+        },
+        {
+          "position": {
+            "x": -52525.1,
+            "y": 0,
+            "z": 34246.8
+          },
+          "objective": "Leg 22"
+        },
+        {
+          "position": {
+            "x": -52054.2,
+            "y": 0,
+            "z": 34227.3
+          },
+          "objective": "Leg 23"
+        },
+        {
+          "position": {
+            "x": -51583.6,
+            "y": 0,
+            "z": 34207.8
+          },
+          "objective": "Leg 24"
+        },
+        {
+          "position": {
+            "x": -51112.7,
+            "y": 0,
+            "z": 34188.2
+          },
+          "objective": "Leg 25"
+        },
+        {
+          "position": {
+            "x": -50642.1,
+            "y": 0,
+            "z": 34168.7
+          },
+          "objective": "Leg 26"
+        },
+        {
+          "position": {
+            "x": -50171.3,
+            "y": 0,
+            "z": 34149.2
+          },
+          "objective": "Leg 27"
+        },
+        {
+          "position": {
+            "x": -49700.6,
+            "y": 0,
+            "z": 34129.7
+          },
+          "objective": "Leg 28"
+        },
+        {
+          "position": {
+            "x": -49229.7,
+            "y": 0,
+            "z": 34110.1
+          },
+          "objective": "Leg 29"
+        },
+        {
+          "position": {
+            "x": -48758.8,
+            "y": 0,
+            "z": 34090.6
+          },
+          "objective": "Leg 30"
+        },
+        {
+          "position": {
+            "x": -48288.1,
+            "y": 0,
+            "z": 34071.1
+          },
+          "objective": "Leg 31"
+        },
+        {
+          "position": {
+            "x": -47817.2,
+            "y": 0,
+            "z": 34051.5
+          },
+          "objective": "Leg 32"
+        },
+        {
+          "position": {
+            "x": -47346.4,
+            "y": 0,
+            "z": 34032.0
+          },
+          "objective": "Leg 33"
+        },
+        {
+          "position": {
+            "x": -46875.6,
+            "y": 0,
+            "z": 34012.5
+          },
+          "objective": "Leg 34"
+        },
+        {
+          "position": {
+            "x": -46404.9,
+            "y": 0,
+            "z": 33992.9
+          },
+          "objective": "Leg 35"
+        },
+        {
+          "position": {
+            "x": -45934.0,
+            "y": 0,
+            "z": 33973.4
+          },
+          "objective": "Leg 36"
+        },
+        {
+          "position": {
+            "x": -45463.3,
+            "y": 0,
+            "z": 33953.9
+          },
+          "objective": "Leg 37"
+        },
+        {
+          "position": {
+            "x": -44992.4,
+            "y": 0,
+            "z": 33934.4
+          },
+          "objective": "Leg 38"
+        },
+        {
+          "position": {
+            "x": -44521.8,
+            "y": 0,
+            "z": 33914.8
+          },
+          "objective": "Leg 39"
+        },
+        {
+          "position": {
+            "x": -44050.9,
+            "y": 0,
+            "z": 33895.3
+          },
+          "objective": "Leg 40"
+        },
+        {
+          "position": {
+            "x": -43580.1,
+            "y": 0,
+            "z": 33875.8
+          },
+          "objective": "Leg 41"
+        },
+        {
+          "position": {
+            "x": -43109.2,
+            "y": 0,
+            "z": 33856.2
+          },
+          "objective": "Leg 42"
+        },
+        {
+          "position": {
+            "x": -42638.3,
+            "y": 0,
+            "z": 33836.7
+          },
+          "objective": "Leg 43"
+        },
+        {
+          "position": {
+            "x": -42167.5,
+            "y": 0,
+            "z": 33817.2
+          },
+          "objective": "Leg 44"
+        },
+        {
+          "position": {
+            "x": -41696.6,
+            "y": 0,
+            "z": 33797.7
+          },
+          "objective": "Leg 45"
+        },
+        {
+          "position": {
+            "x": -41225.9,
+            "y": 0,
+            "z": 33778.1
+          },
+          "objective": "Leg 46"
+        },
+        {
+          "position": {
+            "x": -40755.1,
+            "y": 0,
+            "z": 33758.6
+          },
+          "objective": "Leg 47"
+        },
+        {
+          "position": {
+            "x": -40284.4,
+            "y": 0,
+            "z": 33739.1
+          },
+          "objective": "Leg 48"
+        },
+        {
+          "position": {
+            "x": -39813.4,
+            "y": 0,
+            "z": 33719.5
+          },
+          "objective": "Leg 49"
+        },
+        {
+          "position": {
+            "x": -39342.6,
+            "y": 0,
+            "z": 33700.0
+          },
+          "objective": "Leg 50"
+        },
+        {
+          "position": {
+            "x": -38871.6,
+            "y": 0,
+            "z": 33680.5
+          },
+          "objective": "Leg 51"
+        },
+        {
+          "position": {
+            "x": -38400.9,
+            "y": 0,
+            "z": 33660.9
+          },
+          "objective": "Leg 52"
+        },
+        {
+          "position": {
+            "x": -37930.0,
+            "y": 0,
+            "z": 33641.4
+          },
+          "objective": "Leg 53"
+        },
+        {
+          "position": {
+            "x": -37459.1,
+            "y": 0,
+            "z": 33621.9
+          },
+          "objective": "Leg 54"
+        },
+        {
+          "position": {
+            "x": -36988.4,
+            "y": 0,
+            "z": 33602.4
+          },
+          "objective": "Leg 55"
+        },
+        {
+          "position": {
+            "x": -36517.5,
+            "y": 0,
+            "z": 33582.8
+          },
+          "objective": "Leg 56"
+        },
+        {
+          "position": {
+            "x": -36046.8,
+            "y": 0,
+            "z": 33563.3
+          },
+          "objective": "Leg 57"
+        },
+        {
+          "position": {
+            "x": -35575.9,
+            "y": 0,
+            "z": 33543.8
+          },
+          "objective": "Leg 58"
+        },
+        {
+          "position": {
+            "x": -35105.3,
+            "y": 0,
+            "z": 33524.2
+          },
+          "objective": "Leg 59"
+        },
+        {
+          "position": {
+            "x": -34634.7,
+            "y": 0,
+            "z": 33504.7
+          },
+          "objective": "Leg 60"
+        },
+        {
+          "position": {
+            "x": -34341.6,
+            "y": 0,
+            "z": 33492.6
+          },
+          "objective": "Leg 61"
+        }
+      ]
+    }
+  ],
+  "buildings": [
+    {
+      "type": "VehicleDepot1",
+      "faction": "Boscali",
+      "UniqueName": "North depot",
+      "globalPosition": {
+        "x": -13299.69,
+        "y": 10.4503708,
+        "z": 31414.7617
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9659259,
+        "z": 0.0,
+        "w": -0.258818865
+      },
+      "CaptureStrength": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "CaptureDefense": {
+        "IsOverride": false,
+        "Value": 0.0
+      },
+      "capturable": false,
+      "Airbase": "Island9 Airstrip"
+    }
+  ],
+  "scenery": [],
+  "containers": [],
+  "missiles": [],
+  "pilots": [],
+  "factions": [
+    {
+      "factionName": "Boscali",
+      "preventJoin": false,
+      "preventDonation": true,
+      "supplies": [
+        {
+          "UnitType": "baanish_varun",
+          "Count": 16
+        },
+        {
+          "UnitType": "VTOLTrainer1",
+          "Count": 999
+        }
+      ],
+      "startingBalance": 3000,
+      "playerJoinAllowance": 500,
+      "playerTaxRate": 0.2,
+      "regularIncome": 1,
+      "excessFundsDistributePercent": 0.25,
+      "killReward": 1,
+      "airSkillMultiplier": 1,
+      "surfaceSkillMultiplier": 1,
+      "startingWarheads": 0,
+      "reserveWarheads": 0,
+      "reserveAirframes": 16,
+      "extraReservesPerPlayer": 0,
+      "AIAircraftLimit": 0,
+      "reduceAIPerFriendlyPlayer": 0,
+      "addAIPerEnemyPlayer": 0,
+      "restrictions": {
+        "aircraft": [
+          "COIN",
+          "UCAV1",
+          "trainer",
+          "VTOLTrainer1",
+          "UtilityHelo1",
+          "AttackHelo1",
+          "CAS1",
+          "Fighter1",
+          "SmallFighter1",
+          "QuadVTOL1",
+          "Multirole1",
+          "EW1",
+          "Darkreach",
+          "CargoJet1",
+          "FastBomber1",
+          "UFO"
+        ],
+        "weapons": [
+          "bomb_glide1_double",
+          "AAM1_double"
+        ]
+      },
+      "cameraStartPosition": {
+        "IsOverride": true,
+        "Value": {
+          "Position": {
+            "x": -12704.6,
+            "y": 160,
+            "z": 30103.2
+          },
+          "Rotation": {
+            "x": 0,
+            "y": -0.5150380749100542,
+            "z": 0,
+            "w": 0.8571673007021123
+          }
+        }
+      }
+    },
+    {
+      "factionName": "Primeva",
+      "preventJoin": false,
+      "preventDonation": true,
+      "supplies": [
+        {
+          "UnitType": "baanish_varun",
+          "Count": 999
+        }
+      ],
+      "startingBalance": 3000,
+      "playerJoinAllowance": 500,
+      "playerTaxRate": 0.2,
+      "regularIncome": 1,
+      "excessFundsDistributePercent": 0.25,
+      "killReward": 1,
+      "airSkillMultiplier": 1,
+      "surfaceSkillMultiplier": 1,
+      "startingWarheads": 0,
+      "reserveWarheads": 0,
+      "reserveAirframes": 16,
+      "extraReservesPerPlayer": 0,
+      "AIAircraftLimit": 2,
+      "reduceAIPerFriendlyPlayer": 0,
+      "addAIPerEnemyPlayer": 0,
+      "restrictions": {
+        "aircraft": [
+          "COIN",
+          "UCAV1",
+          "trainer",
+          "VTOLTrainer1",
+          "UtilityHelo1",
+          "AttackHelo1",
+          "CAS1",
+          "Fighter1",
+          "SmallFighter1",
+          "QuadVTOL1",
+          "Multirole1",
+          "EW1",
+          "Darkreach",
+          "CargoJet1",
+          "FastBomber1",
+          "UFO"
+        ],
+        "weapons": [
+          "baanish_varun_gun",
+          "bomb_250_single"
+        ]
+      },
+      "cameraStartPosition": {
+        "IsOverride": true,
+        "Value": {
+          "Position": {
+            "x": -64435.78,
+            "y": 160,
+            "z": 35310.6133
+          },
+          "Rotation": {
+            "x": 0,
+            "y": 0.5150380749100542,
+            "z": 0,
+            "w": 0.8571673007021123
+          }
+        }
+      }
+    }
+  ],
+  "airbases": [
+    {
+      "IsOverride": true,
+      "faction": "Boscali",
+      "UniqueName": "Island9 Airstrip",
+      "DisplayName": "Hogshead Airbase",
+      "Disabled": false,
+      "Capturable": false,
+      "CaptureDefense": 10.0,
+      "CaptureRange": 1100.0,
+      "Center": {
+        "x": -13454.6,
+        "y": 11.0,
+        "z": 30503.2
+      },
+      "SelectionPosition": {
+        "x": -13327.36,
+        "y": 11.038,
+        "z": 31289.8
+      },
+      "Tower": "",
+      "VerticalLandingPoints": [],
+      "ServicePoints": [],
+      "roads": {
+        "roads": []
+      },
+      "runways": []
+    },
+    {
+      "IsOverride": true,
+      "faction": "None",
+      "UniqueName": "Island5 Airstrip",
+      "DisplayName": "Opal Airport",
+      "Disabled": true,
+      "Capturable": false,
+      "CaptureDefense": 10.0,
+      "CaptureRange": 879.0,
+      "Center": {
+        "x": 42140.1,
+        "y": 9.64,
+        "z": -213.2
+      },
+      "SelectionPosition": {
+        "x": 42324.8,
+        "y": 6.65000057,
+        "z": 95.2
+      },
+      "Tower": "",
+      "VerticalLandingPoints": [],
+      "ServicePoints": [],
+      "roads": {
+        "roads": []
+      },
+      "runways": []
+    },
+    {
+      "IsOverride": true,
+      "faction": "None",
+      "UniqueName": "NE Airbase",
+      "DisplayName": "Cliffline Airbase",
+      "Disabled": true,
+      "Capturable": false,
+      "CaptureDefense": 10.0,
+      "CaptureRange": 1592.0,
+      "Center": {
+        "x": 69687.6,
+        "y": 11.58,
+        "z": 26056.8
+      },
+      "SelectionPosition": {
+        "x": 70792.99,
+        "y": 7.72999954,
+        "z": 26749.83
+      },
+      "Tower": "",
+      "VerticalLandingPoints": [],
+      "ServicePoints": [],
+      "roads": {
+        "roads": []
+      },
+      "runways": []
+    },
+    {
+      "IsOverride": true,
+      "faction": "None",
+      "UniqueName": "SE Airbase",
+      "DisplayName": "Ashwood Airbase",
+      "Disabled": true,
+      "Capturable": false,
+      "CaptureDefense": 10.0,
+      "CaptureRange": 2600.0,
+      "Center": {
+        "x": 74648.0,
+        "y": 0.0,
+        "z": -28520.0
+      },
+      "SelectionPosition": {
+        "x": 73798.7,
+        "y": 13.29,
+        "z": -30105.7
+      },
+      "Tower": "",
+      "VerticalLandingPoints": [],
+      "ServicePoints": [],
+      "roads": {
+        "roads": []
+      },
+      "runways": []
+    },
+    {
+      "IsOverride": true,
+      "faction": "None",
+      "UniqueName": "Island14 Airstrip",
+      "DisplayName": "Ashwood Auxiliary Airstrip",
+      "Disabled": true,
+      "Capturable": false,
+      "CaptureDefense": 10.0,
+      "CaptureRange": 1032.0,
+      "Center": {
+        "x": 55365.0,
+        "y": 10.0,
+        "z": -27038.0
+      },
+      "SelectionPosition": {
+        "x": 55121.8,
+        "y": 9.84,
+        "z": -27373.5
+      },
+      "Tower": "",
+      "VerticalLandingPoints": [],
+      "ServicePoints": [],
+      "roads": {
+        "roads": []
+      },
+      "runways": []
+    },
+    {
+      "IsOverride": true,
+      "faction": "None",
+      "UniqueName": "SW Airbase",
+      "DisplayName": "Broken Atoll Airbase",
+      "Disabled": true,
+      "Capturable": false,
+      "CaptureDefense": 10.0,
+      "CaptureRange": 1394.0,
+      "Center": {
+        "x": -74591.8,
+        "y": 12.5,
+        "z": -28639.36
+      },
+      "SelectionPosition": {
+        "x": -75528.51,
+        "y": 9.38,
+        "z": -28557.09
+      },
+      "Tower": "",
+      "VerticalLandingPoints": [],
+      "ServicePoints": [],
+      "roads": {
+        "roads": []
+      },
+      "runways": []
+    },
+    {
+      "IsOverride": true,
+      "faction": "None",
+      "UniqueName": "NW Airbase",
+      "DisplayName": "Harmony Sands Airstrip",
+      "Disabled": true,
+      "Capturable": false,
+      "CaptureDefense": 10.0,
+      "CaptureRange": 2283.0,
+      "Center": {
+        "x": -75861.8359,
+        "y": 13.6,
+        "z": 33605.4922
+      },
+      "SelectionPosition": {
+        "x": -76375.8359,
+        "y": 10.97,
+        "z": 33652.69
+      },
+      "Tower": "",
+      "VerticalLandingPoints": [],
+      "ServicePoints": [],
+      "roads": {
+        "roads": []
+      },
+      "runways": []
+    },
+    {
+      "IsOverride": true,
+      "faction": "None",
+      "UniqueName": "Island7 Airstrip",
+      "DisplayName": "Bifurca Airport",
+      "Disabled": true,
+      "Capturable": false,
+      "CaptureDefense": 10.0,
+      "CaptureRange": 713.0,
+      "Center": {
+        "x": -37929.875,
+        "y": 14.6,
+        "z": 11240.9443
+      },
+      "SelectionPosition": {
+        "x": -38201.08,
+        "y": 14.6,
+        "z": 11257.0439
+      },
+      "Tower": "",
+      "VerticalLandingPoints": [],
+      "ServicePoints": [],
+      "roads": {
+        "roads": []
+      },
+      "runways": []
+    },
+    {
+      "IsOverride": true,
+      "faction": "None",
+      "UniqueName": "City Airport",
+      "DisplayName": "Feldspar International Airport",
+      "Disabled": true,
+      "Capturable": false,
+      "CaptureDefense": 100.0,
+      "CaptureRange": 2100.0,
+      "Center": {
+        "x": 2206.0,
+        "y": 8.08,
+        "z": 4153.0
+      },
+      "SelectionPosition": {
+        "x": 1847.0,
+        "y": 8.975,
+        "z": 3635.0
+      },
+      "Tower": "",
+      "VerticalLandingPoints": [],
+      "ServicePoints": [],
+      "roads": {
+        "roads": []
+      },
+      "runways": []
+    }
+  ],
+  "objectives": [
+    {
+      "Type": "None",
+      "UniqueName": "Mission Start",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Begin",
+        "Close revetments"
+      ]
+    },
+    {
+      "Type": "DestroyUnits",
+      "UniqueName": "Strike",
+      "Faction": "Primeva",
+      "DisplayName": "Destroy both depots and the ammo bunker at Hogshead",
+      "Hidden": false,
+      "Outcomes": [
+        "Victory"
+      ],
+      "targetUnits": [
+        "North depot",
+        "<MAP_UNIT>++VehicleDepot1_7",
+        "<MAP_UNIT>++ammunitionBunker_10"
+      ],
+      "completeOrder": "CompleteAll",
+      "completeSomePercent": 0.5
+    },
+    {
+      "Type": "DestroyUnits",
+      "UniqueName": "Counterstrike",
+      "Faction": "Boscali",
+      "DisplayName": "Sink the Hyperion",
+      "Hidden": false,
+      "Outcomes": [
+        "Victory"
+      ],
+      "targetUnits": [
+        "Hyperion"
+      ],
+      "completeOrder": "CompleteAll",
+      "completeSomePercent": 0.5
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Island recon",
+      "Faction": "Primeva",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Mark island"
+      ],
+      "seconds": 2
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Sea recon",
+      "Faction": "Boscali",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Mark ships"
+      ],
+      "seconds": 2
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 1",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 2"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 2",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 3"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 3",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 4"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 4",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 5"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 5",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 6"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 6",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 7"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 7",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 8"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 8",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 9"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 9",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 10"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 10",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 11"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 11",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 12"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 12",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 13"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 13",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 14"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 14",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 15"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 15",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 16"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 16",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 17"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 17",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 18"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 18",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 19"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 19",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 20"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 20",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 21"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 21",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 22"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 22",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 23"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 23",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 24"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 24",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 25"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 25",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 26"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 26",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 27"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 27",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 28"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 28",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 29"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 29",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 30"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 30",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 31"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 31",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 32"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 32",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 33"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 33",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 34"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 34",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 35"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 35",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 36"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 36",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 37"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 37",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 38"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 38",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 39"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 39",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 40"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 40",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 41"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 41",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 42"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 42",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 43"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 43",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 44"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 44",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 45"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 45",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 46"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 46",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 47"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 47",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 48"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 48",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 49"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 49",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 50"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 50",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 51"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 51",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 52"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 52",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 53"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 53",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 54"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 54",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 55"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 55",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 56"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 56",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 57"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 57",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 58"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 58",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 59"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 59",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 60"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 60",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "Sail leg 61"
+      ],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "Leg 61",
+      "Faction": "",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [],
+      "seconds": 30
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "PALA tempo 3",
+      "Faction": "Primeva",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "PALA flies 3"
+      ],
+      "seconds": 300
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "BDF tempo 1",
+      "Faction": "Boscali",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "BDF flies 1"
+      ],
+      "seconds": 150
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "BDF tempo 2",
+      "Faction": "Boscali",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "BDF flies 2"
+      ],
+      "seconds": 360
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "BDF tempo 3",
+      "Faction": "Boscali",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "BDF flies 3"
+      ],
+      "seconds": 600
+    },
+    {
+      "Type": "WaitSeconds",
+      "UniqueName": "BDF tempo 4",
+      "Faction": "Boscali",
+      "DisplayName": "",
+      "Hidden": true,
+      "Outcomes": [
+        "BDF flies 4"
+      ],
+      "seconds": 900
+    }
+  ],
+  "outcomes": [
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Begin",
+      "objectivesToStart": [
+        "Strike",
+        "Counterstrike",
+        "Island recon",
+        "Sea recon",
+        "Leg 1",
+        "PALA tempo 3",
+        "BDF tempo 1",
+        "BDF tempo 2",
+        "BDF tempo 3",
+        "BDF tempo 4"
+      ]
+    },
+    {
+      "Type": "RevealUnit",
+      "UniqueName": "Mark island",
+      "UnitsToReveal": [
+        "North depot",
+        "<MAP_UNIT>++VehicleDepot1_7",
+        "<MAP_UNIT>++ammunitionBunker_10",
+        "North SAM",
+        "South SAM",
+        "Hill SAM",
+        "Depot SAM",
+        "Depot gun",
+        "Runway north AA",
+        "Runway south AA",
+        "North Boltstrike"
+      ]
+    },
+    {
+      "Type": "RevealUnit",
+      "UniqueName": "Mark ships",
+      "UnitsToReveal": [
+        "Hyperion",
+        "North escort",
+        "South escort"
+      ]
+    },
+    {
+      "Type": "EndGame",
+      "UniqueName": "Victory",
+      "endType": "Victory",
+      "endDelay": 5.0
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 2",
+      "objectivesToStart": [
+        "Leg 2"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 3",
+      "objectivesToStart": [
+        "Leg 3"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 4",
+      "objectivesToStart": [
+        "Leg 4"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 5",
+      "objectivesToStart": [
+        "Leg 5"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 6",
+      "objectivesToStart": [
+        "Leg 6"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 7",
+      "objectivesToStart": [
+        "Leg 7"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 8",
+      "objectivesToStart": [
+        "Leg 8"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 9",
+      "objectivesToStart": [
+        "Leg 9"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 10",
+      "objectivesToStart": [
+        "Leg 10"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 11",
+      "objectivesToStart": [
+        "Leg 11"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 12",
+      "objectivesToStart": [
+        "Leg 12"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 13",
+      "objectivesToStart": [
+        "Leg 13"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 14",
+      "objectivesToStart": [
+        "Leg 14"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 15",
+      "objectivesToStart": [
+        "Leg 15"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 16",
+      "objectivesToStart": [
+        "Leg 16"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 17",
+      "objectivesToStart": [
+        "Leg 17"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 18",
+      "objectivesToStart": [
+        "Leg 18"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 19",
+      "objectivesToStart": [
+        "Leg 19"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 20",
+      "objectivesToStart": [
+        "Leg 20"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 21",
+      "objectivesToStart": [
+        "Leg 21"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 22",
+      "objectivesToStart": [
+        "Leg 22"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 23",
+      "objectivesToStart": [
+        "Leg 23"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 24",
+      "objectivesToStart": [
+        "Leg 24"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 25",
+      "objectivesToStart": [
+        "Leg 25"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 26",
+      "objectivesToStart": [
+        "Leg 26"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 27",
+      "objectivesToStart": [
+        "Leg 27"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 28",
+      "objectivesToStart": [
+        "Leg 28"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 29",
+      "objectivesToStart": [
+        "Leg 29"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 30",
+      "objectivesToStart": [
+        "Leg 30"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 31",
+      "objectivesToStart": [
+        "Leg 31"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 32",
+      "objectivesToStart": [
+        "Leg 32"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 33",
+      "objectivesToStart": [
+        "Leg 33"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 34",
+      "objectivesToStart": [
+        "Leg 34"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 35",
+      "objectivesToStart": [
+        "Leg 35"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 36",
+      "objectivesToStart": [
+        "Leg 36"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 37",
+      "objectivesToStart": [
+        "Leg 37"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 38",
+      "objectivesToStart": [
+        "Leg 38"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 39",
+      "objectivesToStart": [
+        "Leg 39"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 40",
+      "objectivesToStart": [
+        "Leg 40"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 41",
+      "objectivesToStart": [
+        "Leg 41"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 42",
+      "objectivesToStart": [
+        "Leg 42"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 43",
+      "objectivesToStart": [
+        "Leg 43"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 44",
+      "objectivesToStart": [
+        "Leg 44"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 45",
+      "objectivesToStart": [
+        "Leg 45"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 46",
+      "objectivesToStart": [
+        "Leg 46"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 47",
+      "objectivesToStart": [
+        "Leg 47"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 48",
+      "objectivesToStart": [
+        "Leg 48"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 49",
+      "objectivesToStart": [
+        "Leg 49"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 50",
+      "objectivesToStart": [
+        "Leg 50"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 51",
+      "objectivesToStart": [
+        "Leg 51"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 52",
+      "objectivesToStart": [
+        "Leg 52"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 53",
+      "objectivesToStart": [
+        "Leg 53"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 54",
+      "objectivesToStart": [
+        "Leg 54"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 55",
+      "objectivesToStart": [
+        "Leg 55"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 56",
+      "objectivesToStart": [
+        "Leg 56"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 57",
+      "objectivesToStart": [
+        "Leg 57"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 58",
+      "objectivesToStart": [
+        "Leg 58"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 59",
+      "objectivesToStart": [
+        "Leg 59"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 60",
+      "objectivesToStart": [
+        "Leg 60"
+      ]
+    },
+    {
+      "Type": "StartObjective",
+      "UniqueName": "Sail leg 61",
+      "objectivesToStart": [
+        "Leg 61"
+      ]
+    },
+    {
+      "Type": "ModifyFaction",
+      "UniqueName": "PALA flies 3",
+      "bothFactions": false,
+      "aiAircraftLimit": {
+        "IsOverride": true,
+        "Value": 3
+      }
+    },
+    {
+      "Type": "ModifyFaction",
+      "UniqueName": "BDF flies 1",
+      "bothFactions": false,
+      "aiAircraftLimit": {
+        "IsOverride": true,
+        "Value": 1
+      }
+    },
+    {
+      "Type": "ModifyFaction",
+      "UniqueName": "BDF flies 2",
+      "bothFactions": false,
+      "aiAircraftLimit": {
+        "IsOverride": true,
+        "Value": 2
+      }
+    },
+    {
+      "Type": "ModifyFaction",
+      "UniqueName": "BDF flies 3",
+      "bothFactions": false,
+      "aiAircraftLimit": {
+        "IsOverride": true,
+        "Value": 3
+      }
+    },
+    {
+      "Type": "ModifyFaction",
+      "UniqueName": "BDF flies 4",
+      "bothFactions": false,
+      "aiAircraftLimit": {
+        "IsOverride": true,
+        "Value": 4
+      }
+    },
+    {
+      "Type": "RemoveUnit",
+      "UniqueName": "Close revetments",
+      "UnitsToRemove": [
+        "<MAP_UNIT>++revetment1_6",
+        "<MAP_UNIT>++revetment1_7"
+      ]
+    }
+  ]
+}

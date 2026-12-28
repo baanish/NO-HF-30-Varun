@@ -3,7 +3,7 @@ from pathlib import Path
 
 import numpy as np
 from PIL import Image
-from panel_plan import layout
+from panel_plan import hook_seam, layout
 from scipy.ndimage import maximum_filter, minimum_filter
 
 base = Path(__file__).parent
@@ -13,6 +13,8 @@ size = 4096
 
 
 def panel(k, p):
+    if k == "Hook_fairing":
+        return np.rint(255 - 86 * hook_seam(p[:, 0])).astype(np.uint8)
     _, joint, access = layout(k, p)
     skin = 255 - 124 * np.clip((0.0084 - joint) / 0.0048, 0, 1)
     covers = 255 - 86 * np.clip((0.0064 - access) / 0.0048, 0, 1)

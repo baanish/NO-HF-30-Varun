@@ -16,7 +16,6 @@ namespace VarunEditor
     public static class VarunDisplays
     {
         const string Stock = "Assets/Blueprinter/_donotship/GameObject/";
-        const float GaugeMaxThrust = 56000f;
 
         public static GameObject WriteTacScreen()
         {
@@ -191,7 +190,7 @@ namespace VarunEditor
             Edit(OnlyOn(panel, "EngineTelemetry"), so =>
             {
                 Property(so, "engineName").stringValue = engine;
-                Property(so, "thrustGauge.maxValue").floatValue = GaugeMaxThrust;
+                Property(so, "thrustGauge.maxValue").floatValue = VarunEngines.RatedThrust;
             });
         }
 

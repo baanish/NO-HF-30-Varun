@@ -95,7 +95,8 @@ namespace VarunEditor
                 airframe.Place(root.transform, Station);
                 foreach (var child in root.transform.Cast<Transform>().ToList())
                     Object.DestroyImmediate(child.gameObject);
-                Finish(root, airframe.AddMesh(root.transform, "varun_Pod_R"));
+                var body = airframe.AddMesh(root.transform, "varun_Pod_R");
+                Finish(root, body, airframe.AddMesh(root.transform, "varun_PodHead_R"));
             });
             WriteMount(mount, Pod, prefab, null, "Second Targeting Pod", "A second laser, so two targets can be lit at once, and 25% more optical range.", 0, PodMass, PodMass);
         }
@@ -110,7 +111,7 @@ namespace VarunEditor
         }
 
         // The livery goes on a skinnable renderer's first material, and the collider shrinks to what shows.
-        static void Finish(GameObject root, MeshRenderer renderer)
+        static void Finish(GameObject root, MeshRenderer renderer, MeshRenderer head = null)
         {
             Edit(OnlyOn(root, "ColorableMount"), so =>
             {
@@ -118,6 +119,12 @@ namespace VarunEditor
                 SetReferences(Property(so, "skinnableRenderers"), renderer);
             });
             var shown = renderer.GetComponent<MeshFilter>().sharedMesh.bounds;
+            if (head != null)
+            {
+                var bounds = head.GetComponent<MeshFilter>().sharedMesh.bounds;
+                bounds.center += head.transform.localPosition;
+                shown.Encapsulate(bounds);
+            }
             var collider = root.GetComponent<CapsuleCollider>();
             Require(collider != null, "the 20 mm gun pod has no capsule collider");
             collider.direction = 2;
@@ -154,14 +161,16 @@ namespace VarunEditor
                 Property(so, "RadarParameters.clutterFactor").floatValue = 0.15f;
             });
             var stock = OnlyBelow(root, "LaserDesignator");
+            var cheek = VarunSections.Part(root, "Cheek_L");
+            VarunSections.AddToDetailLevel(root, 0, airframe.AddMesh(cheek.transform, "varun_PodHead_L"));
             var window = new GameObject("laser_L").transform;
-            window.SetParent(VarunSections.Part(root, "Cheek_L").transform, false);
+            window.SetParent(cheek.transform, false);
             airframe.Place(window, "Laser_L");
             var laser = CopyComponent(stock, window.gameObject);
             Object.DestroyImmediate(stock);
             Edit(laser, so =>
             {
-                Property(so, "unitPart").objectReferenceValue = VarunSections.Part(root, "Cheek_L");
+                Property(so, "unitPart").objectReferenceValue = cheek;
                 Property(so, "maxTargets").intValue = LaserTargets;
                 Property(so, "range").floatValue = LaserRange;
             });

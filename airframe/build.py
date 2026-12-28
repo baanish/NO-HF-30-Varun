@@ -4,6 +4,7 @@ from pathlib import Path
 import numpy as np
 import trimesh as tm
 from designs import D, FIN_SEAT
+from hook_fairing import fairing
 from scipy.interpolate import PchipInterpolator, RectBivariateSpline, griddata
 from scipy.ndimage import gaussian_filter
 from scipy.sparse import coo_matrix, eye
@@ -187,9 +188,9 @@ def wheel(tag, owner, hinge, c, r, w):
             lathe([(sg * 0.39, 0.48), (sg * 0.51, 0.48), (sg * 0.51, 0.56), (sg * 0.39, 0.56)])
         )
         rims.append(bar(face, face + 0.11 * w * sg * Y, r * 0.19))
-        for a in np.arange(8) * np.pi / 4:
+        for a in np.arange(6) * np.pi / 3:
             pos = face + 0.35 * r * (np.sin(a) * X + np.cos(a) * Z)
-            rims.append(bar(pos, pos + 0.045 * w * sg * Y, 0.011, 8))
+            rims.append(bar(pos, pos + 0.035 * w * sg * Y, 0.025 * r, 8))
     metal("Rim_" + tag, owner, rims, "Alloy", wh)
 
 
@@ -227,12 +228,14 @@ def gear(tag, sg):
     metal("Strut_" + tag, owner, upper, "Strut", h)
     ram = rig("Slider_" + tag, h, end, -t, 0, "suspension")
     metal("Piston_" + tag, owner, [bar(piston, end, s * 0.78, 24)], "Chrome", ram)
-    fork = [bar(c - 0.183 * Y, c + 0.183 * Y, 0.053)]
+    seat = 0.35 * w
     if nose:
+        fork = [bar(c - (0.128 + seat) * Y, c + (0.128 + seat) * Y, 0.053)]
         fork.append(bar(c, c - 0.12 * t, 0.063))
         for side, sign in [("L", -1), ("R", 1)]:
             wheel(tag + side, owner, ram, c + sign * 0.128 * Y, r, w)
     else:
+        fork = [bar(c - sg * 0.183 * Y, c + sg * seat * Y, 0.053)]
         fork.extend([bar(end - 0.18 * t, end, 0.083), bar(end - 0.13 * t, end + 0.048 * a, 0.052)])
         wheel(tag, owner, ram, c, r, w)
     metal("Axle_" + tag, owner, fork, "Strut", ram)
@@ -1097,9 +1100,11 @@ exhaust()
 pylons()
 for tag, sg in [("R", 1), ("L", -1)]:
     formation_strips(tag, sg)
+spec = dict(parts=parts, rigs=rigs, sockets=sockets)
+fairing(geometry, spec)
 np.savez_compressed(here / "closed_panels.npz", **closed_panels)
 np.savez(here / "airframe.npz", **geometry)
-(here / "rig.json").write_text(json.dumps(dict(parts=parts, rigs=rigs, sockets=sockets), indent=2))
+(here / "rig.json").write_text(json.dumps(spec, indent=2))
 print(
     len(parts),
     "meshes",

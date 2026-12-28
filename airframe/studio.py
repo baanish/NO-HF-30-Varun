@@ -69,6 +69,7 @@ colors = {
     "Alloy": (0.22, 0.23, 0.24),
     "Rubber": (0.021, 0.024, 0.029),
     "Exhaust": (0.09, 0.105, 0.12),
+    "Ferrule": (0.041, 0.035, 0.03),
     "Structure": (0.11, 0.125, 0.13),
     "Scorch": (0.019, 0.017, 0.016),
     "Strip": (0.46, 0.61, 0.40),
@@ -81,6 +82,9 @@ for k, c in colors.items():
     b.inputs["Base Color"].default_value = (*c, 1)
     b.inputs["Roughness"].default_value = 0.25 if k == "Glass" else 0.23 if k == "Chrome" else 0.53
     b.inputs["Metallic"].default_value = 0.77 if k in ["Chrome", "Alloy", "Exhaust"] else 0.055
+    if k == "Ferrule":
+        b.inputs["Roughness"].default_value = 0.84
+        b.inputs["Metallic"].default_value = 0.49
     m.diffuse_color = (*c, 1)
     materials[k] = m
 if stage == "paint":
@@ -126,6 +130,11 @@ elif stage.startswith("lines"):
     tint.location = (-420, 50)
     links.new(tex.outputs["Color"], tint.inputs[2])
     links.new(tint.outputs[0], ns.get("Principled BSDF").inputs["Base Color"])
+
+joint = materials["OutletJoint"] = materials["Scorch"].copy()
+joint.name = "Varun_OutletJoint"
+joint.node_tree.nodes["Principled BSDF"].inputs["Metallic"].default_value = 0.58
+joint.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.92
 
 
 def update():
@@ -205,8 +214,7 @@ for k, p in spec["parts"].items():
         m.normals_split_custom_set_from_vertices(np.stack([-n[:, 1], n[:, 0], n[:, 2]], 1))
     else:
         m.set_sharp_from_angle(angle=0.70 if k.startswith("WingInner_") else 0.57)
-    material = "Skin" if stage == "paint" and k == "Canopy_frame" else p["material"]
-    o = obj(k, m, parent, materials[material])
+    o = obj(k, m, parent, materials[p["material"]])
     if k + "|n" in data and p["material"] == "Skin":
         o.cycles.shadow_terminator_geometry_offset = 0.75
         o.cycles.shadow_terminator_offset = 0.12
@@ -226,8 +234,11 @@ helpers = np.load(base / "proxies.npz")
 for prefix in ("Hull", "LOD1"):
     collection = bpy.data.collections.new(prefix)
     sc.collection.children.link(collection)
-    for owner, parent in owners.items():
-        k = prefix + "_" + owner
+    meshes = {prefix + "_" + owner: owner for owner in owners}
+    if prefix == "LOD1":
+        meshes["LOD1_Release"] = "Fuselage_F"
+    for k, owner in meshes.items():
+        parent = owners[owner]
         v, f = helpers[k + "|v"], helpers[k + "|f"]
         m = bpy.data.meshes.new(k)
         m.from_pydata(np.stack([-v[:, 1], v[:, 0] - 7.6, v[:, 2]], 1).tolist(), [], f.tolist())
@@ -367,7 +378,7 @@ for t in [1, 12, 34, 60, 108, 132, 168, 192, 204]:
             if t == 12:
                 assert abs(low + 2.02) < 0.001, (k, t, low)
         if k == "Hook_visible":
-            assert abs(low - (-2.5703 if t == 1 else -0.7878)) < 0.001, (t, low)
+            assert abs(low - (-2.8744 if t == 1 else -0.7829)) < 0.001, (t, low)
         if k == "Canopy_glass" and t == 132:
             assert max(v.z for v in vs) > 2.1
 sc.frame_set(12)

@@ -16,7 +16,7 @@ $repo = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
 $build = Join-Path $repo 'build'
 $logs = Join-Path $build 'logs'
 New-Item -ItemType Directory -Force $logs | Out-Null
-$version = '0.1.0'
+$version = ([xml](Get-Content -LiteralPath (Join-Path $repo 'src/Varun/Varun.csproj') -Raw)).Project.PropertyGroup.Version
 $clock = [Diagnostics.Stopwatch]::StartNew()
 $built = @()
 
@@ -42,7 +42,7 @@ if ($Only -ne 'plugin') {
     if (-not $paths.unity -or -not (Test-Path -LiteralPath $paths.unity -PathType Leaf)) { Fail 'no Unity.exe: set unity in tools/local-paths.json' }
     $project = Join-Path $repo 'unity'
     $runStart = [DateTime]::UtcNow
-    $nobp = Join-Path $build "varun_$version.nobp"
+    $nobp = Join-Path $build 'varun_0.1.0.nobp'
     $log = Join-Path $logs ('unity-' + $runStart.ToString('yyyyMMddTHHmmssZ') + '.log')
     $arguments = @('-batchmode', '-quit', '-projectPath', "`"$project`"", '-executeMethod', 'VarunEditor.VarunBuild.Build', '-logFile', "`"$log`"",
         '-cloneDonor', 'Fighter1', '-cloneKey', 'baanish_varun', '-cloneName', '"HF-30 Varun"', '-cloneMod', 'varun',
@@ -66,7 +66,7 @@ if ($Only -ne 'plugin') {
             Select-Object -First 10 | ForEach-Object { Write-Output "  log: $($_.Line.Trim())" }
         Fail (($problems -join '; ') + "; log $log")
     }
-    $built += "varun_$version.nobp"
+    $built += [IO.Path]::GetFileName($nobp)
 }
 
 $hashes = $built | ForEach-Object { "$_ $((Get-FileHash -LiteralPath (Join-Path $build $_) -Algorithm SHA256).Hash.Substring(0, 12).ToLowerInvariant())" }

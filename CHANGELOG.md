@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 (pre-release)
+
+- Rewrote the briefings for First Flight and Hyperion Strike.
+
 ## 0.1.1 (pre-release)
 
 ### Mission

@@ -5,7 +5,7 @@
     "Path": "Terrain_naval"
   },
   "missionSettings": {
-    "description": "Fly the HF-30 Varun. Join PALA, then pick Broken Atoll Airbase for a runway or the Hyperion for the ramp.\n\nTargets: two unarmed Crickets circling between the two bases, five trucks at the west coast landing 27 km north of the Hyperion, and a BDF corvette 25 km east of it. The corvette shoots back.",
+    "description": "Join PALA to fly the HF-30 Varun. Start on the runway at Broken Atoll Airbase or take the ramp on the Hyperion.\n\nTwo unarmed Crickets circle between the bases. Look for five trucks at the west coast landing 27 km north of the Hyperion. The BDF corvette 25 km east of the carrier shoots back.",
     "allowEventContent": false,
     "Tags": [],
     "playerMode": "SingleAndMultiplayer",

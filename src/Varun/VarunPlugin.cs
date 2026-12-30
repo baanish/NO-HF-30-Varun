@@ -10,7 +10,7 @@ namespace Varun;
 /// The HF-30 Varun plugin. The aircraft itself is the Blueprinter bundle beside it. This moves its nozzle petals
 /// (<see cref="NozzlePetals"/>), identifies the mod in the log and answers scenario checks.
 /// </summary>
-[BepInPlugin(Guid, "HF-30 Varun", "0.1.1")]
+[BepInPlugin(Guid, "HF-30 Varun", "0.1.2")]
 [BepInDependency("com.nikkorap.blueprinter", BepInDependency.DependencyFlags.SoftDependency)]
 [BepInDependency(Armory.Guid, BepInDependency.DependencyFlags.SoftDependency)]
 public sealed class VarunPlugin : BaseUnityPlugin
